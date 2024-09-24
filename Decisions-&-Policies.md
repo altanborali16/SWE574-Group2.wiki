@@ -1,0 +1,1 @@
+This page will include every critical decision (design, development etc) we make during building.
