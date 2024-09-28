@@ -50,5 +50,7 @@ In-team communication - frontend and backend teams communicate between themselve
 - Q: decide on Spring Boot, Java version, and frontend technologies (depends on if PWA is allowed or not)
 - S: check out other people's repos for ideas (including from previous years)
 
+***
+
 
 
