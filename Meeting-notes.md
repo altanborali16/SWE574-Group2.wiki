@@ -2,7 +2,7 @@
 
 ### Decisions: 
 
-**Approach:** start from scratch, re-use code from other repos (explanation: the purpose of the project is to serve both web and mobile clients; rework for this purpose will take more time than building a project from scratch).
+**Approach:** start from scratch, re-use code from other repos (explanation: the project's purpose is to serve both web and mobile clients; rework for this will take more time than building a project from scratch).
 
 **Team roles:** team members will have specialisations, but every team member should work on design, frontend, backend, and documentation. 
 Everybody is responsible for knowledge sharing about the project/technologies.
@@ -16,30 +16,30 @@ Everybody is responsible for knowledge sharing about the project/technologies.
 * Project communicator - Altan
 
 
-**Workflow:** 
+**Workflow:** <br>
 
-**For frontend:**
-the frontend team decides on the frontend design and presents it to the entire team 
-a first frontend dev creates the foundational features (homepage and login page, for eg)
-the second and third devs build on the features
-for frontend dev manual testing is obligatory before commit
+**For frontend:**<br>
+The frontend team decides on the frontend design and presents it to the entire team.
+The first frontend dev creates the foundational features (homepage and login page, for eg).
+The second and third devs build on the features.
+For frontend dev manual testing is obligatory before commit.
 
-**For backend:** 
-backend team reviews the complete feature before merge; 
-Postman collection is on the GitHub, organized and version-controlled, with all end-points explained
-Backend team tests both backend and frontend before commit
+**For backend:** <br>
+Backend team reviews the complete feature before merge.
+Postman collection is on the GitHub, organized and version-controlled, with all end-points explained.
+Backend team tests both backend and frontend before commit.
 
 
-**Version control:**
-The team will have two branches: **main** and **develop** branch. 
-The team works with the develop branch; they pull from it and then branch off to work on a feature (a feature consists of several issues) and bug fixes. After developer code review and ensuring that everything works, the developer commits all to his/her feature branch; the feature branch then is merged with develop branch by the DevOps
+**Version control:**<br>
+The team will have two branches: **main** and **develop** branch. <br>
+The team works with the develop branch; they pull from it and then branch off to work on a feature (a feature consists of several issues) and bug fixes. After developer code review and ensuring that everything works, the developer commits all to his/her feature branch; the feature branch then is merged with develop branch by the DevOps.
 ![image](https://github.com/user-attachments/assets/65418ba2-661a-4aec-87f1-42f454b16d0d)
 
-**Documentation:** documentation created/updated as features are developed. Documentation is version-managed on GitHub; developers mark their contributions to documentation by putting their initials at the end of the statement or at the scheme (YK).
+**Documentation:** documentation created/updated as features are developed. Documentation is version-managed on GitHub; developers mark their contributions to documentation by putting their initials at the end of the statement or at the scheme, for eg: (YK).
 
 **Schedule and communication:**
-Weekly meetings - Mondays during or after the course (suits everybody and it's right after the SW£574 class); Tuesdays 21:30 (a 20-mins standup)
-Deployment time - Tuesday midnight (easier delivery; each team member can make functional tests, see bugs)
+Weekly meetings - Mondays during or after the course (suits everybody and it's right after the SW£574 class); Tuesdays 21:30 (a 20-mins standup)<br>
+Deployment time - Tuesday midnight (easier delivery; each team member can make functional tests, see bugs)<br>
 In-team communication - frontend and backend teams communicate between themselves on ad hoc basis.
 
 
