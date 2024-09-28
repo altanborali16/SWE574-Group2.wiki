@@ -8,12 +8,12 @@
 Everybody is responsible for knowledge sharing about the project/technologies.
 
 **Initial team composition:** (in brackets - a person who can/want also work on the team going forward)
-Architecture - Efe
-Backend - Feridun, Yana, Efe, (Altan), (Enes)
-Frontend - Altan, Aliser, Enes, (Feridun)
-Deployment and DevOps - Feridun, (Altan)
-Code reviewers - 
-Project communicator - Altan
+* Architecture - Efe
+* Backend - Feridun, Yana, Efe, (Altan), (Enes)
+* Frontend - Altan, Aliser, Enes, (Feridun)
+* Deployment and DevOps - Feridun, (Altan)
+* Code reviewers - frontend and backend dev teams review their respective codes in pairs
+* Project communicator - Altan
 
 
 **Workflow:** 
@@ -39,14 +39,15 @@ The team works with the develop branch; they pull from it and then branch off to
 **Schedule and communication:**
 Weekly meetings - Mondays during or after the course (suits everybody and it's right after the SW£574 class); Tuesdays 21:30 (a 20-mins standup)
 Deployment time - Tuesday midnight (easier delivery; each team member can make functional tests, see bugs)
-In-team communication - frontend and backend teams communicate between themselves.
+In-team communication - frontend and backend teams communicate between themselves on ad hoc basis.
 
 
-**Questions to clarify/issues to open:**
-- is a progressive web application (PWA) allowed? 
-- team members switching between front end/ back end or not?
-- set the standard for branch and commit naming
-- decide on Spring Boot, Java version, and frontend technologies (depends on if PWA is allowed or not)
+**Questions to clarify/issues to open/suggestions:**
+- Q: is a progressive web application (PWA) allowed? 
+- Q: team members switching between front end/ back end or not?
+- I: set the standard for branch and commit naming
+- Q: decide on Spring Boot, Java version, and frontend technologies (depends on if PWA is allowed or not)
+- S: check out other people's repos for ideas (including from previous years)
 
 
 
