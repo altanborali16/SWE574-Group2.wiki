@@ -30,7 +30,8 @@ Postman collection is on the GitHub, organized and version-controlled, with all 
 Backend team tests both backend and frontend before commit
 
 
-**Version control: **the team will have two branches: main and develop branch. 
+**Version control:**
+The team will have two branches: **main** and **develop** branch. 
 The team works with the develop branch; they pull from it and then branch off to work on a feature (a feature consists of several issues) and bug fixes. After developer code review and ensuring that everything works, the developer commits all to his/her feature branch; the feature branch then is merged with develop branch by the DevOps
 ![image](https://github.com/user-attachments/assets/65418ba2-661a-4aec-87f1-42f454b16d0d)
 
