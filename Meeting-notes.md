@@ -48,7 +48,7 @@ In-team communication - frontend and backend teams communicate between themselve
 - Q: team members switching between front end/ back end or not?
 - I: set the standard for branch and commit naming
 - Q: decide on Spring Boot, Java version, and frontend technologies (depends on if PWA is allowed or not)
-- S: check out other people's repos for ideas (including from previous years)
+- S: check out GitHub repos for best practices
 
 ***
 
