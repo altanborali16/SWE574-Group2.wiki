@@ -1,4 +1,6 @@
 ### September 28, 2024
+**[Agenda]**(https://github.com/altanborali16/SWE574-Group2/issues/5#issue-2546069441)
+**Present:** all team
 
 ### Decisions: 
 
@@ -44,11 +46,11 @@ In-team communication - frontend and backend teams communicate between themselve
 
 
 **Questions to clarify/issues to open/suggestions:**
-- Q: is a progressive web application (PWA) allowed? 
-- Q: team members switching between front end/ back end or not?
-- I: set the standard for branch and commit naming
-- Q: decide on Spring Boot, Java version, and frontend technologies (depends on if PWA is allowed or not)
-- S: check out GitHub repos for best practices
+* Q: is a progressive web application (PWA) allowed? A: Yes, provided it serves the specific needs of mobile/web version users
+* Q: team members switching between front end/ back end or not? A: Yes
+* I: set the standard for branch and commit naming (issue opened)
+* Q: decide on Spring Boot, Java version, and frontend technologies (depends on if PWA is allowed or not)
+* S: check out GitHub repos for best practices
 
 ***
 
