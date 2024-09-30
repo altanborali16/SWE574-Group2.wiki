@@ -1,5 +1,5 @@
 ### September 28, 2024
-**[Agenda]**(https://github.com/altanborali16/SWE574-Group2/issues/5#issue-2546069441)
+[Agenda](https://github.com/altanborali16/SWE574-Group2/issues/5#issue-2546069441)<br>
 **Present:** all team
 
 ### Decisions: 
