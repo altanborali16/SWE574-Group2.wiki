@@ -11,7 +11,7 @@ In brackets is the name of the team member who can/want also work on that sub-te
 * Code reviewers - frontend and backend dev teams review their respective codes in pairs
 
 ### Schedule and communication [(source)](https://github.com/altanborali16/SWE574-Group2/wiki/Meeting-notes):<br>
-**Weekly meetings **
+**Weekly meetings**
 * Mondays at SWE574 course time
 * Tuesdays 21:30 (a 20-mins standup)
 
