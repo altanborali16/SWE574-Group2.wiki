@@ -77,6 +77,7 @@ The system shall be a **mobile-friendly, progressive web application**, accessib
 ### VII.A. Creating a Community
 
 1. Any user registered and logged in the system may create an unlimited number of communities.
+1. When a user creates a community, the system shall request the user to select a name, description, and topic tags (labels). 
 1. When a user creates a community, the system shall assign the role "community administrator" to that user. 
 1. The system shall offer a template community profile to be filled in by the user in order to create a community; this will ensure consistency in appearance and structure across the communities on the platform.
 1. When a user is creating a community, the system shall check that the community name is unique. 
