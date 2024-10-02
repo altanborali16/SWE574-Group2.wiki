@@ -1,4 +1,4 @@
-30/09/2024 2nd week
+**30/09/2024 2nd week @efestrikesback's notes**
 
 ### Recommendation System
 Community Recommendation
