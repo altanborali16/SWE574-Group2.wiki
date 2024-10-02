@@ -2,8 +2,8 @@
 
 **Recommendation System**
 
-Community Recommendation
-User Recommendation
+* Community Recommendation
+* User Recommendation
 
 **User Profile Enrichment**
 
