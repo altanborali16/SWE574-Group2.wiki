@@ -54,5 +54,19 @@ In-team communication - frontend and backend teams communicate between themselve
 
 ***
 
+### October 1, 2024
 
+**Backend project final decision**
+Start from scratch, and re-use code from other repos (explanation: the project's purpose is to serve both web and mobile clients; rework for this will take more time than building a project from scratch).
 
+**Discussion about new requirements given during class at the 2nd week (October 3, 2024)**
+We have discussed the new set of (requirements)[(https://github.com/altanborali16/SWE574-Group2/wiki/Elicitation-Notes#30092024-2nd-week)] and decided to add all team members to the design process to find good solutions for backend function design. Efe and Feridun will be the main backend developers for the new requirements.
+
+**Discussion on deadline time for the completion of missing features (from the previous term) backend project**
+WIP WIP
+
+**Discussion mockup creation for flows**
+Enes will be the lead designer for mockup designs. All team members are responsible for contributing to & discussing flows.
+
+**Finalization of PWA or mobile app question**
+We will move on with PWA considering the teams's experience level, and the time it takes to develop a separate mobile application. We have compared the Reddit mobile app and the Reddit web app mobile view and decided that the mobile app has no clear advantage over the mobile view of the web app.
