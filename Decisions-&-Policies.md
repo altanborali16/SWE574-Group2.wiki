@@ -19,4 +19,8 @@ In brackets is the name of the team member who can/want also work on that sub-te
 Tuesday midnight
 
 ### Issue, commit, and branch naming standards
-* Java naming convention [(source)](https://github.com/altanborali16/SWE574-Group2/wiki/Meeting-notes): <br>https://github.com/naming-convention/naming-convention-guides/tree/master/java
+* Java naming convention [(source)](https://github.com/naming-convention/naming-convention-guides/tree/master/java)
+* Commit naming simplified version of [(conventional commits)]
+* Branch naming practices are given in [(this website)](https://medium.com/@abhay.pixolo/naming-conventions-for-git-branches-a-cheatsheet-8549feca2534) 
+* We have decided to use Pascal case simple descriptive sentences for issue naming.
+
