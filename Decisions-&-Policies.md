@@ -1,7 +1,7 @@
 This page includes critical decisions (design, development etc) made during building.
 
 ### Initial team composition [(source)](https://github.com/altanborali16/SWE574-Group2/wiki/Meeting-notes):<br>
-In brackets is the name of the team member who can/want also work on that sub-team.
+In brackets is the name of the team member who can/wants also work on that sub-team.
 
 * Architecture - Efe
 * Backend - Feridun, Yana, Efe, (Altan), (Enes)
@@ -23,4 +23,15 @@ Tuesday midnight
 * Commit naming simplified version of [(conventional commits)]
 * Branch naming practices are given in [(this website)](https://medium.com/@abhay.pixolo/naming-conventions-for-git-branches-a-cheatsheet-8549feca2534) 
 * We have decided to use Pascal case simple descriptive sentences for issue naming.
+
+### Technology stack and their versions
+* Backend
+* Database Engine
+* Frontend
+
+### Progressive web app or a separate mobile application?
+* We have decided to use PWA ... (WIP explain or add source)
+
+### Building the backend on an existing project or building from scratch?
+* We have decided to build a clean backend considering new requirements. ... (WIP explain or add source)
 
