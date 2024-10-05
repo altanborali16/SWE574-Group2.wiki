@@ -17,3 +17,6 @@ In brackets is the name of the team member who can/want also work on that sub-te
 
 ### Deployment time [(source)](https://github.com/altanborali16/SWE574-Group2/wiki/Meeting-notes): <br>
 Tuesday midnight
+
+### Issue, commit, and branch naming standards
+* Java naming convention [(source)](https://github.com/altanborali16/SWE574-Group2/wiki/Meeting-notes): <br>https://github.com/naming-convention/naming-convention-guides/tree/master/java
