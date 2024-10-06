@@ -1,11 +1,11 @@
-# Software Requirements Specification: A Web-Based Community Platform
+# Software Requirements Specification: A Web-Based and Mobile-Friendly Community Platform
 
 ## Definition of a community within the system
 A community within this system is defined as a user-created, thematic space centered around a specific topic or interest. Communities are structured around posts, comments, and interactions that follow a predefined set of rules and guidelines. 
 
-## Purpose of the Web-Based Community Platform
+## Purpose of the Web-Based and Mobile-Friendly Community Platform
 
-The system of the web-based community platform shall provide a user with a wide array of pre-defined tools and options for selection to construct a community centered around a user-defined topic.
+The system of the community platform shall provide a user with a wide array of pre-defined tools and options for selection to construct a community centered around a user-defined topic.
 
 ## Platform Requirement
 
@@ -20,9 +20,6 @@ The system shall be a **mobile-friendly, progressive web application**, accessib
 
 1. For an unregistered/unlogged user, the front page shall present a selection of posts from the most active communities; this selection may include the most recent posts, most popular posts, and posts from communities geographically close to the location of the user.
 1. For registered/logged-in users, the home page shall present the updates (recent activities) from the communities this user is subscribed to.
-1. The system shall have a content recommendation mechanism and shall show personalized content (community posts) to users.
-1. The personalized content will be displayed on the homepage, and inside a community the user visits.
-1. The content recommendation mechanism may be based on user interests in the user profile; user location; user activity history; tags of posts created by the user; or recently popular posts based on all the aforementioned.
 
 ## III. Registration in the system
 
@@ -35,7 +32,7 @@ The system shall be a **mobile-friendly, progressive web application**, accessib
 
 1. The system shall authenticate users attempting to log in by the email and password they provided during registration.
 1. Users shall have the ability to recover their accounts through a secure account recovery process if they forget their login credentials.
-1. Authorization in the system shall use an industry-standard authorization protocol (such as OAuth 2.0)
+1. Authorization in the system shall use an industry-standard authorization protocol.
 
 ## V. Types of Users in the system
 
@@ -54,18 +51,19 @@ The system shall be a **mobile-friendly, progressive web application**, accessib
 1. Where a user follows other users, the followed users' posts shall be displayed on the follower's home page.
 1. Users shall be able to easily report other users' behaviour to the community moderator by sending the community moderator a direct message.
 
-## VI.B. Community app recommendation system
+## VI.B. System content recommendation system ([source)](https://github.com/altanborali16/SWE574-Group2/wiki/Elicitation-Notes)
 
 1. The system shall have a content recommendation mechanism.
 1. By leveraging the content recommendation mechanism, the system will show the user posts relevant to the user's interests. The recommended content will be displayed on the homepage, and inside a community the user visits.
-1. The content recommendation mechanism may be based on user interests in the user profile; user location; user activity history; tags of posts created by the user; or recently popular posts based on all the aforementioned.
-1. To facilitate content recommendation, the system may present the user with a list of interests to select when creating a user profile.
+1. When the user has not explicitly established their interests, their feed may include highly interacted or highly rated posts from other communities.
+1. The content recommendation mechanism may be based on user interests that the user selects when setting up the user profile; user location; user activity history; tags of posts created by the user; or recently popular posts based on all the aforementioned.
 
-## VI.C. Reputation mechanism
+## VI.C. Reputation mechanism/gamification ([source)](https://github.com/altanborali16/SWE574-Group2/wiki/Elicitation-Notes)
 
-1. The system shall have a system-wide reputation mechanism.
-1. The reputation mechanism shall be based on the number of upvotes received by a user for his/her posts.
-1. On a community level, the system shall allow the community administrator to award honour badges to users to mark their contribution to the community.
+1. The system shall have a system-wide reputation mechanism that uses system-wide badges.
+1. The system shall also have a community-specific reputation mechanism that uses community-specific badges.
+1. The system-wide reputation mechanism shall be based on the number of upvotes received by a user for his/her posts.
+1. On a community level, the system shall allow the community administrator and community moderators to award honour badges to users to mark their contributions to the community.
 
 ## VII. Community Administration
 
