@@ -25,15 +25,15 @@
   
 ***
 
- Community app recommendation system
-The system shall have a content recommendation mechanism.
-By leveraging the content recommendation mechanism, the system will show the user posts relevant to the user's interests. The recommended content will be displayed on the homepage, and inside a community the user visits.
-The content recommendation mechanism may be based on user interests in the user profile; user location; user activity history; tags of posts created by the user; or recently popular posts based on all the aforementioned.
-To facilitate content recommendation, the system may present the user with a list of interests to select when creating a user profile.
+### Community app recommendation system
+* The system shall have a content recommendation mechanism.
+* By leveraging the content recommendation mechanism, the system will show the user posts relevant to the user's interests. The recommended content will be displayed on the homepage, and inside a community the user visits.
+* The content recommendation mechanism may be based on user interests in the user profile; user location; user activity history; tags of posts created by the user; or recently popular posts based on all the aforementioned.
+* To facilitate content recommendation, the system may present the user with a list of interests to select when creating a user profile.
 
-Reputation mechanism
-The system shall have a system-wide reputation mechanism.
-The reputation mechanism shall be based on the number of upvotes received by a user for his/her posts.
-On a community level, the system shall allow the community administrator to award honour badges to users to mark their contribution to the community.
+### Reputation mechanism
+* The system shall have a system-wide reputation mechanism.
+* The reputation mechanism shall be based on the number of upvotes received by a user for his/her posts.
+* On a community level, the system shall allow the community administrator to award honour badges to users to mark their contribution to the community.
 
 @kotobusdriver's notes
