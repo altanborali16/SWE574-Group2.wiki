@@ -29,9 +29,9 @@ Tuesday midnight
 * Database Engine
 * Frontend
 
-### Progressive web app or a separate mobile application?
-* We have decided to use PWA ... (WIP explain or add source)
+### Application type 
+* The application will be a progressive web application.
 
-### Building the backend on an existing project or building from scratch?
-* We have decided to build a clean backend considering new requirements. ... (WIP explain or add source)
+### Development approach Building the backend on an existing project or building from scratch?
+* The application will be built anew (not building on the previous project) considering the new requirements.
 
