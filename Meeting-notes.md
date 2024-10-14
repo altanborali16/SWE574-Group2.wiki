@@ -87,8 +87,8 @@ We will move on with PWA considering the teams's experience level, and the time 
 * Draft a work plan ahead of October 21.
 
 **Decision points:**
-Assign responsibilities for the tasks above
-Efe and Feridun, as the main backend developers for the new requirements, to drive backend activities, and activities to showcase the new features (badges and recommendations).
+* Assign responsibilities for the tasks above
+* Efe and Feridun, as the main backend developers for the new requirements, to drive backend activities, and activities to showcase the new features (badges and recommendations).
 
 **Presentation Plan**
 
