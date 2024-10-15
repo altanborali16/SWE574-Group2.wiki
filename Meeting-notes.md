@@ -73,6 +73,29 @@ We will move on with PWA considering the teams's experience level, and the time 
 
 ***
 
+### October 12, 2024
+
+The frontend team had a meeting on 12 October to discuss the following agenda points.
+
+Agenda:
+
+1. Discussion on Frontend Designs and Project Requirements
+2. Badge System Design for Communities
+3. Community Recommendation System Design
+4. Frontend Project Creation and Structure
+
+* The meeting started with a discussion on the frontend designs for our current project. The primary focus was on ensuring that the proposed designs align with the requirements provided by the customer. Our main focus was on achieving responsiveness throughout all the project as the customer wants to see the product as a web app.
+
+* Following the design discussion, we transitioned into a detailed review of the badge system. Given the requirements, we deliberated on how to best present the badge system to users in an engaging and visually appealing manner. We explored several options for displaying community badges to users and concluded that showcasing them on the community's homepage would be the most effective approach. While this is our initial plan, we look forward to meeting with the backend team to evaluate whether this idea is feasible from a backend implementation perspective.
+
+* The third point on the agenda was the community recommendation system. This system is intended to enhance user engagement by providing personalized suggestions based on user activity. We brainstormed several factors that would feed the recommendation algorithm, such as user interactions and user activity.We concluded that the best and most efficient way to implement the recommendation system is to suggest communities to users based on their membership in other communities. Since all communities will be tagged to help identify them, the recommendation system can use these tags to suggest relevant communities to users based on their interests and existing memberships. However, this is also subject to change based on the discussion we are planning to carry out with our backend team. 
+
+* Lastly, Altan and Enes worked on creating the frontend project and establishing its initial structure through a pair programming session. 
+
+
+
+***
+
 ### October 14, 2024
 
 **Workplan ahead of the customer presentation on October, 21**
