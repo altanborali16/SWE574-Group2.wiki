@@ -83,7 +83,7 @@ We will move on with PWA considering the teams's experience level, and the time 
 * Prepare a high-level design diagram for the system as is, based on the class diagram - Yana
 * Conceptualize and prepare a high-level diagram for new gamification (badges) and recommendation mechanisms - Feridun (in consultation with Efe)
 * Prepare page mockups to illustrate gamification (badges) and recommendation mechanisms - Enes (in consultation with Feridun)
-* Prepare user scenarios, including new features - Yana & Aliser
+* Prepare user scenarios, including new features - Yana & Aliser (in consultation with Feridun)
 * Prepare questions to the customer, and lessons learned - ALL, on github discussion
 * Draft a work plan ahead of October 21 - ALL (during the dry-run on Sunday, October 20)
 
