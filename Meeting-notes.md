@@ -77,25 +77,23 @@ We will move on with PWA considering the teams's experience level, and the time 
 
 **Workplan ahead of the customer presentation on October, 21**
 
-* Commit backend from the previous semester to github
-* Complete frontend for login/signup page 
-* Connect login/singup page to backend 
-* Prepare a high-level design diagram for the system as is
-* Prepare a high-level diagram (eg., activity diagram) for new features to be introduced: gamification (badges) and recommendation mechanisms
-* Prepare user scenarios and page mockups to illustrate gamification (badges) and recommendation mechanisms
-* Prepare questions to the customer
-* Draft a work plan ahead of October 21.
+* Commit backend from the previous semester to github - Efe
+* Complete frontend for login/signup page - Altan & Enes
+* Connect login/singup page to backend - Efe
+* Prepare a high-level design diagram for the system as is, based on the class diagram - Yana
+* Conceptualize and prepare a high-level diagram for new gamification (badges) and recommendation mechanisms - Feridun (in consultation with Efe)
+* Prepare page mockups to illustrate gamification (badges) and recommendation mechanisms - Enes (in consultation with Feridun)
+* Prepare user scenarios, including new features - Yana & Aliser
+* Prepare questions to the customer, and lessons learned - ALL, on github discussion
+* Draft a work plan ahead of October 21 - ALL (during the dry-run on Sunday, October 20)
 
-**Decision points:**
-* Assign responsibilities for the tasks above
-* Efe and Feridun, as the main backend developers for the new requirements, to drive backend activities, and activities to showcase the new features (badges and recommendations).
 
 **Presentation Plan**
 
-* High-level design diagram for the system as is
-* Live login/signup PWA page
+* High-level design diagram for the system as is 
+* Live login/signup PWA page with backend
 * Mockups of user feed/user profile/community pages, showing elements of new features
-* A high-level diagram (eg., activity diagram) for new features 
+* A high-level diagram for new features 
 * Questions to the customer
 * Assessment of the progress achieved so far: what worked and what needs improvement
 * Workplan for the weeks after October 21.
