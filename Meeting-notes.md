@@ -4,7 +4,7 @@
 
 ### Decisions: 
 
-**Approach:** start from scratch, re-use code from other repos (explanation: the project's purpose is to serve both web and mobile clients; rework for this will take more time than building a project from scratch).
+**Approach:** re-use code from other repos (explanation: the project's purpose is to serve both web and mobile clients; rework for this will take more time than building a project from scratch).
 
 **Team roles:** team members will have specialisations, but every team member should have a chance to work on design, frontend, backend, and documentation. 
 Everybody is responsible for knowledge sharing about the project/technologies.
