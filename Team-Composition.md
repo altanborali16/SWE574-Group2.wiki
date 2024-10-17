@@ -30,4 +30,4 @@ _In brackets is the name of the team member who can/wants also work on that sub-
 | Project Communicator|      |         |      |   X   |        |       |
 | Design              |      |         |  X   |       |        |   X   |
 | Project Manager     |      |         |      |   X   |        |       |
-| Documentation       |      |         |  X   |       |        |   X   |
+| Documentation       |      |         |  X   |       |        |   X   | 
