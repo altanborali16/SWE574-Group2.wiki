@@ -7,7 +7,7 @@ Group 2 is consisted of 6 members.
 1. ALTAN BORALI
 1. FERİDUN BERK AKYOL
 
-## Initial Team Composition
+## Initial Team Composition [(Source)](https://github.com/altanborali16/SWE574-Group2/wiki/Meeting-notes):<br>
 
 * Architecture - Efe
 * Backend - Feridun, Yana, Efe, (Altan), (Enes)
