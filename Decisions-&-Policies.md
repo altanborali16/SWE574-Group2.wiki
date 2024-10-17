@@ -32,6 +32,6 @@ Tuesday midnight
 ### Application type 
 * The application will be a progressive web application.
 
-### Development approach Building the backend on an existing project or building from scratch?
-* The application will be built anew (not building on the previous project) considering the new requirements.
+### Development approach 
+* The application will build on the previous semester project and accommodate the new requirements.
 
