@@ -1,5 +1,5 @@
 ## UI mockup designs
-**Login/register screen**
+**Login/register screens**
 ![image](https://github.com/user-attachments/assets/478a7a78-90f1-4076-9c03-994e2d88c705)
 
 **Communities page**
