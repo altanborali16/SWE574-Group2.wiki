@@ -17,3 +17,17 @@ Group 2 is consisted of 6 members.
 * Code reviewers - frontend and backend dev teams review their respective codes in pairs
 
 _In brackets is the name of the team member who can/wants also work on that sub-team._
+
+## Responsibilities
+
+| Responsibility      | Efe  | Feridun | Yana | Altan | Alişer | Enes  |
+|---------------------|------|---------|------|-------|--------|-------|
+| Architecture        |  X   |         |      |       |        |       |
+| Backend             |  X   |    X    |  X   |  (X)  |        |  (X)  |
+| Frontend            |      |   (X)   |      |   X   |   X    |   X   |
+| Deployment & DevOps |      |    X    |      |  (X)  |        |       |
+| Code Reviewer       |  X   |    X    |  X   |   X   |   X    |   X   |
+| Project Communicator|      |         |      |   X   |        |       |
+| Design              |      |         |  X   |       |        |   X   |
+| Project Manager     |      |         |      |   X   |        |       |
+| Documentation       |      |         |  X   |       |        |   X   |
