@@ -49,14 +49,14 @@ The system shall be a **mobile-friendly, progressive web application**, accessib
 1. Users shall not be able to send direct messages to each other.
 1. Users shall be able to report other users' posts to the community moderator by flagging offensive posts. The system in this case will send the community moderator an automated direct message.
 
-## VI.B. System content recommendation system ([source)](https://github.com/altanborali16/SWE574-Group2/wiki/Elicitation-Notes)
+## VI.B. System content recommendation system ([source)](https://github.com/altanborali16/SWE574-Group2/wiki/Elicitation-Notes), Work-in-Progress
 
 1. The system shall have a content recommendation mechanism.
 1. By leveraging the content recommendation mechanism, the system will show the user posts relevant to the user's interests. The recommended content will be displayed on the homepage, and inside a community the user visits.
 1. When the user has not explicitly established their interests, their feed may include highly interacted or highly rated posts from other communities.
 1. The content recommendation mechanism may be based on user interests that the user selects when setting up the user profile; user location; user activity history; tags of posts created by the user; or recently popular posts based on all the aforementioned.
 
-## VI.C. Reputation mechanism/gamification ([source)](https://github.com/altanborali16/SWE574-Group2/wiki/Elicitation-Notes)
+## VI.C. Reputation mechanism/gamification ([source)](https://github.com/altanborali16/SWE574-Group2/wiki/Elicitation-Notes), Work-in-Progress
 
 1. The system shall have a system-wide reputation mechanism that uses system-wide badges.
 1. The system shall also have a community-specific reputation mechanism that uses community-specific badges.
