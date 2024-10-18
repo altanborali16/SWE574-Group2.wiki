@@ -27,7 +27,6 @@ The system shall be a **mobile-friendly, progressive web application**, accessib
 1. To facilitate content recommendation, the system may present the user with a list of interests to select when creating a user profile.
 1. After the user has registered, the system creates his/her minimal user profile with the information the user provided during the registration.
 
-
 ## IV. Authentication (logging-in) and authorization in the system
 
 1. The system shall authenticate users attempting to log in by the email and password they provided during registration.
@@ -93,7 +92,6 @@ See also VII.F. - Moderation within Communities
 1. In a private community, all user posts shall be private and visible only to the community members.
 1. In a private community, all comments and reactions to posts shall also be private and visible only to the community members.
 
-
 ### VII.D. Deleting a Community
 
 1. The system shall not provide any mechanism to delete a community once it is created.
@@ -109,7 +107,6 @@ See also VII.F. - Moderation within Communities
 
 ### VII.F. Moderation within Communities
 
-1. Community rules and guidelines shall be prominently displayed for new members upon joining and accessible at all times to all community members.
 1. A community onwer may assign the role of community moderator to any community member, as well as to himself/herself. 
 1. A community moderator may delete posts and comments that contain offensive content. 
 1. The community moderator and community owner may kick a community member out of a community. 
