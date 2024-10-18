@@ -77,7 +77,7 @@ We will move on with PWA considering the teams's experience level, and the time 
 ### October 12, 2024
 
 The frontend team had a meeting on 12 October to discuss the following agenda points.
-**Present: ** Altan, Enes
+**Present:** Altan, Enes
 
 Agenda:
 
