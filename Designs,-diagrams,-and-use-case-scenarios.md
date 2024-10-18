@@ -102,6 +102,27 @@
 ![SWE574_activity-diagrams-User scenario 3   4](https://github.com/user-attachments/assets/8c31b468-04c4-438f-859c-d92e5ac975bc)
 
 
+**Use-case Scenario #5: Kicking a Member Out**  
+**USER**: Ali, Moderator  
+**ROLE**: Ali wants to remove an inactive user from his community.
+
+**PRE-CONDITION**: Ali is a moderator in the "Fitness Freaks" community.
+
+**ACTIONS (Completed)**:  
+1. Ali navigates to the "Members" tab in the community management panel.
+2. He clicks the dropdown menu next to an inactive member’s name and selects "Kick out member."
+
+**SYSTEM RESPONSE**:  
+- The member’s name disappears from the list.
+
+**ACCEPTANCE CRITERIA**:  
+- The inactive user is removed from the community, and the list updates without the removed member.
+
+**Use-case Scenario #5: Kicking a Member Out: Activity Diagram**
+
+![SWE574_activity-diagrams-User scenario 5](https://github.com/user-attachments/assets/dd6d1c0c-6f68-435d-b633-e8692887c857)
+
+
 ## UI mockup designs
 **Login/register screens**
 ![image](https://github.com/user-attachments/assets/478a7a78-90f1-4076-9c03-994e2d88c705)
