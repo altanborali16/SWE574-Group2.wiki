@@ -1,6 +1,6 @@
 ### September 28, 2024
 [Agenda](https://github.com/altanborali16/SWE574-Group2/issues/5#issue-2546069441)<br>
-**Present:** all team
+**Present:** entire team
 
 ### Decisions: 
 
@@ -55,6 +55,7 @@ In-team communication - frontend and backend teams communicate between themselve
 ***
 
 ### October 1, 2024
+**Present:** entire team
 
 **Backend project final decision**
 Start a new project by reusing code from other repos (explanation: the project's purpose is to serve both web and mobile clients; rework for this will take more time than building a project).
@@ -76,6 +77,7 @@ We will move on with PWA considering the teams's experience level, and the time 
 ### October 12, 2024
 
 The frontend team had a meeting on 12 October to discuss the following agenda points.
+**Present: ** Altan, Enes
 
 Agenda:
 
@@ -97,6 +99,7 @@ Agenda:
 ***
 
 ### October 14, 2024
+**Present**: entire team, apart from Efe
 
 **Workplan ahead of the customer presentation on October, 21**
 
