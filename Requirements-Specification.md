@@ -46,10 +46,8 @@ The system shall be a **mobile-friendly, progressive web application**, accessib
 
 ## VI.A. User Communication in the System
 
-1. Users across the system shall be able to message one another by sending direct messages via asynchronous communication means, without the expectation of immediate response. 
-1. A user may follow any other user registered in the system, thus becoming a follower. 
-1. Where a user follows other users, the followed users' posts shall be displayed on the follower's home page.
-1. Users shall be able to report other users' behaviour to the community moderator by sending the community moderator a direct message.
+1. Users shall not be able to send direct messages to each other.
+1. Users shall be able to report other users' posts to the community moderator by flagging offensive posts. The system in this case will send the community moderator an automated direct message.
 
 ## VI.B. System content recommendation system ([source)](https://github.com/altanborali16/SWE574-Group2/wiki/Elicitation-Notes)
 
@@ -63,13 +61,13 @@ The system shall be a **mobile-friendly, progressive web application**, accessib
 1. The system shall have a system-wide reputation mechanism that uses system-wide badges.
 1. The system shall also have a community-specific reputation mechanism that uses community-specific badges.
 1. The system-wide reputation mechanism shall be based on the number of upvotes received by a user for his/her posts.
-1. On a community level, the system shall allow the community onwer and community moderators to award honour badges to users to mark their contributions to the community.
+1. On a community level, the system shall allow the community owner and community moderators to award honour badges to users to mark their contributions to the community.
 
 ## VII. Community Administration
 
 1. Any community may have an unlimited number of community moderators. 
 1. The community owner may leave the community he/she created. Before doing so, he/she shall designate at least one member of the community as a community owner. 
-1. The community owner shall not have the right to unsubscribe community members.
+See also VII.F. - Moderation within Communities
 
 
 ### VII.A. Creating a Community
@@ -81,17 +79,17 @@ The system shall be a **mobile-friendly, progressive web application**, accessib
 1. When a user is creating a community, the system shall check that the community name is unique. 
 1. When a user is creating a community, the minimum information to complete the creation process shall be entering the community name, community description and setting the community visibility in the relevant fields of the community profile.
 1. A community shall have two visibility modes: public and private.
-1. The community onwer shall be able to create and save a template for all posts in that community.
+1. The community owner shall be able to create and save a template for all posts in that community.
 
 ### VII.B. Editing a Community
-1. After a community is created, the community owner shall be able to edit the text in its profile fields; the community onwer shall not be able to edit the name of the community.
+1. After a community is created, the community owner shall be able to edit the text in its profile fields; the community owner shall not be able to edit the name of the community.
 
 ### VII.C. Community visibility
 
 1. When creating a community, the user may make the community either public or private. 
 1. A public community shall be open for subscription to all registered and logged system users.
 1. All posts in the public community shall be public and visible to all system users irrespective of the registration or logged-in status.
-1. If the community is private, only its name and description shall be public and visible to all system users irrespective of registration or login status.
+1. If the community is private, only its name, description, and number of members shall be public and visible to all system users irrespective of registration or login status.
 1. In a private community, all user posts shall be private and visible only to the community members.
 1. In a private community, all comments and reactions to posts shall also be private and visible only to the community members.
 
@@ -114,10 +112,8 @@ The system shall be a **mobile-friendly, progressive web application**, accessib
 1. Community rules and guidelines shall be prominently displayed for new members upon joining and accessible at all times to all community members.
 1. A community onwer may assign the role of community moderator to any community member, as well as to himself/herself. 
 1. A community moderator may delete posts and comments that contain offensive content. 
-1. Types of offensive content shall be described in the community rules. 
-1. A moderator shall be able to suspend community members by temporarily blocking their ability to post new content, react to new content, or reply to new content. 
-1. A moderator shall hold an exclusive right to unsubscribe a community member.
-
+1. The community moderator and community owner may kick a community member out of a community. 
+1. The community owner can kick out a moderator. 
 
 ## VIII. Communication in Communities
 
@@ -137,8 +133,9 @@ The system shall be a **mobile-friendly, progressive web application**, accessib
 ### VIII.C. Interaction within Communities
 
 1. Community members shall be able to leave comments on posts in the communities. 
+1. Users can edit their own comments, and when a comment is edited, the system automatically adds an "Edited".
 1. The system shall support multimedia posts, allowing users to include images, videos, and links within their posts.
-1. A community member may upvote any number of posts of other users in the communities that the member is subscribed to.
+1. A community member may upvote and downvote any number of posts of other users in the communities that the member is subscribed to.
 1. Community members shall be able to flag posts and comments that contain offensive content. 
 1. The system shall notify the community moderator(s) about flagged posts and comments by sending them an automated direct message with the following structure: "[Community member username] flagged [link to flagged content]"
 
