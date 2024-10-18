@@ -27,11 +27,11 @@ The system shall be a **mobile-friendly, progressive web application**, accessib
 1. To facilitate content recommendation, the system may present the user with a list of interests to select when creating a user profile.
 1. After the user has registered, the system creates his/her minimal user profile with the information the user provided during the registration.
 
-## IV. Authentication (logging-in) and authorization in the system
+## IV. Authentication (logging-in)
 
 1. The system shall authenticate users attempting to log in by the email and password they provided during registration.
 1. Users shall have the ability to recover their accounts through a secure account recovery process if they forget their login credentials.
-1. Authorization in the system shall use an industry-standard authorization protocol.
+
 
 ## V. Types of Users in the system
 
