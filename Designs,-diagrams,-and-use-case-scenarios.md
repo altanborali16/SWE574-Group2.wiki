@@ -1,5 +1,8 @@
 ## High-level system design
 
+### Use-case diagram
+![use-case-diagram](https://github.com/user-attachments/assets/48722c34-aceb-4b21-8b8a-d9194022cbbc)
+
 
 ## Use-case scenarios and activity diagrams
 
