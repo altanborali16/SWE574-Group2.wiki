@@ -1,7 +1,7 @@
 ## High-level system design
 
 
-## Use-case scenarios and designs
+## Use-case scenarios and activity diagrams
 
 **Use-case Scenario #0: Login and Registration: Activity Diagram**
 ![SWE574_activity-diagrams-User scenario 0](https://github.com/user-attachments/assets/6dfbcfdc-9867-4350-87f9-52241d65583d)
