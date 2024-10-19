@@ -3,17 +3,22 @@ This page includes critical decisions (design, development etc) made during buil
 ### Initial team composition [(source)](https://github.com/altanborali16/SWE574-Group2/wiki/Meeting-notes):<br>
 In brackets is the name of the team member who can/wants also work on that sub-team.
 
-* Architecture - Efe
-* Backend - Feridun, Yana, Efe, (Altan), (Enes)
-* Frontend - Altan, Aliser, Enes, (Feridun)
-* Deployment and DevOps - Feridun, (Altan)
-* Project communicator - Altan
-* Code reviewers - frontend and backend dev teams review their respective codes in pairs
+| Responsibility          | Efe | Feridun | Yana | Altan | Aliser | Enes |
+|-------------------------|-----|---------|------|-------|--------|------|
+| Architecture            | X   |         |      |       |        |      |
+| Backend                 | X   | X       | X    | (X)   |        | (X)  |
+| Frontend                |     | (X)     |      | X     |   X    | X    |
+| Deployment & DevOps     |     | X       |      | (X)   |        |      |
+| Code Reviewer           | X   | X       | X    |  X    | X      | X    |
+| Project Communicator    |     |         |      | X     |        |      |
+| Project Manager         |     |         |      | X     |        |      |
+| Design and documentation|     |         | X    |       |        |      |
+
 
 ### Schedule and communication [(source)](https://github.com/altanborali16/SWE574-Group2/wiki/Meeting-notes):<br>
 **Weekly meetings**
 * Mondays at SWE574 course time
-* Tuesdays 21:30 (a 20-mins standup)
+* Thursdays 21:30 (a 20-mins standup)
 
 ### Deployment time [(source)](https://github.com/altanborali16/SWE574-Group2/wiki/Meeting-notes): <br>
 Tuesday midnight
@@ -22,12 +27,16 @@ Tuesday midnight
 * Java naming convention [(source)](https://github.com/naming-convention/naming-convention-guides/tree/master/java)
 * Commit naming simplified version of [(conventional commits)]
 * Branch naming practices are given in [(this website)](https://medium.com/@abhay.pixolo/naming-conventions-for-git-branches-a-cheatsheet-8549feca2534) 
-* We have decided to use Pascal case simple descriptive sentences for issue naming.
+* Branch naming examples:  
+We use 4 tags, fix, feature, release and docs. We will include the author, the issue number and a simple explanation  
+_docs/efe-8-add-naming-conventions_ : updating a document that is subject version control, issue number 8, Efe is the author  
+_feature/altan-9-badge-system_ : a simple feature with issue number 9, Altan is the author  
+* We use Pascal case simple descriptive sentences for issue naming.
 
 ### Technology stack and their versions
-* Backend
-* Database Engine
-* Frontend
+* Backend: Java, minimum 17.0, Spring Boot
+* Database Engine: PostgreSQL
+* Frontend: 
 
 ### Application type 
 * The application will be a progressive web application.
