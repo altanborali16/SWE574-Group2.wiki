@@ -12,7 +12,7 @@ In brackets is the name of the team member who can/wants also work on that sub-t
 | Code Reviewer           | X   | X       | X    |  X    | X      | X    |
 | Project Communicator    |     |         |      | X     |        |      |
 | Project Manager         |     |         |      | X     |        |      |
-| Design and documentation|     |         | X    |       |        |      |
+| Design and documentation|     |         | X    |       | X      | X    |
 
 
 ### Schedule and communication [(source)](https://github.com/altanborali16/SWE574-Group2/wiki/Meeting-notes):<br>
