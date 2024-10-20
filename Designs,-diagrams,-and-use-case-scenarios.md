@@ -6,7 +6,7 @@
 
 ## Use-case scenarios and activity diagrams
 
-**Use-case Scenario #0: Login and Registration: Activity Diagram**
+**Use-case Scenario #0: Login and Registration: Activity Diagram**  
 ![SWE574_activity-diagrams-User scenario 0](https://github.com/user-attachments/assets/6dfbcfdc-9867-4350-87f9-52241d65583d)
 
 
@@ -119,8 +119,125 @@
 - The inactive user is removed from the community, and the list updates without the removed member.
 
 **Use-case Scenario #5: Kicking a Member Out: Activity Diagram**
-
 ![SWE574_activity-diagrams-User scenario 5](https://github.com/user-attachments/assets/dd6d1c0c-6f68-435d-b633-e8692887c857)
+
+**Use-case Scenario #6: Editing a Profile**  
+**USER**: Zeynep, Social Network User  
+**ROLE**: Zeynep wants to update her profile picture.
+
+**PRE-CONDITION**: Zeynep is logged in.
+
+**ACTIONS (Completed)**:  
+1. Zeynep clicks on her profile icon and selects "Edit Profile" from the dropdown menu.
+2. She clicks the "Upload Profile Picture" button and selects a new image.
+3. She clicks "Save Changes."
+
+**SYSTEM RESPONSE**:  
+- After saving, the page reloads with the updated profile picture.
+- A message appears: "Profile updated successfully."
+- The new profile picture is immediately displayed in the navigation bar.
+
+**ACCEPTANCE CRITERIA**:  
+- Zeynep's profile picture is updated successfully and visible across the platform.
+
+**Use-case Scenario #6: Editing a Profile: Activity Diagram**
+![SWE574_activity-diagrams-User Scenario-6](https://github.com/user-attachments/assets/309d0ee9-da25-4ccb-b51c-719591d8900b)
+
+
+**Usecase Scenario #7: Advanced Search in Communities**  
+**USER**: Can, Researcher  
+**ROLE**: Can wants to find specific posts related to data science in various communities.
+
+**PRE-CONDITION**: Can is logged in.
+
+**ACTIONS (Not Completed)**:  
+1. Can clicks on the "Search" icon in the top navigation bar and selects "Advanced Search".
+2. He types "Data Science" in the search bar and selects and types relevant filters (e.g., communities, posts, authors).
+3. He selects “Science and Technology” label and he selects the date interval
+3. Can clicks "Search."
+
+**SYSTEM RESPONSE**:  
+- The system should display a loading spinner.
+- Search results should be displayed in a list format, showing titles and excerpts from matching posts or communities.
+
+**ACCEPTANCE CRITERIA**:  
+= All posts and communities related to "Data Science" are retrieved and displayed in an organized list.
+
+**Usecase Scenario #7: Advanced Search in Communities: Activity Diagram** 
+![SWE574_activity-diagrams-User Scenario-7](https://github.com/user-attachments/assets/0a0c382a-d4b4-4a04-ad54-fee5d866a191)
+
+
+**Usecase Scenario #8: Creating a Post Using a Template**
+**USER**: Ali, Community Member
+**ROLE**: Ali wants to create a post by using a post template in the community.
+
+**PRE-CONDITION**: Ali is an active user and logged in.
+
+**ACTIONS (Completed) **:
+-Ali navigates to the community he is a part of.
+-He clicks on the "New Post" button located at the top-right of the community feed.
+-A modal window opens where Ali selects a pre-defined post template from the dropdown menu.
+-He fills out the necessary fields in the template (e.g., Title: “Top 10 Hiking Tips,” Content: “Always carry a map, stay hydrated...").
+-Ali clicks the "Submit Post" button.
+
+**SYSTEM RESPONSE**:
+-After submission, a loading spinner appears on the "Submit Post" button.
+-A success notification pops up: "Your post has been successfully submitted."
+-The community feed refreshes, and Ali’s post appears at the top of the feed in the format defined by the template.
+**ACCEPTANCE CRITERIA**:
+-Ali’s post is successfully created and follows the selected post template.
+-The post is visible at the top of the community feed, and other members can interact with it (e.g., upvote, comment).
+
+**Usecase Scenario #8: Creating a Post Using a Template: Activity Diagram**
+![SWE574_activity-diagrams-User Scenario-8](https://github.com/user-attachments/assets/c4c25c4d-a562-4c8c-8eb3-256c3a6d2997)
+
+
+**Usecase Scenario #9: Upvoting a Post**  
+**USER**: Selin, Active Member  
+**ROLE**: Selin wants to upvote a post she likes in the "Music Lovers" community.
+
+**PRE-CONDITION**: Selin is logged in and is a member of the community.
+
+**ACTIONS (Completed)**:  
+1. Selin reads a post in the community.
+2. She clicks the upvote arrow next to the post.
+
+**SYSTEM RESPONSE**:  
+- After clicking, the upvote arrow changes color (e.g., blue), indicating the vote has been registered.
+- The vote count next to the arrow increases by one.
+
+**ACCEPTANCE CRITERIA**:  
+- The post’s upvote count increases by one, and Selin’s vote is registered.
+
+**Usecase Scenario #9: Upvoting a Post: Activity Diagram**  
+![SWE574_activity-diagrams-User Scenario-9](https://github.com/user-attachments/assets/db937655-9d66-44ca-a5fc-c6d819411927)
+
+
+**Usecase Scenario #10: Archiving Communities**  
+**USER**: Esen, Community Owner
+**ROLE**: Esen wants to archive  her community.
+
+**PRE-CONDITION**: Esen is Moderator and logged in.
+
+**ACTIONS (Completed)**:
+-Esen navigates to the "Manage Community" section of her community.
+-She clicks on the "Settings" tab within the management panel.
+-Esen scrolls down to find the "Archive Community" option and clicks it.
+-A confirmation modal pops up, asking: "Are you sure you want to archive this community?"
+-Esen clicks the "Confirm" button.
+
+**SYSTEM RESPONSE**:
+-After confirming, a loading spinner briefly appears on the "Confirm" button.
+-A green notification banner appears: "Community 'Tech Innovators' has been successfully archived."
+-The community becomes read-only, and a lock icon appears next to its name in the community list.
+-All posts and content remain visible but no further interactions (e.g., posts, comments, reactions) are allowed.
+
+**ACCEPTANCE CRITERIA**:
+-The community is successfully archived and becomes read-only for all users, including members and administrators.
+-The community remains visible and searchable depending on its privacy settings (public or private).
+
+**Usecase Scenario #10: Archiving Communities: Activity Diagram**  
+![SWE574_activity-diagrams-User Scenario-10](https://github.com/user-attachments/assets/ff03fe14-c174-4af9-a69e-0d6db27ed14b)
 
 
 ## UI mockup designs
