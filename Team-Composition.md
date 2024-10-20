@@ -28,6 +28,6 @@ _In brackets is the name of the team member who can/wants also work on that sub-
 | Deployment & DevOps |      |    X    |      |  (X)  |        |       |
 | Code Reviewer       |  X   |    X    |  X   |   X   |   X    |   X   |
 | Project Communicator|      |         |      |   X   |        |       |
-| Design              |      |         |  X   |       |        |   X   |
+| UI Design           |      |         |      |       |        |   X   |
 | Project Manager     |      |         |      |   X   |        |       |
-| Documentation       |      |         |  X   |       |        |   X   | 
+| Design & Document   |      |         |  X   |       |  (X)   |   X   | 
