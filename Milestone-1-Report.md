@@ -176,7 +176,7 @@ Milestone Review  - completed
 Individual Contributions  - completed  
 A pre-release version of your software  - completed; see details below  
 
-The chosen approach to development and the current state of progress requires that the team moves on very quickly in the next development phase. See workplan 
+The chosen approach to development and the current state of progress requires that the team moves on very quickly in the next development phase. See [workplan.  ](https://github.com/altanborali16/SWE574-Group2/wiki/Milestone-1-Report#work-plan)
 
 **Evaluation of tools and processes to manage the project:**
 1. The project processes are managed exclusively using github tools (issues, Wiki, discussions, and [Github Project](https://github.com/users/altanborali16/projects/1/views/2)). All team members are responsible for grooming the backlog of issues assigned to them. This eliminates the need for additional "housekeeping" during meetings.
