@@ -189,9 +189,9 @@ The chosen approach to development and the current state of progress requires th
 
 1. **Group Member Name: Altan** 
 * **Responsibilities:** Frontend development, code revision, project communicator, project manager.
-* **Main contributions:** The overall description of your contributions to the project for Customer Milestone 1.  
+* **Main contributions:** Initial creation of Login and Register pages. Code refactoring and pair coding with Enes. 
 
-* **Code-related significant issues:** The issues that you have personally resolved or reviewed that contribute to the code base demonstrated during the demo. You must provide the relevant PRs and commits.
+* **Code-related significant issues:** All the issues with a label "component : frontend" is either done, reviewed or pair coded by.
 
 * **Non-code-related significant issues:** The issues that you have personally resolved or reviewed, with brief explanations.
 
