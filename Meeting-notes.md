@@ -125,3 +125,24 @@ Agenda:
 * Workplan for the weeks after October 21.
 
 ***
+
+### October 20, 2024
+
+The devops team had a meeting on 20 October to discuss the following agenda points.
+**Present:** Feridun, Efe, Altan
+
+Agenda:
+
+1. Information sharing how to run backend and frontend
+2. Checking merge requests and resolve
+3. Merging frontend and backend to main
+4. Deployment   
+
+* A read.me prepared regarding to the frontend and backend(including which IDE should use)
+* After facing with few merge requests Efe will give team a small introduction and all branch actions (create branch, merge request etc.) will be done on Efe's supervision
+* Deployment is done with the lead of Feridun
+* Issues are checked and closed relevant issues 
+
+
+
+***
