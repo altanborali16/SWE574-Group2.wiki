@@ -166,14 +166,14 @@ Status: continuously updated
 
 ### Lessons learned (reflection)
 **Evaluation of deliverables status and impact on the project plan:**  
-List of Deliverables and their status:
-Software Requirements Specification  - partially completed, sections VI.B and VI.C are work-in-progress
-Software Design (UML diagrams)  - partially completed, except for new features (recommendations and badges)
-Scenarios and Mockups  - partially completed, except for new features (recommendations and badges)
-Project Plan, Communication Plan, Responsibility Assignment Matrix  - agreed and kept updated
-Weekly reports and any additional meeting notes  - continuously updated
-Milestone Review  - completed
-Individual Contributions  - completed
+List of Deliverables and their status:  
+Software Requirements Specification  - partially completed, sections VI.B and VI.C are work-in-progress  
+Software Design (UML diagrams)  - partially completed, except for new features (recommendations and badges)  
+Scenarios and Mockups  - partially completed, except for new features (recommendations and badges)  
+Project Plan, Communication Plan, Responsibility Assignment Matrix  - agreed and kept updated  
+Weekly reports and any additional meeting notes  - continuously updated  
+Milestone Review  - completed  
+Individual Contributions  - completed  
 A pre-release version of your software  - completed; see details below  
 
 The chosen approach to development and the current state of progress requires that the team moves on very quickly in the next development phase. See workplan 
