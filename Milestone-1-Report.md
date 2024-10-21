@@ -189,13 +189,13 @@ The chosen approach to development and the current state of progress requires th
 
 1. **Group Member Name: Altan** 
 * **Responsibilities:** Frontend development, code revision, project communicator, project manager.
-* **Main contributions:** Initial creation of Login and Register pages. Code refactoring and pair coding with Enes. 
+* **Main contributions:** Research and brief test page for pwa. Initial creation of Login and Register pages. Folder structure of frontend. Code refactoring and pair coding with Enes. 
 
 * **Code-related significant issues:** All the issues with a label "component : frontend" is either done, reviewed or pair coded by.
 
-* **Non-code-related significant issues:** The issues that you have personally resolved or reviewed, with brief explanations.
+* **Non-code-related significant issues:** Creating project on github, controlling the status of issues, adding issues to iterations. Joined Feridun's deployment process to understand how to deploy project.
 
-* **Pull requests that you have created, merged, and reviewed.** If you experienced any conflicts regarding the pull requests you have engaged in, briefly summarize the conflicts along with how they were resolved.
+* **Pull requests that you have created, merged, and reviewed.** I tried to merge initial-frontend branch to dev-frontend which I had conflicts and could not manage to resolve them, I asked Efe for help and thanks for him he manages my merge.
 
 * **Additional information:** Mention any additional task you have performed that is not listed above.
 
