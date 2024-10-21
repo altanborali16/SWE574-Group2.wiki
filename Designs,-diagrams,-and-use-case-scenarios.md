@@ -245,14 +245,15 @@
 ![image](https://github.com/user-attachments/assets/478a7a78-90f1-4076-9c03-994e2d88c705)
 
 **Communities page**
-![image](https://github.com/user-attachments/assets/73dc7a44-c959-414c-a366-cd1069f9f958)
+![image](https://github.com/user-attachments/assets/6ac2791d-5c02-4c90-a76b-a03f5d7f65ed)
 
 **Create community screen**
-![image](https://github.com/user-attachments/assets/73ded546-323a-4dd7-a7cc-2d477c91768d)
+![image](https://github.com/user-attachments/assets/ad1a28fb-4cd8-42a3-86b1-d1132b7c23de)
+
+
 
 **Community feed screen**
-![image](https://github.com/user-attachments/assets/b9e9ec4d-3ac4-4fb4-b1e4-f90f2984edc4)
-
+![image](https://github.com/user-attachments/assets/948a5133-7b76-4938-b1ca-1131b5829cab)
 
 ## Proof of concept login page written with React, for serving both web and mobile clients
 **The webpage in a desktop browser:**
