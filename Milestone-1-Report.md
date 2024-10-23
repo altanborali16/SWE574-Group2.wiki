@@ -225,15 +225,24 @@ The chosen approach to development and the current state of progress requires th
 
 4. **Group Member Name: Enes** 
 * **Responsibilities:** Frontend development, code revision, mockup design
-* **Main contributions:** The overall description of your contributions to the project for Customer Milestone 1.  
+* **Main contributions:** I was responsible for the initial development of the Login and Register pages. Additionally, I participated in code refactoring and collaborated with Altan through pair programming. You can see the UI designs [Here.](https://github.com/altanborali16/SWE574-Group2/wiki/Designs,-diagrams,-and-use-case-scenarios#ui-mockup-designs)
  
-* **Code-related significant issues:** The issues that you have personally resolved or reviewed that contribute to the code base demonstrated during the demo. You must provide the relevant PRs and commits.
+* **Code-related significant issues:** Understanding how Bootstrap works was a little bit challenging for me.I am still trying to improve myself. I also took some time to implement validations on the frontend as I did not know how to do it. I and Altan decided to use Yup library for implementing validations on the login/register pages so we have gone through some of Yup implementation videos from several sources.
 
-* **Non-code-related significant issues:** The issues that you have personally resolved or reviewed. With brief explanations.
- 
-* **Pull requests that you have created, merged, and reviewed.** If you experienced any conflicts regarding the pull requests you have engaged in, briefly summarize the conflicts along with how they were resolved.
+Here is the list of commits that is done by me as far as the frontend development is concerned.
 
-* **Additional information:** Mention any additional task you have performed that is not listed above.
+1. [Commit a44c6f](https://github.com/altanborali16/SWE574-Group2/commit/a44c6f5215cdcfd885d1fc17a8cd6b9374db9dfb) 
+2. [Commit afe0e2](https://github.com/altanborali16/SWE574-Group2/commit/afe0e2b254e7f40146f4edc9d24100b73cc57ca9) 
+3. [Commit d27555](https://github.com/altanborali16/SWE574-Group2/commit/d27555afded93492bed2bc899317f85c8ec4d015) 
+
+
+
+
+* **Non-code-related significant issues:** I gave several suggestions on how the recommendation system and badge system will work and how it's going to look like on the frontend.
+
+* **Pull requests that you have created, merged, and reviewed.** I have not took any role in pull requests as Altan did it.
+
+* **Additional information:** N/A
 
 
 5. **Group Member Name: Feridun** 
