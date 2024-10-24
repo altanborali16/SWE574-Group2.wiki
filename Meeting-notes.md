@@ -148,8 +148,8 @@ Agenda:
 
 ### October 23, 2024
 
-Lessons learned meeting
-**Present:** Aliser, Altan, Efe, Yana
+Lessons learned meeting  
+**Present:** Aliser, Altan, Efe, Yana  
 
 **Agenda:**
 
