@@ -7,15 +7,18 @@ This report is submitted by Group 2 of SWE574 course class of 2022, autumn 2024.
 
 ### Software Requirements Specification
 Link: https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification  
+
 Status: The requirement specification is inherited from the previous semester. Individual feature implementation status will be updated by November 4.
 Sections VI.B and VI.C capture the new requirements (badges and recommendation system), and are currently work-in-progress.
 
 ### Software Design (UML diagrams), use-case scenarios, wireframes
 Link: https://github.com/altanborali16/SWE574-Group2/wiki/Designs,-diagrams,-and-use-case-scenarios#use-case-scenarios-and-activity-diagrams  
-Status: to be updated by adding recommendation and gamification (badges) mechanisms
+
+Status: use-case scenarios will be supplemented with wireframes and updated by adding recommendation and gamification (badges) mechanisms by November 4.
 
 ### UI mockups
 Link: https://github.com/altanborali16/SWE574-Group2/wiki/Designs,-diagrams,-and-use-case-scenarios#ui-mockup-designs  
+ 
 Status: completed
 
 ### Project Plan, Communication Plan, Responsibility Assignment Matrix
@@ -26,30 +29,9 @@ Status: completed
 * December 16 - Product delivery   
 Status: agreed  
 
-**Internal milestones and deadlines:**
-Tentative project plan and scope of work:  
-| Task Description                                         | Oct 21-27 | Oct 28-Nov 3 | Nov 4-10 | Nov 11-17 | Nov 18-24 | Nov 25-Dec 1 | Dec 2-8  | Dec 9-16 | Dec 16  |
-|----------------------------------------------------------|-----------|--------------|----------|-----------|-----------|--------------|----------|----------|---------|
-| Design supporting entities/classes for gamification      | ███████   |              |          |           |           |              |          |          |         |
-| Implement user profile                                   | ███████   |              |          |           |           |              |          |          |         |
-| Implement RBAC                                           | ███████   |              |          |           |           |              |          |          |         |
-| Community creation, joining, and leaving                 | ███████   |              |          |           |           |              |          |          |         |
-| Unit & integration tests                                 | ███████   | ███████      | ███████  | ███████   | ███████   | ███████      | ███████  |          |         |
-| Implement user home page (feed)                          |           | ███████      |          |           |           |              |          |          |         |
-| Implement post templates                                 |           | ███████      |          |           |           |              |          |          |         |
-| Posts to community and reply to posts                    |           | ███████      |          |           |           |              |          |          |         |
-| Implement simple search                                  |           |              | ███████  |           |           |              |          |          |         |
-| Implement tags for recommendation mechanism              |           |              |          | ███████   |           |              |          |          |         |
-| Implement post upvote/downvote                           |           |              |          | ███████   |           |              |          |          |         |
-| Implement gamification mechanism (badges)                |           |              |          |           | ███████   |              |          |          |         |
-| MVP report                                               |           |              |          |           | ███████   |              |          |          |         |
-| Implement advanced search                                |           |              |          |           |           | ███████      |          |          |         |
-| Implement moderation in community features               |           |              |          |           |           |              | ███████  |          |         |
-| System testing and report preparation                    |           |              |          |           |           |              |          | ███████  |         |
-| Product release                                          |           |              |          |           |           |              |          |          | ███████ |
+**Corrective action plan following the first presentation of Milestone 1 on October 21 was agreed on. See  [workplan.  ](https://github.com/altanborali16/SWE574-Group2/wiki/Milestone-1-Report#work-plan)**
 
-
-Status: agreed, updated as necessary
+Status: agreed.
 
 #### Communication Plan
 * Customer communication: Monday evenings.
@@ -81,25 +63,21 @@ Status: continuously updated
 
 ## Milestone Review 
 ### Summary of project status
-* The team works by building on the backend of the product implemented in the previous semester; for the new project, the features are implemented and committed to this git repo one by one.
-* As of October 21, signup and secure login features are implemented, committed to git, and deployed.
-* New features to be added to the existing product are recommendation and gamification (badges) mechanisms. They require the introduction of several supporting features (such as interests and tags for communities and posts).
-* Frontend remains to be re-created to accommodate the use of desktop and mobile clients to run the app.
-* % of product requirements completed from the previous semester: 50%; these will be transferred to the new repo gradually.
+* The team intended to work by transferring features from various team members' repos. This approach did not work as intended this is why corrective action was introduced after the presentation of progress on October 21.
+* As of October 21, signup and secure login features were implemented, committed to git, and deployed.
 
 ### Lessons learned (reflection)
 **Evaluation of deliverables status and impact on the project plan:**  
 List of Deliverables and their status:  
 Software Requirements Specification  - partially completed, sections VI.B and VI.C are work-in-progress  
-Software Design (UML diagrams)  - partially completed, except for new features (recommendations and badges)  
-Scenarios and Mockups  - partially completed, except for new features (recommendations and badges)  
+Software Design (UML diagrams)  - partially completed
+Scenarios and Mockups  - partially completed.
 Project Plan, Communication Plan, Responsibility Assignment Matrix  - agreed and kept updated  
 Weekly reports and any additional meeting notes  - continuously updated  
-Milestone Review  - completed  
 Individual Contributions  - completed  
-A pre-release version of your software  - completed; see details below  
+A pre-release version of software  - completed; see details below  
 
-The chosen approach to development and the current state of progress requires that the team moves on very quickly in the next development phase. See [workplan.  ](https://github.com/altanborali16/SWE574-Group2/wiki/Milestone-1-Report#work-plan)
+Corrective action plan will allow the team to build the features missing from the previous semester; they will serve as a foundation for the development of new features (badges and recommendations) in the next development phase. See [workplan.  ](https://github.com/altanborali16/SWE574-Group2/wiki/Milestone-1-Report#work-plan)
 
 **Evaluation of tools and processes to manage the project:**
 1. The project processes are managed exclusively using github tools (issues, Wiki, discussions, and [Github Project](https://github.com/users/altanborali16/projects/1/views/2)). All team members are responsible for grooming the backlog of issues assigned to them. This eliminates the need for additional "housekeeping" during meetings.
@@ -191,24 +169,44 @@ Please see Main Constributions.
 N/A
 
 
-### Customer feedback
+### Customer feedback  
+
+The customer was not satisfied with the achieved progress and required that corrective action be taken. Please see the Corrective action plan below.
+
 ### Work plan 
-**Tentative project plan and scope of work until the next deadline, November 25:**  
-| Task Description                                         | Oct 21-27 | Oct 28-Nov 3 | Nov 4-10 | Nov 11-17 | Nov 18-24 |
-|----------------------------------------------------------|-----------|--------------|----------|-----------|-----------|
-| Design supporting entities/classes for gamification      | ███████   |              |          |           |           |
-| Implement user profile                                   | ███████   |              |          |           |           |
-| Implement RBAC                                           | ███████   |              |          |           |           |
-| Community creation, joining, and leaving                 | ███████   |              |          |           |           |
-| Unit & integration tests                                 | ███████   | ███████      | ███████  | ███████   | ███████   |
-| Implement user home page (feed)                          |           | ███████      |          |           |           |
-| Implement post templates                                 |           | ███████      |          |           |           |
-| Posts to community and reply to posts                    |           | ███████      |          |           |           |
-| Implement simple search                                  |           |              | ███████  |           |           |
-| Implement tags for recommendation mechanism              |           |              |          | ███████   |           |
-| Implement post upvote/downvote                           |           |              |          | ███████   |           |
-| Implement gamification mechanism (badges)                |           |              |          |           | ███████   |
-| MVP report                                               |           |              |          |           | ███████   |
+
+**Corrective action plan before November 04**  
+
+| Week                 | Tasks                                                                                       |
+|----------------------|----------------------------------------------------------------------------------------------|
+| October 21-27        | - Set multiple custom templates for community posts                                           |
+|                      | - Transfer project from the previous semester to group repo, including requirements and UML diagrams |
+|                      | - Update use-case scenarios and wireframes                                                    |
+|                      | - Document APIs to facilitate group development                                               |
+|                      | - The team to analyse project architecture                                                    |
+|                      | - Start converting the existing React.js frontend to PWA                                       |
+| October 28-November 03| - Fix the community visibility issue (public/private)                                         |
+|                      | - Implement post upvote/downvote                                                              |
+|                      | - Implement reply to posts (commenting)                                                       |
+|                      | - Implement user feed                                                                         |
+|                      | - Implement leave community                                                                       |
+|                      | - Write a new milestone 1 report and present to the customer                                       |
+
+
+**Tentative project plan and scope of work between November 05 and December 16 (final release):**  
+
+| Task Description                                         | Oct 28 - Nov 3 | Nov 4 - Nov 10 | Nov 11 - Nov 17 | Nov 18 - Nov 24 | Nov 25 - Dec 1 | Dec 2 - Dec 8 | Dec 9 - Dec 16 | Dec 16 |
+|----------------------------------------------------------|----------------|----------------|----------------|-----------------|----------------|----------------|----------------|--------------------------|
+| Implement user profile                                   | ███████████    |                |                |                 |                |                |                |                          |
+| Implement moderating in communities                      | ███████████    | ███████████    |                |                 |                |                |                |                          |
+| Identify, design, and implement entities for gamification|                | ███████████    |                |                 |                |                |                |                          |
+| Unit & integration tests                                 | ███████████    | ███████████    | ███████████    | ███████████     | ███████████    | ███████████    | ███████████    |                          |
+| Implement recommendation mechanism and badges            |                |                | ███████████    | ███████████     |                |                |                |                          |
+| MVP report and presentation                                              |                |                |                | ███████████     |                |                |                |                          |
+| Implement Advanced search                                |                |                |                |                 | ███████████    |                |                |                          |
+| Frontend refinement and system deployment                |                |                |                |                 |                | ███████████    |                |                          |
+| System testing and report preparation                    |                |                |                |                 |                |                | ███████████    |                          |
+| Product release                                          |                |                |                |                 |                |                |                | █████████████████████     |
 
 
 ## Software pre-release version notes (WIP)
