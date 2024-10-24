@@ -224,8 +224,8 @@ The chosen approach to development and the current state of progress requires th
 
 
 4. **Group Member Name: Enes** 
-* **Responsibilities:** Frontend development, code revision, mockup design
-* **Main contributions:** I was responsible for the initial development of the Login and Register pages. Additionally, I participated in code refactoring and collaborated with Altan through pair programming. You can see the UI designs [Here.](https://github.com/altanborali16/SWE574-Group2/wiki/Designs,-diagrams,-and-use-case-scenarios#ui-mockup-designs)
+* **Responsibilities:** Frontend development, code revision, mockup design, documentation
+* **Main contributions:** I was responsible for the initial development of the Login and Register pages. Additionally, I participated in code refactoring and collaborated with Altan through pair programming. I was also responsible for designing the UI of the project.You can see the UI designs [Here.](https://github.com/altanborali16/SWE574-Group2/wiki/Designs,-diagrams,-and-use-case-scenarios#ui-mockup-designs)
  
 * **Code-related significant issues:** Understanding how Bootstrap works was a little bit challenging for me.I am still trying to improve myself. I also took some time to implement validations on the frontend as I did not know how to do it. I and Altan decided to use Yup library for implementing validations on the login/register pages so we have gone through some of Yup implementation videos from several sources.
 
