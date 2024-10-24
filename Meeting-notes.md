@@ -144,5 +144,22 @@ Agenda:
 * Issues are checked and closed relevant issues 
 
 
-
 ***
+
+### October 23, 2024
+
+Lessons learned meeting
+**Present:** Aliser, Altan, Efe, Yana
+
+**Agenda:**
+
+1. Lessons learned from the milestone 1
+2. Change of project direction
+
+**Decisions taken:**
+
+* Corrective action plan is developed for the next two weeks (before November 4).
+* The team will build the product based on Yana's project from the previous semester.
+* In the next two weeks (before November 4) Yana will finalize the backend features missing from the previous semester
+* Yana will document APIs to facilitate acquaintance with the legacy code and enable group work on the project.
+* Corrective action plan will be documented in milestone 1 report. 
