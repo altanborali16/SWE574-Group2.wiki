@@ -209,7 +209,7 @@ The customer was not satisfied with the achieved progress and required that corr
 | Product release                                          |              |          |           |            |              |          |          | ███████ |
 
 
-## Software pre-release version notes (WIP)
+## Software pre-release version notes
 Release Name: 0.1.0-alpha (pre-release option)
 
 Release Description: Brief description of requirements that are covered
