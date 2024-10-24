@@ -1,4 +1,4 @@
-Group 2 is consisted of 6 members.
+Group 2 consists of 6 members.
 
 1. ALİ ŞER GÖK
 1. YANA KRASOVSKA
