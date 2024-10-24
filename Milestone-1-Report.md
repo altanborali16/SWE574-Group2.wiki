@@ -195,18 +195,18 @@ The customer was not satisfied with the achieved progress and required that corr
 
 **Tentative project plan and scope of work between November 05 and December 16 (final release):**  
 
-| Task Description                                         | Oct 28 - Nov 3 | Nov 4 - Nov 10 | Nov 11 - Nov 17 | Nov 18 - Nov 24 | Nov 25 - Dec 1 | Dec 2 - Dec 8 | Dec 9 - Dec 16 | Dec 16 |
-|----------------------------------------------------------|----------------|----------------|----------------|-----------------|----------------|----------------|----------------|--------------------------|
-| Implement user profile                                   | ███████████    |                |                |                 |                |                |                |                          |
-| Implement moderating in communities                      | ███████████    | ███████████    |                |                 |                |                |                |                          |
-| Identify, design, and implement entities for gamification|                | ███████████    |                |                 |                |                |                |                          |
-| Unit & integration tests                                 | ███████████    | ███████████    | ███████████    | ███████████     | ███████████    | ███████████    | ███████████    |                          |
-| Implement recommendation mechanism and badges            |                |                | ███████████    | ███████████     |                |                |                |                          |
-| MVP report and presentation                                              |                |                |                | ███████████     |                |                |                |                          |
-| Implement Advanced search                                |                |                |                |                 | ███████████    |                |                |                          |
-| Frontend refinement and system deployment                |                |                |                |                 |                | ███████████    |                |                          |
-| System testing and report preparation                    |                |                |                |                 |                |                | ███████████    |                          |
-| Product release                                          |                |                |                |                 |                |                |                | █████████████████████     |
+| Task Description                                         | Oct 28-Nov 3 | Nov 4-10 | Nov 11-17 | Nov 18-24 | Nov 25-Dec 1 | Dec 2-8  | Dec 9-16 | Dec 16  |
+|----------------------------------------------------------|--------------|----------|-----------|------------|--------------|----------|----------|---------|
+| Implement user profile                                   | ███████      |          |           |            |              |          |          |         |
+| Implement moderating in communities                      | ███████      | ███████  |           |            |              |          |          |         |
+| Identify, design, and implement entities for gamification|              | ███████  |           |            |              |          |          |         |
+| Unit & integration tests                                 | ███████      | ███████  | ███████   | ███████    | ███████      | ███████  | ███████  |         |
+| Implement recommendation mechanism and badges            |              |          | ███████   | ███████    |              |          |          |         |
+| MVP report                                               |              |          |           | ███████    |              |          |          |         |
+| Implement Advanced search                                |              |          |           |            | ███████      |          |          |         |
+| Frontend refinement and system deployment                |              |          |           |            |              | ███████  |          |         |
+| System testing and report preparation                    |              |          |           |            |              |          | ███████  |         |
+| Product release                                          |              |          |           |            |              |          |          | ███████ |
 
 
 ## Software pre-release version notes (WIP)
