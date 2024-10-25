@@ -172,7 +172,7 @@ The first major conflict happened while I was trying to push my feature to the d
 The second major conflict happened while we were trying to combine the backend and frontend under one branch to have an easier time deploying them to EC2.
 Altan tried to merge his branch login-initial-build to dev-backend-deployment and had the exact same problem I had previously. Thanks to our experience we have quickly fixed it by creating a clean branch fetching it and then pushing local codes manually and moving on to our deployment.
 
-* **Additional information:** We have decided to have a bit harder approaching the leading method during the week extension period. I was elected to supervise and plan our significant sprint. 
+* **Additional information:** We have decided to have a bit harsher leading method during the week extension period. I was elected to supervise and plan our significant sprint. 
 I created new rules and policies to make sure we delivered the work and experienced no major issues we had previously.
 
 [Reform notes](https://github.com/altanborali16/SWE574-Group2/wiki/Reforms-%5Bwill-be-organized-and-transferred-into-relevant-pages%5D) 
