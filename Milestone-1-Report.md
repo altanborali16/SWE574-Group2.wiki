@@ -57,6 +57,35 @@ Status: agreed and kept updated.
 Status: agreed.
 The team member, whose name is marked with (X) in the table, can back up/help out the team members tasked with a different responsibility. 
 
+
+#### New Matrix with roles taken in more detail
+
+### Task Responsibility Matrix
+
+| **Task**                          | **Efe** | **Feridun** | **Altan** | **Enes** | **Aliser** | **Yana** |
+|-----------------------------------|---------|-------------|-----------|----------|------------|----------|
+| **Backend Development**           | **P**   | *S*         |           |          |            | *S*      |
+| **Architecture**                  | **P**   |             |           |          |            |          |
+| **DevOps**                        | **P**   | *S*         |           |          |            |          |
+| **Scrum Master**                  | *S*     |             |           |          |            |          |
+| **Transformation Coach**          | *S*     |             |           |          |            |          |
+| **Cloud Ops**                     | *S*     | **P**       |           |          |            |          |
+| **Frontend Architecture**         |         |             | **P**     |          |            |          |
+| **Frontend Development**          |         |             | **P**     | *S*      | *S*        |          |
+| **UI/UX Design**                  |         |             |           | **P**    |            |          |
+| **Wireframes & Mockups**          |         |             |           | **P**    |            |          |
+| **Event Flows & Diagrams**        |         |             |           |          | **P**      |          |
+| **Project Planning**              |         |             |           |          |            | **P**    |
+| **Requirement Analysis**          |         |             |           |          |            | **P**    |
+| **Repository Quality Inspection** |         |             |           |          |            | *S*      |
+
+**Legend:**
+
+- **P**: Primary Task
+- *S*: Secondary Task
+
+
+
 ### Weekly reports and meeting notes
 Link: https://github.com/altanborali16/SWE574-Group2/wiki/Meeting-notes  
 Status: continuously updated  
