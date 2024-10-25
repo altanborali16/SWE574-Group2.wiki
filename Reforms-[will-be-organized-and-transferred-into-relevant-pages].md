@@ -75,8 +75,9 @@
     git status
     ```
 
-**Note:** Efe will be responsible for merging feature branches into `dev-backend`.
+**Note:** Efe will be responsible for merging feature branches into `dev-backend` `dev-backend-release` and `main` .
 
+**Note:** Each member is free to create their own feature branches and commit on them as they like.
 ---
 
 ## CODE REVIEWS ARE MANDATORY
@@ -109,3 +110,7 @@
 ---
 
 ## GitHub Maintenance & Documentation
+
+- All issues will be created with the approval of the leader (trial for this will end at 4th of NOV)
+- Issue modification and labelling is free to change for members.
+- Milestones will be created/modified with the approval of the leader.
