@@ -241,6 +241,18 @@
 
 ## Event Flow Diagrams
 
+![EventFlow-login-register](https://github.com/user-attachments/assets/21587394-5625-4ae8-9307-9939d994eb99)
+![EventFlow-create post](https://github.com/user-attachments/assets/aa6105cc-781a-46c3-8a48-5098c6c717af)
+![EventFlow-create template](https://github.com/user-attachments/assets/27b006db-6e28-42b1-bc1c-d078817e9b78)
+![EventFlow-edit community](https://github.com/user-attachments/assets/873e7091-4c07-4890-ae52-97459b0be47c)
+![EventFlow-Remove member](https://github.com/user-attachments/assets/2f353ed9-1130-4165-8ee5-7d96a7045b5f)
+![EventFlow-advance search](https://github.com/user-attachments/assets/29b4f183-4520-44a9-a577-f6a1e0e88a1a)
+![EventFlow-Archiving Community](https://github.com/user-attachments/assets/99a3e367-8d4e-4028-951a-ec1d04b00ea3)
+![EventFlow-Assign Moderator](https://github.com/user-attachments/assets/da248104-0af6-4930-a3fe-3088e363c65b)
+![EventFlow-create community](https://github.com/user-attachments/assets/6305548a-593d-494b-9b9e-195439b0e7ae)
+![EventFlow-community membership](https://github.com/user-attachments/assets/8b80e095-7af8-4bba-9378-0afaaa9b379e)
+![EventFlow-create user profile](https://github.com/user-attachments/assets/5c0a79c5-b498-4af2-b11c-fc8052373542)
+
 ## Recommendation service backend design
 ![image](https://github.com/user-attachments/assets/fa21bed9-df51-4a27-bd03-f200c25c8156)
 
