@@ -60,24 +60,23 @@ The team member, whose name is marked with (X) in the table, can back up/help ou
 
 #### New Matrix with roles taken in more detail
 
-### Task Responsibility Matrix
 
 | **Task**                          | **Efe** | **Feridun** | **Altan** | **Enes** | **Aliser** | **Yana** |
 |-----------------------------------|---------|-------------|-----------|----------|------------|----------|
 | **Backend Development**           | **P**   | *S*         |           |          |            | *S*      |
-| **Architecture**                  | **P**   |             |           |          |            |          |
+| **Architecture**                  | **P**   | *S*         |           |          |            |          |
 | **DevOps**                        | **P**   | *S*         |           |          |            |          |
 | **Scrum Master**                  | *S*     |             |           |          |            |          |
 | **Transformation Coach**          | *S*     |             |           |          |            |          |
 | **Cloud Ops**                     | *S*     | **P**       |           |          |            |          |
 | **Frontend Architecture**         |         |             | **P**     |          |            |          |
 | **Frontend Development**          |         |             | **P**     | *S*      | *S*        |          |
-| **UI/UX Design**                  |         |             |           | **P**    |            |          |
-| **Wireframes & Mockups**          |         |             |           | **P**    |            |          |
-| **Event Flows & Diagrams**        |         |             |           |          | **P**      |          |
-| **Project Planning**              |         |             |           |          |            | **P**    |
+| **UI/UX Design**                  |         |             |           | **P**    | *S*        |          |
+| **Wireframes & Mockups**          |         |             |           | **P**    | *S*        |          |
+| **Event Flows & Diagrams**        |         |             |           | *S*      | **P**      |          |
+| **Project Planning**              |         |             | *S*       |          |            | **P**    |
 | **Requirement Analysis**          |         |             |           |          |            | **P**    |
-| **Repository Quality Inspection** |         |             |           |          |            | *S*      |
+| **Repository Quality Inspection** |         | *S*         |           |          |            | *S*      |
 
 **Legend:**
 
