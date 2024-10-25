@@ -164,7 +164,7 @@ Here is the list of commits that is done by me as far as the frontend developmen
 6. **Group Member Name: Yana** 
 * **Responsibilities:** Backend development, code revision, design and documentation
 * **Main contributions** for Customer Milestone 1:   
-[User scenarios and activity diagrams (together with Aliser)](https://github.com/altanborali16/SWE574-Group2/wiki/Designs,-diagrams,-and-use-case-scenarios#use-case-scenarios-and-activity-diagrams); [ideas for backend design of badge system](https://github.com/altanborali16/SWE574-Group2/issues/12#issuecomment-2407781192) and [content recommendations ](https://github.com/altanborali16/SWE574-Group2/issues/10#issuecomment-2407752346); project documentation.  
+[User scenarios and activity diagrams (together with Aliser)](https://github.com/altanborali16/SWE574-Group2/wiki/Designs,-diagrams,-and-use-case-scenarios#use-case-scenarios-and-activity-diagrams); [ideas for backend design of badge system](https://github.com/altanborali16/SWE574-Group2/issues/12#issuecomment-2407781192) and [content recommendations ](https://github.com/altanborali16/SWE574-Group2/issues/10#issuecomment-2407752346); corrective action plan; project documentation.  
 * **Code-related significant issues:**   
 None. As of October 19, teamwork on the backend has not started yet. 
 * **Non-code-related significant issues:** The issues that you have personally resolved or reviewed.  
@@ -187,8 +187,8 @@ The customer was not satisfied with the achieved progress and required that corr
 |----------------------|----------------------------------------------------------------------------------------------|
 | October 21-27        | - Set multiple custom templates for community posts                                           |
 |                      | - Transfer project from the previous semester to group repo, including requirements and UML diagrams |
-|                      | - Update use-case scenarios and wireframes                                                    |
-|                      | - Document APIs to facilitate group development                                               |
+|                      | - Document APIs to facilitate group development                                                    |
+|                      | - Update use-case scenarios and wireframes                                               |
 |                      | - The team to analyse project architecture                                                    |
 |                      | - Start converting the existing React.js frontend to PWA                                       |
 | October 28-November 03| - Fix the community visibility issue (public/private)                                         |
