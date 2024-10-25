@@ -89,7 +89,7 @@ Corrective action plan will allow the team to build the features missing from th
 ### Individual Contributions (references to issues, PRs, comments, commits etc)
 
 1. **Group Member Name: Altan** 
-* **Responsibilities:** Frontend development, code revision, project communicator, project manager.
+* **Responsibilities:** Frontend development, code revision, project communicator, project manager. Which I failed as project manager so I am no longer the project manager.
 * **Main contributions:** Research and brief test page for pwa. Initial creation of Login and Register pages. Folder structure of frontend. Code refactoring and pair coding with Enes. 
 
 * **Code-related significant issues:** All the issues with a label "component : frontend" is either done, reviewed or pair coded by.
@@ -98,7 +98,13 @@ Corrective action plan will allow the team to build the features missing from th
 
 * **Pull requests that you have created, merged, and reviewed.** I tried to merge initial-frontend branch to dev-frontend which I had conflicts and could not manage to resolve them, I asked Efe for help and thanks for him he manages my merge.
 
-* **Additional information:** Mention any additional task you have performed that is not listed above.
+Commits : 
+1. [a733e84](https://github.com/altanborali16/SWE574-Group2/commit/a733e840bdcaf846eee09a3836a0f12faf0a0df1)
+2. [609ba15](https://github.com/altanborali16/SWE574-Group2/commit/609ba1576267139fb781819d68a8e4f0feabf93d)
+3. [21f9d81](https://github.com/altanborali16/SWE574-Group2/commit/21f9d8159b00c5ff9c4eef8a4a39d99d1fab8e19)
+4. [52d33bd](https://github.com/altanborali16/SWE574-Group2/commit/52d33bdf041df153882f4bd143b7a6ced56bf6d9)
+
+* **Additional information:** N/A
 
 
 2. **Group Member Name: Aliser** 
