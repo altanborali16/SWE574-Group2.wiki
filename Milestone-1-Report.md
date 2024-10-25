@@ -147,13 +147,13 @@ All CLOSED issues I was part of: https://github.com/altanborali16/SWE574-Group2/
 
 
 
-* **Non-code-related significant issues:** The issues that you have personally resolved or reviewed. With brief explanations.
+* **Non-code-related significant issues:** 
 
-Resolved branching and merge issues, reviewed all PRs, created developement policies and tutorials for them, added personal notes from the class and our weeklies..
+Resolved branching and merge issues, reviewed all PRs, created development policies and tutorials for them, and added personal notes from the class and our weeklies...
 
 
 
-* **Pull requests that you have created, merged, and reviewed.** If you experienced any conflicts regarding the pull requests you have engaged in, briefly summarize the conflicts along with how they were resolved.
+* **Pull requests that you have created, merged, and reviewed.** 
 
 Code review, merge (Altan created the PR) 
 [Merge pull request #28 from altanborali16/development-frontend](https://github.com/altanborali16/SWE574-Group2/commit/1c442a624b1618577974651e8599d3e44b6dd68f)
@@ -167,13 +167,13 @@ Create, merge
 Create, merge
 [Merge pull request #46 from altanborali16/dev-backend-deployment-merge](https://github.com/altanborali16/SWE574-Group2/commit/c1789f4dab2bcbd6629bac5073c53e218eef72d5)
 
-The first major conflict happened while I was triying to push my feature to dev branch. I have spent hours and had many commits at feature/efe-33-build-security-configuration, due to origin & remote conflict when I switched to the main all my code disapperead and I could not revert back due to ambiguity. After spending countless hours learning and understanding local & remote commmit history differences I was able to navigate a previous commit that had majority of the code. Deleted conflicting files from my repository then I was be able to switch to the previous commit. I created a new branch and prepared a tutorial for other members. Even though we have a tutorial now, we have decided to make sure branch ops handled by the most experienced (traumatized :( )
+The first major conflict happened while I was trying to push my feature to the dev branch. I have spent hours and had many commits at feature/efe-33-build-security-configuration, due to origin & remote conflict when I switched to the main all my code disappeared and I could not revert back due to ambiguity. After spending countless hours learning and understanding local & remote commit history differences I was able to navigate a previous commit that had the majority of the code. I deleted conflicting files from my repository then I was able to switch to the previous commit. I created a new branch and prepared a tutorial for other members. Even though we have a tutorial now, we have decided to make sure branch ops are handled by the most experienced (traumatized :( )
 
-The second major conflict happened while we were trying to combine backend and frontend under one branch to have a easier time deploying them to EC2.
-Altan tried to merge his branch login-initial-build to dev-backend-deployment and had the exact same problem I had had previously. Thanks to our experince we have quickkly fixed it via creating a clean branch fetching it and then pushing local codes manually and moved on toour deployment.
+The second major conflict happened while we were trying to combine the backend and frontend under one branch to have an easier time deploying them to EC2.
+Altan tried to merge his branch login-initial-build to dev-backend-deployment and had the exact same problem I had previously. Thanks to our experience we have quickly fixed it by creating a clean branch fetching it and then pushing local codes manually and moving on to our deployment.
 
-* **Additional information:** We have decided to have a bit harder approaching leading method during the weeks extension period. I was elected to supervize and plan our significant sprint. 
-I created new rules and policies to make sure we deliver the work and experince no major issues we had previously.
+* **Additional information:** We have decided to have a bit harder approaching the leading method during the week extension period. I was elected to supervise and plan our significant sprint. 
+I created new rules and policies to make sure we delivered the work and experienced no major issues we had previously.
 
 [Reform notes](https://github.com/altanborali16/SWE574-Group2/wiki/Reforms-%5Bwill-be-organized-and-transferred-into-relevant-pages%5D) 
 
