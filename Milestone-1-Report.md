@@ -121,13 +121,61 @@ Commits :
 
 
 3. **Group Member Name: Efe** 
-* **Responsibilities:** Architecture, Backend development, code revision
-* **Main contributions:** The overall description of your contributions to the project for Customer Milestone 1.
+* **Responsibilities:** Architecture, Backend development, code revision, CI/CD management
+* **Main contributions:**  Backend architecture, backend design for the new features, backend development, branch and pull request management, support cloud ops led by Feridun.
+
+All CLOSED issues I was part of: https://github.com/altanborali16/SWE574-Group2/issues?q=is%3Aissue+is%3Aclosed+assignee%3Aefestrikesback
  
-* **Code-related significant issues:** The issues that you have personally resolved or reviewed that contribute to the code base demonstrated during the demo. You must provide the relevant PRs and commits.
+* **Code-related significant issues:** 
+[Commit c0d1fb7](https://github.com/altanborali16/SWE574-Group2/commit/c0d1fb7d5f6214b7243ff45ad534e4f16bb8870c)
+[Commit 035514d
+](https://github.com/altanborali16/SWE574-Group2/commit/035514d4652aa565fe2351f9bac41bf1c490d27d)
+[Commit f3bdf71
+](https://github.com/altanborali16/SWE574-Group2/commit/f3bdf71a299ad71d06f76f8ca1702114d3f77a14)
+[Commit 816d2d6
+](https://github.com/altanborali16/SWE574-Group2/commit/816d2d687f488cc386bcc2d4964508366de7db20)
+[Commit cf283b0
+](https://github.com/altanborali16/SWE574-Group2/commit/cf283b03d4fe558328c6f2695d259f8a7bd2cca6)
+[Commit c1789f4
+](https://github.com/altanborali16/SWE574-Group2/commit/c1789f4dab2bcbd6629bac5073c53e218eef72d5)
+
+++ more commits under feature branches 
+[feature/efe-33-build-security-configuration-2](https://github.com/altanborali16/SWE574-Group2/commits/feature/efe-33-build-security-configuration-2)
+[efe-27-initialize-backend](https://github.com/altanborali16/SWE574-Group2/commits/feature/efe-27-initialize-backend)
+[dev-backend](https://github.com/altanborali16/SWE574-Group2/commits/dev-backend)
+[dev-backend-deployment](https://github.com/altanborali16/SWE574-Group2/commits/dev-backend-deployment)
+
+
+
 * **Non-code-related significant issues:** The issues that you have personally resolved or reviewed. With brief explanations.
+
+Resolved branching and merge issues, reviewed all PRs, created developement policies and tutorials for them, added personal notes from the class and our weeklies..
+
+
+
 * **Pull requests that you have created, merged, and reviewed.** If you experienced any conflicts regarding the pull requests you have engaged in, briefly summarize the conflicts along with how they were resolved.
-* **Additional information:** Mention any additional task you have performed that is not listed above.
+
+Code review, merge (Altan created the PR) 
+[Merge pull request #28 from altanborali16/development-frontend](https://github.com/altanborali16/SWE574-Group2/commit/1c442a624b1618577974651e8599d3e44b6dd68f)
+
+Create, merge
+[Merge pull request #31 from altanborali16/feature/efe-27-initialize-backend](https://github.com/altanborali16/SWE574-Group2/commit/035514d4652aa565fe2351f9bac41bf1c490d27d)
+
+Create, merge
+[Merge pull request #36 from altanborali16/feature/efe-33-build-security-configuration-2](https://github.com/altanborali16/SWE574-Group2/commit/cf283b03d4fe558328c6f2695d259f8a7bd2cca6)
+
+Create, merge
+[Merge pull request #46 from altanborali16/dev-backend-deployment-merge](https://github.com/altanborali16/SWE574-Group2/commit/c1789f4dab2bcbd6629bac5073c53e218eef72d5)
+
+The first major conflict happened while I was triying to push my feature to dev branch. I have spent hours and had many commits at feature/efe-33-build-security-configuration, due to origin & remote conflict when I switched to the main all my code disapperead and I could not revert back due to ambiguity. After spending countless hours learning and understanding local & remote commmit history differences I was able to navigate a previous commit that had majority of the code. Deleted conflicting files from my repository then I was be able to switch to the previous commit. I created a new branch and prepared a tutorial for other members. Even though we have a tutorial now, we have decided to make sure branch ops handled by the most experienced (traumatized :( )
+
+The second major conflict happened while we were trying to combine backend and frontend under one branch to have a easier time deploying them to EC2.
+Altan tried to merge his branch login-initial-build to dev-backend-deployment and had the exact same problem I had had previously. Thanks to our experince we have quickkly fixed it via creating a clean branch fetching it and then pushing local codes manually and moved on toour deployment.
+
+* **Additional information:** We have decided to have a bit harder approaching leading method during the weeks extension period. I was elected to supervize and plan our significant sprint. 
+I created new rules and policies to make sure we deliver the work and experince no major issues we had previously.
+
+[Reform notes](https://github.com/altanborali16/SWE574-Group2/wiki/Reforms-%5Bwill-be-organized-and-transferred-into-relevant-pages%5D) 
 
 
 4. **Group Member Name: Enes** 
