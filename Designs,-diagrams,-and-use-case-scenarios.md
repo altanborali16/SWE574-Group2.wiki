@@ -273,7 +273,7 @@ When a user joins or interacts with a community (e.g., BasketballLovers), retrie
 Find other communities that have one or more of these tags (e.g., FootballFans has #sport, #football, #discussion).  
 Rank these communities by the number of matching tags and suggest the ones with the highest similarity score.  
 
-##Badge system: backend design  
+## Badge system: backend design  
 
 ![image](https://github.com/user-attachments/assets/da67f8f3-2069-45af-a33e-7461b5132a16)
 
