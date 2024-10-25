@@ -109,11 +109,11 @@ Commits :
 
 2. **Group Member Name: Aliser** 
 * **Responsibilities:** Frontend development, code revision, design and documentation
-* **Main contributions:** [User scenarios and activity diagrams (together with Yana)](https://github.com/altanborali16/SWE574-Group2/wiki/Designs,-diagrams,-and-use-case-scenarios#use-case-scenarios-and-activity-diagrams)
+* **Main contributions:** Creating [User scenarios and activity diagrams (together with Yana)](https://github.com/altanborali16/SWE574-Group2/wiki/Designs,-diagrams,-and-use-case-scenarios#use-case-scenarios-and-activity-diagrams) and [Event Flow Diagrams](https://github.com/altanborali16/SWE574-Group2/wiki/Designs,-diagrams,-and-use-case-scenarios#event-flow-diagrams)
 
 * **Code-related significant issues:** The issues that you have personally resolved or reviewed that contribute to the code base demonstrated during the demo. You must provide the relevant PRs and commits.
 
-* **Non-code-related significant issues:** The issues that you have personally resolved or reviewed. With brief explanations.
+* **Non-code-related significant issues:** I conducted preliminary work on how to create user scenarios, activity diagrams, and event flow diagrams, and developed new approaches while creating the diagrams.
 
 * **Pull requests that you have created, merged, and reviewed.** If you experienced any conflicts regarding the pull requests you have engaged in, briefly summarize the conflicts along with how they were resolved.
 
