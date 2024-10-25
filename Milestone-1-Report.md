@@ -226,15 +226,43 @@ Here is the list of commits that is done by me as far as the frontend developmen
 * **Additional information:** N/A
 
 
-5. **Group Member Name: Feridun** 
-* **Responsibilities:** Backend development, code revision, CI/CD
-* **Main contributions:** The overall description of your contributions to the project for Customer Milestone 1.
-* 
-* **Code-related significant issues:** The issues that you have personally resolved or reviewed that contribute to the code base demonstrated during the demo. You must provide the relevant PRs and commits.
-* **Non-code-related significant issues:** The issues that you have personally resolved or reviewed. With brief explanations.
-* **Pull requests that you have created, merged, and reviewed.** If you experienced any conflicts regarding the pull requests you have engaged in, briefly summarize the conflicts along with how they were resolved.
-* **Additional information:**
-* Mention any additional task you have performed that is not listed above.
+5. **Group Member Name: Feridun**
+
+**Responsibilities:**
+* DevOps, Dockerizing, and deployment operations for the software development team
+* Ensuring successful CI/CD pipeline setup and maintenance
+* Configuration management, automated testing, and deployment to cloud environments
+* Monitoring, troubleshooting, and maintaining deployment environments
+
+ **Main Contributions:**
+* Designed and implemented Docker containers for efficient and scalable backend and frontend deployment
+* Set up Docker Compose for local and production environments
+* Configured CI/CD workflows to automate testing, building, and deployment processes
+* Worked with team to troubleshoot and resolve deployment issues, including database and connectivity issues on cloud infrastructure
+* Ensured proper security group configurations and network permissions in AWS for secure access to services
+List of related commits 
+ * [Commit Link](https://github.com/altanborali16/SWE574-Group2/tree/518433879b3106da87d1b399ef4c36b07c3589b5)
+ * [Commit Link](https://github.com/altanborali16/SWE574-Group2/tree/a867c32993f1c7f569c0948c6b34ca404e9350ef)
+ * [Commit Link](https://github.com/altanborali16/SWE574-Group2/tree/2b3d12de1d7be3ee927e4a2ad0302ed9e1dc1079)
+ * [Commit Link](https://github.com/altanborali16/SWE574-Group2/tree/54661fcb311ba28ba480cc0bfec864dcf04aa80c)
+ 
+**Code-Related Significant Issues:**
+* Debugged and resolved deployment issues related to PostgreSQL container initialization and volume mounting on EC2, enabling reliable backend connectivity
+* Addressed cross-origin (CORS) issues to ensure successful communication between frontend and backend services
+
+**Non-Code-Related Significant Issues:**
+* Configured EC2 instance permissions, security groups, and environment variables to support backend and frontend integration
+* Resolved issues with Docker daemon permissions, enabling proper user access and operational efficiency in development and production environments
+
+ **Pull Requests Created, Merged, and Reviewed:**
+* Created PRs for Docker configuration files, environment variable management, and CI/CD pipelines
+* Merged team PRs after code and functionality reviews, including conflict resolution on configuration files
+* Reviewed and advised on Dockerfile optimizations for reduced build time and improved security
+
+ **Additional Information:**
+* Provided documentation for deployment procedures, Docker setup, and CI/CD workflows for team reference
+* Assisted with cloud service configuration, including AWS IAM roles and permissions, to streamline deployment processes
+
 
 
 6. **Group Member Name: Yana** 
