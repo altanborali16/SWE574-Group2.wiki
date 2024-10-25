@@ -239,6 +239,7 @@
 **Usecase Scenario #10: Archiving Communities: Activity Diagram**  
 ![SWE574_activity-diagrams-User Scenario-10](https://github.com/user-attachments/assets/ff03fe14-c174-4af9-a69e-0d6db27ed14b)
 
+## Event Flow Diagrams
 
 ## Recommendation service backend design
 ![image](https://github.com/user-attachments/assets/fa21bed9-df51-4a27-bd03-f200c25c8156)
