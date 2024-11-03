@@ -44,3 +44,5 @@ _feature/altan-9-badge-system_ : a simple feature with issue number 9, Altan is 
 ### Development approach 
 * The application will build on the previous semester project and accommodate the new requirements.
 
+### Development decisions
+* The frontend developed by Altan uses cookies. The backend developed by Efe uses local storage (for simplicity).
