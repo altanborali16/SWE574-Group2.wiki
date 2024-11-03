@@ -313,8 +313,15 @@ Rank these communities by the number of matching tags and suggest the ones with 
 ![image](https://github.com/user-attachments/assets/b85ed577-7234-417a-aebd-a050db60f464)
 
 
-**Community feed screen**
+**Community screen**
 ![image](https://github.com/user-attachments/assets/9c26393c-1e77-4592-962d-ae6713fd9a4b)
+
+**Home feed screen**
+![image](https://github.com/user-attachments/assets/bc083b0f-2d01-4952-86dd-1c268a9235ca)
+
+**My feed screen**
+![image](https://github.com/user-attachments/assets/b337e5a0-d651-4134-a896-c3f177408cc9)
+
 
 **Create post screen**
 ![image](https://github.com/user-attachments/assets/3c24910a-1f16-4608-9965-d8ea296aec40)
