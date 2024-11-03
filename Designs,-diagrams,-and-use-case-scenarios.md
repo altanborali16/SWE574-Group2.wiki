@@ -306,15 +306,22 @@ Rank these communities by the number of matching tags and suggest the ones with 
 ![image](https://github.com/user-attachments/assets/478a7a78-90f1-4076-9c03-994e2d88c705)
 
 **Communities page**
-![image](https://github.com/user-attachments/assets/6ac2791d-5c02-4c90-a76b-a03f5d7f65ed)
+![image](https://github.com/user-attachments/assets/ea4cf94a-2a6d-4230-ba4f-7e2e94df1c72)
+
 
 **Create community screen**
-![image](https://github.com/user-attachments/assets/ad1a28fb-4cd8-42a3-86b1-d1132b7c23de)
-
+![image](https://github.com/user-attachments/assets/b85ed577-7234-417a-aebd-a050db60f464)
 
 
 **Community feed screen**
-![image](https://github.com/user-attachments/assets/948a5133-7b76-4938-b1ca-1131b5829cab)
+![image](https://github.com/user-attachments/assets/9c26393c-1e77-4592-962d-ae6713fd9a4b)
+
+**Create post screen**
+![image](https://github.com/user-attachments/assets/3c24910a-1f16-4608-9965-d8ea296aec40)
+
+**Create template screen**
+![image](https://github.com/user-attachments/assets/a84b9bf2-dcf1-4719-87d2-4d0197200a00)
+
 
 ## Proof of concept login page written with React, for serving both web and mobile clients
 **The webpage in a desktop browser:**
