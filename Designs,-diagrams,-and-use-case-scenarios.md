@@ -302,32 +302,41 @@ Rank these communities by the number of matching tags and suggest the ones with 
 
 
 ## UI mockup designs
+
 **Login/register screens**
 ![image](https://github.com/user-attachments/assets/478a7a78-90f1-4076-9c03-994e2d88c705)
+
+
+**Home feed screen**
+![image](https://github.com/user-attachments/assets/a234e455-9a9c-43e4-ad60-7e0c1a51947a)
+
+
+**My feed screen**
+![image](https://github.com/user-attachments/assets/93e046a3-4dd3-422e-9be5-00c360f6ad90)
+
 
 **Communities page**
 ![image](https://github.com/user-attachments/assets/ea4cf94a-2a6d-4230-ba4f-7e2e94df1c72)
 
 
-**Create community screen**
-![image](https://github.com/user-attachments/assets/b85ed577-7234-417a-aebd-a050db60f464)
-
-
 **Community screen**
 ![image](https://github.com/user-attachments/assets/9c26393c-1e77-4592-962d-ae6713fd9a4b)
 
-**Home feed screen**
-![image](https://github.com/user-attachments/assets/bc083b0f-2d01-4952-86dd-1c268a9235ca)
 
-**My feed screen**
-![image](https://github.com/user-attachments/assets/b337e5a0-d651-4134-a896-c3f177408cc9)
+**Create community screen**
+![image](https://github.com/user-attachments/assets/b85ed577-7234-417a-aebd-a050db60f464)
+
+New version, with user-specific badges
+![image](https://github.com/user-attachments/assets/4000ae1a-3552-4e65-aa5c-ab2ffd0623f0)
+
+
+**Create template screen**
+![image](https://github.com/user-attachments/assets/5d2d8087-bf66-4711-83ad-9d66d46cb49a)
 
 
 **Create post screen**
-![image](https://github.com/user-attachments/assets/3c24910a-1f16-4608-9965-d8ea296aec40)
+![image](https://github.com/user-attachments/assets/9f38f8fd-4f09-4009-bbaf-fd0d8a49f31a)
 
-**Create template screen**
-![image](https://github.com/user-attachments/assets/a84b9bf2-dcf1-4719-87d2-4d0197200a00)
 
 
 ## Proof of concept login page written with React, for serving both web and mobile clients
