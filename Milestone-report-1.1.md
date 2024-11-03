@@ -7,7 +7,7 @@ This is Milestone 1.1 report submitted after the team took corrective action to 
 ### Software Requirements Specification
 Link: https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification  
 
-Status: The requirement specification is inherited from the previous semester. All features from the previous semester are completed.
+Status: The requirement specification is inherited from the previous semester. 
 Sections VI.B and VI.C capture the new requirements (badges and recommendation system) and are currently work-in-progress.
 
 ### Software Design (UML diagrams), use-case scenarios
