@@ -122,7 +122,7 @@ With the features from the previous semester completed, the team can proceed to 
 
 3. **Group Member Name: Efe** 
 * **Responsibilities:** Architecture, Backend development, code revision, CI/CD management
-* **Main contributions:**  Backend architecture, backend design for the new features, backend development, branch and pull request management, support cloud ops led by Feridun.
+* **Main contributions:**  Backend architecture, backend design for the new features, backend development, branch and pull request management, support cloud ops led by Feridun, support FE integration led by Altan.
 
 All CLOSED issues I was part of: https://github.com/altanborali16/SWE574-Group2/issues?q=is%3Aissue+is%3Aclosed+assignee%3Aefestrikesback
  
@@ -139,12 +139,13 @@ All CLOSED issues I was part of: https://github.com/altanborali16/SWE574-Group2/
 [Commit c1789f4
 ](https://github.com/altanborali16/SWE574-Group2/commit/c1789f4dab2bcbd6629bac5073c53e218eef72d5)
 
-++ more commits under feature branches 
+and many more have not updated for the two-week extension
+
+++ more commits under feature branches (we delete after merge so they might not exist)
 [feature/efe-33-build-security-configuration-2](https://github.com/altanborali16/SWE574-Group2/commits/feature/efe-33-build-security-configuration-2)
 [efe-27-initialize-backend](https://github.com/altanborali16/SWE574-Group2/commits/feature/efe-27-initialize-backend)
 [dev-backend](https://github.com/altanborali16/SWE574-Group2/commits/dev-backend)
 [dev-backend-deployment](https://github.com/altanborali16/SWE574-Group2/commits/dev-backend-deployment)
-
 
 
 * **Non-code-related significant issues:** 
@@ -153,7 +154,7 @@ Resolved branching and merge issues, reviewed all PRs, created development polic
 
 
 * **Pull requests that you have created, merged, and reviewed.** 
-
+[All PRs I was part of](https://github.com/altanborali16/SWE574-Group2/pulls?q=is%3Apr+is%3Aclosed+author%3Aefestrikesback) 
 
 * **Additional information:** We have decided to have a bit harsher leading method during the week extension period. I was elected to supervise and plan our significant sprint. 
 I created new rules and policies to make sure we delivered the work and experienced no major issues we had previously.
