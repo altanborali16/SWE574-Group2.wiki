@@ -93,18 +93,18 @@ With the features from the previous semester completed, the team can proceed to 
 
 1. **Group Member Name: Altan** 
 * **Responsibilities:** Frontend development, code revision, project communicator, project manager. Which I failed as project manager so I am no longer the project manager.
-* **Main contributions:** Research and brief test page for pwa. Initial creation of Login and Register pages. Folder structure of frontend. Code refactoring and pair coding with Enes. 
+* **Main contributions:** Research and brief test page for pwa. Initial creation of Login and Register pages. Folder structure of frontend. Code refactoring and pair coding with Enes. Checking previous semester projects and giving detailed feedback such as [Yana's Repo Discussion](https://github.com/altanborali16/SWE574-Group2/discussions/98)
 
 * **Code-related significant issues:** All the issues with a label "component : frontend" is either done, reviewed or pair coded by.
 
-* **Non-code-related significant issues:** Creating project on github, controlling the status of issues, adding issues to iterations. Joined Feridun's deployment process to understand how to deploy project.
+* **Non-code-related significant issues:** Creating project on github, controlling the status of issues, adding issues to iterations. Joined Feridun's deployment process to understand how to deploy project. Discussions with backend team to integrations.
 
 * **Pull requests that you have created, merged, and reviewed.** I tried to merge initial-frontend branch to dev-frontend which I had conflicts and could not manage to resolve them, I asked Efe for help and thanks for him he manages my merge.
 
-Commits : 
+* **Commits :**  [Commit](https://github.com/altanborali16/SWE574-Group2/tree/f0a63dd9c1ae7af23313ab01256d3e447d0bf2c5) [Commit](https://github.com/altanborali16/SWE574-Group2/tree/da3583c18b615fb8cc1644278137375dab2434f9) [Commit](https://github.com/altanborali16/SWE574-Group2/tree/864a1e245874a8eabcd27e54a46bbde4b946cc46) [Commit](https://github.com/altanborali16/SWE574-Group2/tree/23c32b90bb5b78888d56a084d4aa9a003993de68) [Commit](https://github.com/altanborali16/SWE574-Group2/tree/87d57c5f31533fbc350b28ef65893f75a34f6ee9) [Commit](https://github.com/altanborali16/SWE574-Group2/tree/6155d8b500a1f166a9655d91770c86af4e2c9b48) [Commit](https://github.com/altanborali16/SWE574-Group2/tree/503a2723fa64bf4f18b3512100500096694bba24) [Commit](https://github.com/altanborali16/SWE574-Group2/tree/a36c11ce5b9a71bcda636c0311aef785f3f7a24b) [Commit](https://github.com/altanborali16/SWE574-Group2/tree/a6bda6e1c303de6a93ec55bc3d8dd0c8864feee7) [Commit](https://github.com/altanborali16/SWE574-Group2/tree/53c17d739e2c73649803cf7352514ac68616859b)
 
 
-* **Additional information:** N/A
+* **Additional information:** Try connect with design team and backend team to manage frontend development on solid state.
 
 
 2. **Group Member Name: Aliser** 
