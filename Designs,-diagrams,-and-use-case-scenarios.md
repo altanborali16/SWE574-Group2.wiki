@@ -251,7 +251,7 @@
 
 ![EventFlow-Remove member](https://github.com/user-attachments/assets/2f353ed9-1130-4165-8ee5-7d96a7045b5f)
 
-![EventFlow-advance search](https://github.com/user-attachments/assets/29b4f183-4520-44a9-a577-f6a1e0e88a1a)
+![EventFlow-advance search new](https://github.com/user-attachments/assets/c0e711df-74f5-4651-a996-d37f06c8cd21)
 
 ![EventFlow-Archiving Community](https://github.com/user-attachments/assets/99a3e367-8d4e-4028-951a-ec1d04b00ea3)
 
