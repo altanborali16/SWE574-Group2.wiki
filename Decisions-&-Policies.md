@@ -14,6 +14,9 @@ In brackets is the name of the team member who can/wants also work on that sub-t
 | Project Manager         |     |         |      | X     |        |      |
 | Design and documentation|     |         | X    |       | X      | X    |
 
+### Management approach
+
+* The team chose to give authority to Efe as backend architect to be a team lead and assign/create tasks related to product development.
 
 ### Schedule and communication [(source)](https://github.com/altanborali16/SWE574-Group2/wiki/Meeting-notes):<br>
 **Weekly meetings**
@@ -43,7 +46,8 @@ _feature/altan-9-badge-system_ : a simple feature with issue number 9, Altan is 
 
 ### Development approach 
 * The application will build on the previous semester project and accommodate the new requirements.
-* Alternative project (both backend and frontend) developed by Yana as a fall-back alternative will be discontinued. The team will commit to building on top of the dev-efe branch.
+
 
 ### Development decisions
 * The frontend developed by Altan uses cookies. The backend developed by Efe uses local storage (for simplicity).
+* Alternative project (both backend and frontend) developed by Yana as a fall-back alternative will be discontinued. The team will commit to building on top of the dev-efe branch.
