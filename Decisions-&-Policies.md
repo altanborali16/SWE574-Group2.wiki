@@ -51,3 +51,4 @@ _feature/altan-9-badge-system_ : a simple feature with issue number 9, Altan is 
 ### Development decisions
 * The frontend developed by Altan uses cookies. The backend developed by Efe uses local storage (for simplicity).
 * Alternative project (both backend and frontend) developed by Yana as a fall-back alternative will be discontinued. The team will commit to building on top of the dev-efe branch.
+* Filtering and advanced search is done on the frontnend.
