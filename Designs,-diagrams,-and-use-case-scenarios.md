@@ -343,6 +343,15 @@ New version, with user-specific badges
 **Create post screen**
 ![image](https://github.com/user-attachments/assets/9f38f8fd-4f09-4009-bbaf-fd0d8a49f31a)
 
+**Comments & Comments in comments screen**
+![image](https://github.com/user-attachments/assets/92d3cec2-8e33-4a77-bd30-d590c73b1703)
+
+**Users who liked a post screen**
+![image](https://github.com/user-attachments/assets/e9fc3cf7-51af-4c51-aaef-4983dc1d1cc4)
+
+**Advcanced search screen**
+![image](https://github.com/user-attachments/assets/5f1b9aec-d077-4dcc-8eb1-6967ac2c4708)
+
 
 
 ## Proof of concept login page written with React, for serving both web and mobile clients
