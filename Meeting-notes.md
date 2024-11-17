@@ -163,3 +163,31 @@ Lessons learned meeting
 * In the next two weeks (before November 4) Yana will finalize the backend features missing from the previous semester
 * Yana will document APIs to facilitate acquaintance with the legacy code and enable group work on the project.
 * Corrective action plan will be documented in milestone 1 report. 
+
+
+### November 4 
+Make-up presentation to customer
+**Present:** Aliser, Feridun, Efe, Yana, Suzan Uskudarli
+
+**Agenda:**
+1. Presentation of the system-in-progress
+2. Discussion of approach
+3. Customer feedback
+
+* The team presented to the customer the progress achieved in building the system in the past 2 weeks which included: secure login, user profile, list of communities, creation of community, creation of community post templates, creation of posts.
+* The team explained that it developed two variants of backend just in case to have a plan B if one of the backend teams started falling behind. In the end, it was decided to drop the plan B backend developed by Yana and concentrate on the other backend with a clearer design.
+* The backend was then integrated with the frontend optimized for mobile clients (PWA style).
+* The customer recommended to the team to take a story-based approach when presenting the system so that the demonstration of one feature naturally led to the demonstration of the next features. The team took note of this and will follow the suggested approach during the next presentation. 
+* The customer explained the expected workings of advanced search. This was followed up later by the customer sending a written reminder. 
+
+
+### November 4 
+Team meeting 
+**Present:** All team
+
+Agenda
+1. Definition of MVP for November 18
+2. Distribution of tasks
+
+* The team defined the scope of the MVP for November 18: advanced search by community, tags, comments to posts, post upvotes, and recommendation system. 
+* The distribution of tasks was done via assigning the respective issues to team members. 
