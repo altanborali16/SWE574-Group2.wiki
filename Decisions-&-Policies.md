@@ -39,7 +39,7 @@ _feature/altan-9-badge-system_ : a simple feature with issue number 9, Altan is 
 ### Technology stack and their versions
 * Backend: Java, minimum 17.0, Spring Boot
 * Database Engine: PostgreSQL
-* Frontend: 
+* Frontend: ReactJS
 
 ### Application type 
 * The application will be a progressive web application.
