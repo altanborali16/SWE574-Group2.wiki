@@ -166,10 +166,10 @@ Lessons learned meeting
 
 
 ### November 4 
-Make-up presentation to customer
+Make-up presentation to customer  
 **Present:** Aliser, Feridun, Efe, Yana, Suzan Uskudarli
 
-**Agenda:**
+**Agenda:**  
 1. Presentation of the system-in-progress
 2. Discussion of approach
 3. Customer feedback
@@ -181,9 +181,9 @@ Make-up presentation to customer
 * The customer explained the expected workings of advanced search. This was followed up later by the customer sending a written reminder. 
 
 
-### November 4 
-Team meeting 
-**Present:** All team
+### November 11, 2024
+Team meeting  
+**Present:** All team  
 
 Agenda
 1. Definition of MVP for November 18
@@ -191,3 +191,16 @@ Agenda
 
 * The team defined the scope of the MVP for November 18: advanced search by community, tags, comments to posts, post upvotes, and recommendation system. 
 * The distribution of tasks was done via assigning the respective issues to team members. 
+
+
+### November 17, 2024  
+Team meeting  
+**Present:** All team 
+
+Agenda  
+1. Status update
+2. Distribution of tasks
+
+* The team updated on the status of their respective tasks and identified gaps in the progress.
+* To fill in the gaps, Efe will assume the development role for the week remaining until the MVP milestone.
+* Issues were opened for the team members to follow up on.
