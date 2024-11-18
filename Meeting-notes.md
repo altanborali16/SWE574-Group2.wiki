@@ -165,7 +165,7 @@ Lessons learned meeting
 * Corrective action plan will be documented in milestone 1 report. 
 
 
-### November 4 
+### November 4, 2024
 Make-up presentation to customer  
 **Present:** Aliser, Feridun, Efe, Yana, Suzan Uskudarli
 
