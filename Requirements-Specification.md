@@ -14,16 +14,16 @@ The system shall be a **mobile-friendly, progressive web application**, accessib
 ## I. User Interface in the system
 
 1. The system shall present information to users in a feed-like format, enabling dynamic content streaming based on user preferences and interactions. 
-1. Feed content will be categorizable and filterable through the use of content tags and page view filters.
+
 
 ## II. Front and Home Page of the system
 
-1. For an unregistered/unlogged user, the front page shall present a selection of posts from the most active communities; this selection may include the most recent posts, most popular posts, and posts from communities geographically close to the location of the user.
+1. For an unregistered/unlogged user, the front page shall present a suggestion to register or log in. 
 1. For registered/logged-in users, the home page shall present the updates (recent activities) from the communities this user is subscribed to.
 
 ## III. Registration in the system
 
-1. For a user to register, the system shall require, as a minimum, an email, a name (or nickname), a password, and a description in the user profile.
+1. For a user to register, the system shall require, as a minimum, an email, a name (or nickname), and a password.
 1. To facilitate content recommendation, the system may present the user with a list of interests to select when creating a user profile.
 1. After the user has registered, the system creates his/her minimal user profile with the information the user provided during the registration.
 
@@ -48,14 +48,14 @@ The system shall be a **mobile-friendly, progressive web application**, accessib
 1. Users shall not be able to send direct messages to each other.
 1. Users shall be able to report other users' posts to the community moderator by flagging offensive posts. The system in this case will send the community moderator an automated direct message.
 
-## VI.B. System content recommendation system ([source)](https://github.com/altanborali16/SWE574-Group2/wiki/Elicitation-Notes), Work-in-Progress
+## VI.B. System content recommendation system ([source)](https://github.com/altanborali16/SWE574-Group2/wiki/Elicitation-Notes)
 
 1. The system shall have a content recommendation mechanism.
-1. By leveraging the content recommendation mechanism, the system will show the user posts relevant to the user's interests. The recommended content will be displayed on the homepage, and inside a community the user visits.
-1. When the user has not explicitly established their interests, their feed may include highly interacted or highly rated posts from other communities.
-1. The content recommendation mechanism may be based on user interests that the user selects when setting up the user profile; user location; user activity history; tags of posts created by the user; or recently popular posts based on all the aforementioned.
+1. By leveraging the content recommendation mechanism, the system will show the user posts relevant to the user's interests. The recommended content will be displayed on the homepage and user feed.
+1. When the user has not explicitly established their interests, their feed may include the most upvoted or recent posts from communities the user is not subscribed to.
+1. The content recommendation mechanism will be based on user interests that the user selects when setting up the user profile; communities of posts upvoted by the user; or recently popular posts based on all the aforementioned.
 
-## VI.C. Reputation mechanism/gamification ([source)](https://github.com/altanborali16/SWE574-Group2/wiki/Elicitation-Notes), Work-in-Progress
+## VI.C. Reputation mechanism/gamification ([source)](https://github.com/altanborali16/SWE574-Group2/wiki/Elicitation-Notes)
 
 1. The system shall have a system-wide reputation mechanism that uses system-wide badges.
 1. The system shall also have a community-specific reputation mechanism that uses community-specific badges.
@@ -65,7 +65,7 @@ The system shall be a **mobile-friendly, progressive web application**, accessib
 ## VII. Community Administration
 
 1. Any community may have an unlimited number of community moderators. 
-1. The community owner may leave the community he/she created. Before doing so, he/she shall designate at least one member of the community as a community owner. 
+1. The community owner may leave the community he/she created. Before doing so, he/she shall designate at least one member of the community as a community owner.
 See also VII.F. - Moderation within Communities
 
 
@@ -73,7 +73,7 @@ See also VII.F. - Moderation within Communities
 
 1. Any user registered and logged in the system may create an unlimited number of communities.
 1. When a user creates a community, the system shall request the user to select a name, description, and topic tags (labels). 
-1. When a user creates a community, the system shall assign the role "community onwer" to that user. 
+1. When a user creates a community, the system shall assign the role "community owner" to that user. 
 1. The system shall offer a template community profile to be filled in by the user in order to create a community; this will ensure consistency in appearance and structure across the communities on the platform.
 1. When a user is creating a community, the system shall check that the community name is unique. 
 1. When a user is creating a community, the minimum information to complete the creation process shall be entering the community name, community description and setting the community visibility in the relevant fields of the community profile.
@@ -145,22 +145,21 @@ See also VII.F. - Moderation within Communities
 ### IX.B. Searching and Filtering Content
 
 #### Basic Search
-1. The system shall allow text search across posts, comments, community, and user profiles in all public communities, including archived ones.
-1. Basic Search shall provide an option to include or exclude content from archived communities in the search results.
+1. The system shall allow text search across posts, comments, and public communities, including archived ones. 
+1. The system shall blur content found in private communities.
 1. Users shall have the ability to sort search results by relevance, date (newest or oldest first), and popularity (e.g., number of reactions or comments).
 
-#### Advanced Search
+#### Advanced Search in Communities
 1. Sorting as described in Basic Search 2. shall apply to advanced search.
-1. The system shall allow users to perform advanced searches using a combination of text, tags, author names, and time frames(e.g., created or updated within a time frame).
-1. Advanced Search shall offer filters to limit searches by content type (e.g., posts, comments, user profiles, and community descriptions).
-1. The system shall enable users to filter search results by a specific community by typing in the community name in the specially designated field on the advanced search pane.
+1. The system shall allow users to perform advanced searches in community posts using a combination of text, tags, user names, and time frames(e.g., created or updated within a time frame), and community templates. 
 1. In the Advanced Search interface users shall be able to use search operators (e.g., AND, OR, NOT).
+1. For numeric values, users shall be able to search using modifiers "exact", "less than or equal", "greater than or equal", and inside a range of values.
 
 ## X. Types of Data in the System
 
 * Textual Content: posts, comments, community descriptions, user profiles, messages, and tags. Text fields have minimum and maximum length requirements to ensure clarity and conciseness.
 
-* Multimedia Content: images, videos, and links within posts, allowing communities to share and discuss visual and multimedia resources effectively.
+* Multimedia Content: images and links within posts, allowing communities to share and discuss visual and multimedia resources effectively.
 
 * User Data: registration information, including email, name or nickname, password, and a brief description in the user's profile. Also includes user types (user, community member, community owner, community moderator) and their interactions within the system (follows, messages, etc.).
 
