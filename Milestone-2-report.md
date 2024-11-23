@@ -88,6 +88,45 @@ Requirements planned for Milestone 2 are implemented in essence, although furthe
 - **Pull Requests**: Created, merged, and reviewed. Include a brief summary of conflicts and resolutions.
 - **Additional Information**: Mention any tasks not covered above.
 
+#### Member: (name)
+- **Responsibilities**: Overall description of responsibilities assigned to you.
+- **Main Contributions**: Overview of contributions to the project until Customer Milestone 2.
+- **Code-related Significant Issues**: Issues resolved or reviewed significantly contributing to the codebase.
+- **Management-related Significant Issues**: Issues resolved or reviewed significantly contributing to project management.
+- **Pull Requests**: Created, merged, and reviewed. Include a brief summary of conflicts and resolutions.
+- **Additional Information**: Mention any tasks not covered above.
+
+#### Member: (name)
+- **Responsibilities**: Overall description of responsibilities assigned to you.
+- **Main Contributions**: Overview of contributions to the project until Customer Milestone 2.
+- **Code-related Significant Issues**: Issues resolved or reviewed significantly contributing to the codebase.
+- **Management-related Significant Issues**: Issues resolved or reviewed significantly contributing to project management.
+- **Pull Requests**: Created, merged, and reviewed. Include a brief summary of conflicts and resolutions.
+- **Additional Information**: Mention any tasks not covered above.
+
+#### Member: (name)
+- **Responsibilities**: Overall description of responsibilities assigned to you.
+- **Main Contributions**: Overview of contributions to the project until Customer Milestone 2.
+- **Code-related Significant Issues**: Issues resolved or reviewed significantly contributing to the codebase.
+- **Management-related Significant Issues**: Issues resolved or reviewed significantly contributing to project management.
+- **Pull Requests**: Created, merged, and reviewed. Include a brief summary of conflicts and resolutions.
+- **Additional Information**: Mention any tasks not covered above.
+
+#### Member: (name)
+- **Responsibilities**: Overall description of responsibilities assigned to you.
+- **Main Contributions**: Overview of contributions to the project until Customer Milestone 2.
+- **Code-related Significant Issues**: resolved or reviewed significantly contributing to the codebase.
+- **Management-related Significant Issues**: Issues resolved or reviewed significantly contributing to project management.
+- **Pull Requests**: Created, merged, and reviewed. Include a brief summary of conflicts and resolutions.
+- **Additional Information**: Mention any tasks not covered above.
+
+#### Member: Yana
+- **Responsibilities**: Backend development, documentation (meeting notes, requirements, reports).
+- **Main Contributions**: see below
+- **Code-related Significant Issues**: In the run-up to Milestone 2, I implemented the [recommendations, ](https://github.com/altanborali16/SWE574-Group2/issues/133) and [started implementing advanced search before it was decided to handle it on the frontend.](https://github.com/altanborali16/SWE574-Group2/issues/116).
+- **Management-related Significant Issues**: Coordinated with frontend development on the implementation of the recommendations.
+- **Pull Requests**: [recommendation feature, no merge conflicts](https://github.com/altanborali16/SWE574-Group2/pull/142)
+- **Additional Information**: -
 ---
 
 ## The Software
