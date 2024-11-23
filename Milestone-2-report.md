@@ -1,26 +1,24 @@
 # SWE574 Customer Milestone 2 Deliverables
 
-## Due Date
-- **Pre-release of the software:** 24.11.2024, 22:00 (one day before the presentation)
-- **Other deliverables:** 28.12.2024, 23:59
+## Date
+- **Pre-release of the software:** 24.11.2024, 22:00
+- **Report date:** 28.12.2024, 23:59
 
-## Format
-- A markdown document named `customer_m2_group<x>.md` where `<x>` is your group number.
+## Report Name
+- customer_m2_group2.md
 
 ## Submission
-- Commit the file to your group’s repository under the `reports` folder.
-- Submit a cover letter on Moodle (summary and link to the report on the repository).
-
-**IMPORTANT:** All declarations of work should be accompanied.
+- Report is committed to the group’s repository under the `reports` folder.
+- A cover letter on Moodle is submitted (summary and link to the report on the repository).
 
 ---
 
 ## Deliverables
-- **Milestone Review** (see below)
-- **Individual Contributions** (see below)
-- **Pre-release of your software**:
-  - You are expected to present a demo of your project with its `0.2.0-alpha` version (no last-minute code developments on the demo day).
-  - The demo must include functional frontend and mobile apps.
+- **Milestone Review**
+- **Individual Contributions**
+- **Pre-release of software**:
+  - Presentation of the app demo in its `0.2.0-alpha` version.
+  - The demo includes functional frontend and mobile apps.
 
 ---
 
@@ -28,26 +26,48 @@
 
 ### Report Outline
 1. **Requirements Addressed**:
-   - Summarize the requirements addressed in this milestone.
-   - Highlight actions taken based on feedback from the previous milestone.
-   - Provide specific task details in the individual contributions section.
+   - Search, advanced search, post upvote/downvote, commenting on posts and commenting on comments, files upload, community and posts tags, recommendation mechanism, badge mechanism.
+   - **Actions taken based on feedback:**  
+the team re-organized to work faster and with more coordination; numerical values were introduced in field values to allow within-range search;  uploading pictures for the community logo is now possible; recommendation mechanism implemented using system internal information only.
+   - Specific task details are provided in the individual contributions section.
 
-2. **Deliverables**:
-   - List and status of deliverables (not started, in progress, or completed).
-   - Note: "Completed" means implemented, tested, documented, and deployed.
+2. **List and status of deliverables (not started, in progress, or completed):** 
+   - **Requirements addressed:** 
+   - Search, advanced search: completed
+   - Post upvote/downvote: completed
+   - Commenting on posts: completed
+   - Commenting on comments: completed
+   - Files upload: completed
+   - Community and post tags: completed
+   - Recommendation mechanism: completed
+   - Badge mechanism: completed
+
+    Note: "Completed" means implemented, tested, documented, and deployed.
 
 3. **Testing**:
-   - General test plan (unit testing, integration testing, mock data, etc.).
-   - Generated unit test reports (for backend, frontend, and mobile).
+   - **General test plan:**  
+the team did not have a dedicated QA role, but QA was the responsibility of each developer. Due to constrained timing, developers mostly performed exploratory testing and manual tests. Functional manual testing was performed after all features planned for the stage were implemented and integrated, before and after the deployment.
+   - **Generated unit test reports (for backend, frontend, and mobile):**  
+none for this stage. 
 
 4. **Planning and Team Process**:
-   - Describe changes made since Milestone 1 or planned for the future to improve the development process.
-   - Explain the impact of these changes.
-   - Provide the plan for completing the project.
+   - **Changes made since Milestone 1 or planned for the future to improve the development process:**  
+Since Milestone 1, every team member including the team lead assumed a development role; the team lead (Efe) was assigning tasks, doing code reviews, tracking progress, and merging pull requests. For the remaining time, the team will revert to having a full-time team lead who will be in charge of project management but will not participate in the development. Since the team will mostly be doing fixes and scaling of features in the remaining time, coordination will be of higher priority to deliver the project by the deadline.
+   - **Explain the impact of these changes:**  
+Having a team lead who assigned tasks and tracked progress worked better compared with the previous approach where the team discussions often left it unclear who was responsible for what. 
+   - **Project completion plan:** 
+
+| **Date**                 | **Tasks**                                                                 |
+|--------------------------|---------------------------------------------------------------------------|
+| November 26 - December 1 | Refinements of features, follow up on customer feedback |
+| December 3 - December 8  | Follow up on customer feedback, testing, bug fixes  |
+| December 10 - December 15| Deployment, acceptance testing, product release, report preparation          |
+
 
 5. **Evaluation**:
-   - Summary of customer feedback and reflections related to the second customer presentation.
-   - Evaluate the status of deliverables and their impact on your project plan.
+   - Summary of customer feedback and reflections related to the second customer presentation: to be filled after November 25
+   - Evaluate the status of deliverables and their impact on your project plan:  
+Requirements planned for Milestone 2 are implemented in essence, although further refinement of advanced search, recommendation mechanism, and badges is possible and will be attempted based on the customer's feedback. 
    - Evaluate tools and processes used to manage the team project.
 
 ---
