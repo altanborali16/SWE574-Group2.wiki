@@ -46,7 +46,8 @@ the team re-organized to work faster and with more coordination; numerical value
 
 3. **Testing**:
    - **General test plan:**  
-the team did not have a dedicated QA role, but QA was the responsibility of each developer. Due to constrained timing, developers mostly performed exploratory testing and manual tests. Functional manual testing was performed after all features planned for the stage were implemented and integrated, before and after the deployment.
+the team did not have a dedicated QA role, but QA was the responsibility of each developer. Due to constrained timing, developers mostly performed exploratory testing and manual tests. Functional manual testing was performed after all features planned for the stage were implemented and integrated, before and after the deployment.  
+All APIs were tested by developers and documented in a Postman collection.
    - **Generated unit test reports (for backend, frontend, and mobile):**  
 none for this stage. 
 
