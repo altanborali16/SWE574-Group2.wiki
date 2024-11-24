@@ -112,13 +112,13 @@ Requirements planned for Milestone 2 are implemented in essence, although furthe
 - **Pull Requests**: Created, merged, and reviewed. Include a brief summary of conflicts and resolutions.
 - **Additional Information**: Mention any tasks not covered above.
 
-#### Member: (name)
-- **Responsibilities**: Overall description of responsibilities assigned to you.
-- **Main Contributions**: Overview of contributions to the project until Customer Milestone 2.
-- **Code-related Significant Issues**: resolved or reviewed significantly contributing to the codebase.
-- **Management-related Significant Issues**: Issues resolved or reviewed significantly contributing to project management.
-- **Pull Requests**: Created, merged, and reviewed. Include a brief summary of conflicts and resolutions.
-- **Additional Information**: Mention any tasks not covered above.
+#### Member: Feridun Berk Akyol
+- **Responsibilities**: DevOps, Dockerizing, and deployment operations, Backend Development.
+- **Main Contributions**: Developed a voting system with toggle functionality, and comment system with reply to comment function. Badge system with counters.
+- **Code-related Significant Issues**:Refined the backend to handle user interaction with posts and comments, including filtering posts by community and author. Resolved issues with handling self-referencing comments and ensuring that replies could be nested correctly without causing infinite recursion or database errors. Toggle function on voting, Fixing the refreshing problem with the nginx server on deployment. Created the requests for badge system to work properly. 
+- **Management-related Significant Issues**: Worked on refining the communication between the backend team and others, helping resolve issues related to incomplete or incorrect API requests (e.g., handling missing community field in comment queries).
+- **Pull Requests**: [Comment, Voting and Badge feature, no merge conflicts](https://github.com/altanborali16/SWE574-Group2/pull/143)
+- **Additional Information**: Not needed. 
 
 #### Member: Yana
 - **Responsibilities**: Backend development, documentation (meeting notes, requirements, reports).
