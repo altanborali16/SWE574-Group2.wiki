@@ -106,7 +106,8 @@ Requirements planned for Milestone 2 are implemented in essence, although furthe
 
 ### Member: Efe
 - **Responsibilities:** Architecture, Backend development, code revision, DevOps (CI/CD), task management (creation, work plan and assignment), team management.
-Main Contributions: Backend architecture, backend design for the new features, backend development, bug fixes, branch and pull request management, CICD management, task management, team management.
+- **Main Contributions**: Backend architecture, backend design for the new features, backend development, bug fixes, branch and pull request management, CICD management, task management, team management. Tag system, file upload feature, badge system w/ Feridun. 
+
 
 All CLOSED issues I was part of: [Efe's closed issues](https://github.com/altanborali16/SWE574-Group2/issues?q=is%3Aissue+is%3Aclosed+assignee%3Aefestrikesback) 
 
