@@ -90,7 +90,7 @@ Requirements planned for Milestone 2 are implemented in essence, although furthe
 
 #### Member: İsmail Enes Akkal
 - **Responsibilities**: Frontend Development and UI Design.
-- **Main Contributions**: Overview of contributions to the project until Customer Milestone 2. After the first milestone, the customer asked for additional mockup screens such as advanced search, feed screen with posts, comments and likes and users who liked a post. Customer requests also involved the revision of current UI designs so I revised it according to the requirements. I also took a part of the frontend development. 
+- **Main Contributions**: After the first milestone, the customer asked for additional mockup screens such as advanced search, feed screen with posts, comments and likes and users who liked a post. Customer requests also involved the revision of current UI designs so I revised it according to the requirements. I also took a part of the frontend development. 
 - **Code-related Significant Issues**: As far as the frontend development is concerned, I implemented features such as commenting, upvote, and profile information update parts. There are also other small features on the frontend side implemented by me. You can see the full list below.
 1. Show member list feature has been implemented by commit number [97c709b](https://github.com/altanborali16/SWE574-Group2/commit/97c709b58e67ab60961e2e34042b02cf9fabe694)
 2. Comment feature has been implemented by commit number [ba6bd01](https://github.com/altanborali16/SWE574-Group2/commit/ba6bd01cf82ce386646b70bd9b540ec1e3ccf0ba) and [4d3541e](https://github.com/altanborali16/SWE574-Group2/commit/4d3541ec76ddb9beb9747aa1b7ab72a2511f3c70)
