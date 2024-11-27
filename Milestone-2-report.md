@@ -143,7 +143,7 @@ We managed to overcome these issues with harsher measures. Directly questioning 
 
 - **Pull Requests**: We had multiple conflicts that took me hours to resolve. Especially after start of multiple people working on different features on backend at the same time. Even though the features were clearly distinct functionlaity wise they were overlapping at the entities and services used which led to conflicts. We also had couple of direct pushes to the main, revertring and creating a PR would be tideous so I carefully checked changeset, tested functionalities of the changes and then aproved the commit.
 
-[My pull requests:](https://github.com/altanborali16/SWE574-Group2/pulls?q=is%3Apr+is%3Aclosed+assignee%3Aefestrikesback)
+[My pull requests "click to see":](https://github.com/altanborali16/SWE574-Group2/pulls?q=is%3Apr+is%3Aclosed+assignee%3Aefestrikesback)
 
 I reviewed all of the pull requests by other members as in my role as team lead.
 
