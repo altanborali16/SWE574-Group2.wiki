@@ -88,13 +88,25 @@ Requirements planned for Milestone 2 are implemented in essence, although furthe
 - **Pull Requests**: Created, merged, and reviewed. Include a brief summary of conflicts and resolutions.
 - **Additional Information**: Mention any tasks not covered above.
 
-#### Member: (name)
-- **Responsibilities**: Overall description of responsibilities assigned to you.
-- **Main Contributions**: Overview of contributions to the project until Customer Milestone 2.
-- **Code-related Significant Issues**: Issues resolved or reviewed significantly contributing to the codebase.
-- **Management-related Significant Issues**: Issues resolved or reviewed significantly contributing to project management.
-- **Pull Requests**: Created, merged, and reviewed. Include a brief summary of conflicts and resolutions.
-- **Additional Information**: Mention any tasks not covered above.
+#### Member: İsmail Enes Akkal
+- **Responsibilities**: Frontend Development and UI Design.
+- **Main Contributions**: Overview of contributions to the project until Customer Milestone 2. After the first milestone, the customer asked for additional mockup screens such as advanced search, feed screen with posts, comments and likes and users who liked a post. Customer requests also involved the revision of current UI designs so I revised it according to the requirements. I also took a part of the frontend development. 
+- **Code-related Significant Issues**: As far as the frontend development is concerned, I implemented features such as commenting, upvote, and profile information update parts. There are also other small features on the frontend side implemented by me. You can see the full list below.
+1. Show member list feature has been implemented by commit number [97c709b](https://github.com/altanborali16/SWE574-Group2/commit/97c709b58e67ab60961e2e34042b02cf9fabe694)
+2. Comment feature has been implemented by commit number [ba6bd01](https://github.com/altanborali16/SWE574-Group2/commit/ba6bd01cf82ce386646b70bd9b540ec1e3ccf0ba) and [4d3541e](https://github.com/altanborali16/SWE574-Group2/commit/4d3541ec76ddb9beb9747aa1b7ab72a2511f3c70)
+3. Upvote feature has been implemented by commit number [3b90c89](https://github.com/altanborali16/SWE574-Group2/commit/3b90c897739700f9d3bba03eb55fbe9f52639deb)
+4. User Profile Page Update feature has been implemented by commit number [3836f8f](https://github.com/altanborali16/SWE574-Group2/commit/3836f8f990c8aa6a0c455174e9a061f817db7733)
+5. Image Rendering for the posts has been implemented by commit number [97c709b](https://github.com/altanborali16/SWE574-Group2/commit/97c709b58e67ab60961e2e34042b02cf9fabe694)
+
+- **Management-related Significant Issues**: N/A as project management is handled by Efe.
+- **Pull Requests**: I have not take any role regarding pull requests since I am not responsible for reviewing Pull requests.
+- **Additional Information**: As mentioned before, customer asked for more UI designs and I've created new ones and revised some of the existing ones. I'll share a list of issues done by me related to UI designs.
+
+1. [Issue #125 - Modify Advanced Search Mockup](https://github.com/altanborali16/SWE574-Group2/issues/125)
+2. [Issue #119 - Add mockups for: like, commenting, numerically filtered advanced search, comments, comments on comments](https://github.com/altanborali16/SWE574-Group2/issues/119)
+
+
+
 
 #### Member: (name)
 - **Responsibilities**: Overall description of responsibilities assigned to you.
