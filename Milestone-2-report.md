@@ -80,10 +80,18 @@ Requirements planned for Milestone 2 are implemented in essence, although furthe
 - **Itemize relevant references** (links to pull requests, issues, etc.) on your git repository.
 - Each team member should create a subsection using the following format:
 
-#### Member: (name)
-- **Responsibilities**: Overall description of responsibilities assigned to you.
-- **Main Contributions**: Overview of contributions to the project until Customer Milestone 2.
-- **Code-related Significant Issues**: Issues resolved or reviewed significantly contributing to the codebase.
+#### Member: Altan Boralı
+- **Responsibilities**: Management of Frontend Team, Frontend Development.
+- **Main Contributions**: 
+- **Code-related Significant Issues**: 
+
+During the fronted development we have also discovered several bugs that needs to fixed. A list of bugs resolved by my can be seen below.
+1. Re-selecting "Select a template" on post creation gives error  has been resolved by commit number [fb15197](https://github.com/altanborali16/SWE574-Group2/commit/fb15197ae844b402e39273ac76b8a5ac776a57cf)
+2. Community can created without tags  has been resolved by commit number [885dbad](https://github.com/altanborali16/SWE574-Group2/commit/885dbadd427fa12c35734e950a1156191cd34e93)
+3. Unable to create community with long descriptions has been resolved by commit number [4256f46](https://github.com/altanborali16/SWE574-Group2/commit/4256f465cbb3b749c416e270363aa790a25f22de)
+
+
+
 - **Management-related Significant Issues**: Issues resolved or reviewed significantly contributing to project management.
 - **Pull Requests**: Created, merged, and reviewed. Include a brief summary of conflicts and resolutions.
 - **Additional Information**: Mention any tasks not covered above.
