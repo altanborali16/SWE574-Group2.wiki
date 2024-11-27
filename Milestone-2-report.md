@@ -85,7 +85,7 @@ Requirements planned for Milestone 2 are implemented in essence, although furthe
 - **Main Contributions**: 
 - **Code-related Significant Issues**: 
 
-During the fronted development we have also discovered several bugs that needs to fixed. A list of bugs resolved by my can be seen below.
+During the fronted development we have also discovered several bugs that needs to fixed. A list of bugs resolved by me can be seen below.
 1. Re-selecting "Select a template" on post creation gives error  has been resolved by commit number [fb15197](https://github.com/altanborali16/SWE574-Group2/commit/fb15197ae844b402e39273ac76b8a5ac776a57cf)
 2. Community can created without tags  has been resolved by commit number [885dbad](https://github.com/altanborali16/SWE574-Group2/commit/885dbadd427fa12c35734e950a1156191cd34e93)
 3. Unable to create community with long descriptions has been resolved by commit number [4256f46](https://github.com/altanborali16/SWE574-Group2/commit/4256f465cbb3b749c416e270363aa790a25f22de)
