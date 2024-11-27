@@ -116,13 +116,24 @@ During the fronted development we have also discovered several bugs that needs t
 
 
 
-#### Member: (name)
-- **Responsibilities**: Overall description of responsibilities assigned to you.
-- **Main Contributions**: Overview of contributions to the project until Customer Milestone 2.
-- **Code-related Significant Issues**: Issues resolved or reviewed significantly contributing to the codebase.
-- **Management-related Significant Issues**: Issues resolved or reviewed significantly contributing to project management.
-- **Pull Requests**: Created, merged, and reviewed. Include a brief summary of conflicts and resolutions.
-- **Additional Information**: Mention any tasks not covered above.
+#### Member: Ali Ser Gok
+- **Responsibilities**: Frontend development, code revision, design and documentation
+- **Main Contributions**: I designed and developed the basic search and advanced search features. Taking into account the changing needs of the application, I created new designs. The features developed under the scope of search enhancements are as follows:
+
+Basic Search Form, commit number: [131901](131901996f82250ee9616e307283bc33d1936bb3)
+Advanced Search Form, commit number: 131901996f82250ee9616e307283bc33d1936bb3
+Basic Search Functionality, commit number: ea577018e27aa5155ccddc421b8d49943b3df6ba
+Post Search Functionality, commit number: ac9a344982ebd12948a5c016809a40b687d0d8d7
+Template Search Functionality, commit number: ac9a344982ebd12948a5c016809a40b687d0d8d7
+Comment Search Functionality, commit number: 749f1efbb7c95a7af20f9bd0aeab65759824b9fb
+User Search Functionality, commit number: 749f1efbb7c95a7af20f9bd0aeab65759824b9fb
+SearchEngine Functionality (a function that combines all searches based on the search form and operators), commit number: ea577018e27aa5155ccddc421b8d49943b3df6ba
+Result Listing Page, commit number: e00616414fc2b2226705197d87631f7d571a2aca
+
+- **Code-related Significant Issues**: I tackled challenges such as testing numerous search scenarios to validate the accuracy of search results, as well as designing and implementing the correct algorithms. Beyond these, there were no significant technical obstacles preventing further development. I identified errors and bugs, shared them with my team, and collaboratively resolved them.
+- **Management-related Significant Issues**: I worked in coordination with the frontend and backend teams.
+- **Pull Requests**: I performed many pull and push operations, and there were no significant issues in this regard
+- **Additional Information**: -
 
 ### Member: Efe
 - **Responsibilities:** Architecture, Backend development, code revision, DevOps (CI/CD), task management (creation, work plan and assignment), team management.
