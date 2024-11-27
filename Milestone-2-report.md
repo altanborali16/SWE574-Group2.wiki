@@ -104,13 +104,51 @@ Requirements planned for Milestone 2 are implemented in essence, although furthe
 - **Pull Requests**: Created, merged, and reviewed. Include a brief summary of conflicts and resolutions.
 - **Additional Information**: Mention any tasks not covered above.
 
-#### Member: (name)
-- **Responsibilities**: Overall description of responsibilities assigned to you.
-- **Main Contributions**: Overview of contributions to the project until Customer Milestone 2.
-- **Code-related Significant Issues**: Issues resolved or reviewed significantly contributing to the codebase.
-- **Management-related Significant Issues**: Issues resolved or reviewed significantly contributing to project management.
-- **Pull Requests**: Created, merged, and reviewed. Include a brief summary of conflicts and resolutions.
-- **Additional Information**: Mention any tasks not covered above.
+### Member: Efe
+- **Responsibilities:** Architecture, Backend development, code revision, DevOps (CI/CD), task management (creation, work plan and assignment), team management.
+Main Contributions: Backend architecture, backend design for the new features, backend development, bug fixes, branch and pull request management, CICD management, task management, team management.
+
+All CLOSED issues I was part of: [Efe's closed issues](https://github.com/altanborali16/SWE574-Group2/issues?q=is%3Aissue+is%3Aclosed+assignee%3Aefestrikesback) 
+
+
+- **Code-related significant issues:** 
+[Commit c0d1fb7](https://github.com/altanborali16/SWE574-Group2/commit/c0d1fb7d5f6214b7243ff45ad534e4f16bb8870c)
+[Commit 035514d
+](https://github.com/altanborali16/SWE574-Group2/commit/035514d4652aa565fe2351f9bac41bf1c490d27d)
+[Commit f3bdf71
+](https://github.com/altanborali16/SWE574-Group2/commit/f3bdf71a299ad71d06f76f8ca1702114d3f77a14)
+[Commit 816d2d6
+](https://github.com/altanborali16/SWE574-Group2/commit/816d2d687f488cc386bcc2d4964508366de7db20)
+[Commit cf283b0
+](https://github.com/altanborali16/SWE574-Group2/commit/cf283b03d4fe558328c6f2695d259f8a7bd2cca6)
+[Commit c1789f4
+](https://github.com/altanborali16/SWE574-Group2/commit/c1789f4dab2bcbd6629bac5073c53e218eef72d5)
+
+[Community tags Commit 7a4520e4ee2d3213634c81412b75770e85211908](https://github.com/altanborali16/SWE574-Group2/pull/141/commits/4677fe148c25efbaa11a06205874052e680f7369)
+
+[File upload system Commit 4677fe148c25efbaa11a06205874052e680f7369](https://github.com/altanborali16/SWE574-Group2/pull/141/commits)
+
+[Badge system backend design and implementation pair coded w/ Feridun Commit 33b418a2ce6f1ef50ca6de4875bf0dbe2b00fb7a](https://github.com/altanborali16/SWE574-Group2/pull/143/commits/33b418a2ce6f1ef50ca6de4875bf0dbe2b00fb7a)
+
+++ more commits under feature branches 
+[feature/efe-33-build-security-configuration-2](https://github.com/altanborali16/SWE574-Group2/commits/feature/efe-33-build-security-configuration-2)
+[efe-27-initialize-backend](https://github.com/altanborali16/SWE574-Group2/commits/feature/efe-27-initialize-backend)
+[dev-backend](https://github.com/altanborali16/SWE574-Group2/commits/dev-backend)
+[dev-backend-deployment](https://github.com/altanborali16/SWE574-Group2/commits/dev-backend-deployment)
+
+
+- **Management-related Significant Issues**: After first deadline we decided to reform the team and I was given full control over team management. I carefully created and assigned tasks to the members whom claimed that they were confident about the given taks. Even though confirmation, we faced problems about deadline management, especially the backend team struggled with meeting deadlines which in return affected frontend team that are waiting services. 
+Another problem we had was lack of communication, some members decleared that they are struggling with taks at the very last second.
+We managed to overcome these issues with harsher measures. Directly questioning about the progress of the tasks helped greatly. Another enchament was Altan's step up when it comes to coordination of the front end team.
+
+- **Pull Requests**: We had multiple conflicts that took me hours to resolve. Especially after start of multiple people working on different features on backend at the same time. Even though the features were clearly distinct functionlaity wise they were overlapping at the entities and services used which led to conflicts. We also had couple of direct pushes to the main, revertring and creating a PR would be tideous so I carefully checked changeset, tested functionalities of the changes and then aproved the commit.
+
+[My pull requests:](https://github.com/altanborali16/SWE574-Group2/pulls?q=is%3Apr+is%3Aclosed+assignee%3Aefestrikesback)
+
+I reviewed all of the pull requests by other members as in my role as team lead.
+
+
+- **Additional Information**: Mentioned almost every.
 
 #### Member: Feridun Berk Akyol
 - **Responsibilities**: DevOps, Dockerizing, and deployment operations, Backend Development.
