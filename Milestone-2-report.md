@@ -120,15 +120,15 @@ During the fronted development we have also discovered several bugs that needs t
 - **Responsibilities**: Frontend development, code revision, design and documentation
 - **Main Contributions**: I designed and developed the basic search and advanced search features. Taking into account the changing needs of the application, I created new designs. The features developed under the scope of search enhancements are as follows:
 
-* Basic Search Form, commit number: [1319019](https://github.com/altanborali16/SWE574-Group2/commit/131901996f82250ee9616e307283bc33d1936bb3)
-* Advanced Search Form, commit number: [1319019](https://github.com/altanborali16/SWE574-Group2/commit/131901996f82250ee9616e307283bc33d1936bb3)
-* Basic Search Functionality, commit number: [ea57701](https://github.com/altanborali16/SWE574-Group2/commit/ea577018e27aa5155ccddc421b8d49943b3df6ba)
-* Post Search Functionality, commit number: [ac9a344](https://github.com/altanborali16/SWE574-Group2/commit/ac9a344982ebd12948a5c016809a40b687d0d8d7)
-* Template Search Functionality, commit number: [ac9a344](https://github.com/altanborali16/SWE574-Group2/commit/ac9a344982ebd12948a5c016809a40b687d0d8d7)
-* Comment Search Functionality, commit number: [749f1ef](https://github.com/altanborali16/SWE574-Group2/commit/749f1efbb7c95a7af20f9bd0aeab65759824b9fb)
-* User Search Functionality, commit number: [749f1ef](https://github.com/altanborali16/SWE574-Group2/commit/749f1efbb7c95a7af20f9bd0aeab65759824b9fb)
-* SearchEngine Functionality (a function that combines all searches based on the search form and operators), commit number: [ea57701](https://github.com/altanborali16/SWE574-Group2/commit/ea577018e27aa5155ccddc421b8d49943b3df6ba)
-* Result Listing Page, commit number: [e006164](https://github.com/altanborali16/SWE574-Group2/commit/e00616414fc2b2226705197d87631f7d571a2aca)
+1. Basic Search Form, commit number: [1319019](https://github.com/altanborali16/SWE574-Group2/commit/131901996f82250ee9616e307283bc33d1936bb3)
+2. Advanced Search Form, commit number: [1319019](https://github.com/altanborali16/SWE574-Group2/commit/131901996f82250ee9616e307283bc33d1936bb3)
+3. Basic Search Functionality, commit number: [ea57701](https://github.com/altanborali16/SWE574-Group2/commit/ea577018e27aa5155ccddc421b8d49943b3df6ba)
+4. Post Search Functionality, commit number: [ac9a344](https://github.com/altanborali16/SWE574-Group2/commit/ac9a344982ebd12948a5c016809a40b687d0d8d7)
+5. Template Search Functionality, commit number: [ac9a344](https://github.com/altanborali16/SWE574-Group2/commit/ac9a344982ebd12948a5c016809a40b687d0d8d7)
+6. Comment Search Functionality, commit number: [749f1ef](https://github.com/altanborali16/SWE574-Group2/commit/749f1efbb7c95a7af20f9bd0aeab65759824b9fb)
+7. User Search Functionality, commit number: [749f1ef](https://github.com/altanborali16/SWE574-Group2/commit/749f1efbb7c95a7af20f9bd0aeab65759824b9fb)
+8. SearchEngine Functionality (a function that combines all searches based on the search form and operators), commit number: [ea57701](https://github.com/altanborali16/SWE574-Group2/commit/ea577018e27aa5155ccddc421b8d49943b3df6ba)
+9. Result Listing Page, commit number: [e006164](https://github.com/altanborali16/SWE574-Group2/commit/e00616414fc2b2226705197d87631f7d571a2aca)
 
 - **Code-related Significant Issues**: I tackled challenges such as testing numerous search scenarios to validate the accuracy of search results, as well as designing and implementing the correct algorithms. Beyond these, there were no significant technical obstacles preventing further development. I identified errors and bugs, shared them with my team, and collaboratively resolved them.
 - **Management-related Significant Issues**: I worked in coordination with the frontend and backend teams.
