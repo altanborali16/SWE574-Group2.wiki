@@ -19,6 +19,7 @@
 - **Pre-release of software**:
   - Presentation of the app demo in its `0.2.0-alpha` version.
   - The demo includes functional frontend and mobile apps.
+  - Live link : http://44.207.1.210:3000/
 
 ---
 
