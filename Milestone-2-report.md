@@ -229,4 +229,28 @@ I reviewed all of the pull requests by other members as in my role as team lead.
    - **Mobile App**:
      - Provide Android installation instructions.
 
----
+## Milestone MVP - Customer recommendations
+
+   - Weblinks need to be active(done)
+
+   - Images should be rendered in browser 
+
+   - Geolocation API to be integrated for geolocation fields
+
+   - New data type - currency to be introduced; especially important for search use cases
+
+   - Uniformly handling date format in the posts; especially important for search use cases
+
+   - Enumerated types to be set at the time of community creation by the user, eg list of dog breeds in a Dog Lo ers community
+
+   - Tips for users about what to do to get the next badge.
+
+   - Add dates of when badges were earned.
+
+   - Specialized user experience for the mobile app
+
+   - Consider converting home or feed page into a “discovery page” (rename) for posts from recommended communities.
+
+   - Bug: Community picture on the home page & inside the community is not the same
+
+   - Add validation for positive numbers only (general recommendation)
