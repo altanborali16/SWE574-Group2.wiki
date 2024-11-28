@@ -36,10 +36,10 @@ the team re-organized to work faster and with more coordination; numerical value
    - Search, advanced search: completed
    - Post upvote/downvote: completed
    - Commenting on posts: completed
-   - Commenting on comments: completed
-   - Files upload: completed
+   - Commenting on comments: in progress
+   - Files upload: completed on backend, in progress in frontend
    - Community and post tags: completed
-   - Recommendation mechanism: completed
+   - Recommendation mechanism: in progress
    - Badge mechanism: completed
 
     Note: "Completed" means implemented, tested, documented, and deployed.
@@ -81,20 +81,27 @@ Requirements planned for Milestone 2 are implemented in essence, although furthe
 - Each team member should create a subsection using the following format:
 
 #### Member: Altan Boralı
-- **Responsibilities**: Management of Frontend Team, Frontend Development.
-- **Main Contributions**: 
+- **Responsibilities**: Management of Frontend Team, Frontend Development. Communication with backend team. 
+- **Main Contributions**: Management of frontend tasks, reviewing, pair coding and also coding for frontend tasks. Checking backend responses and communication with backend team.
 - **Code-related Significant Issues**: 
 
 During the fronted development we have also discovered several bugs that needs to fixed. A list of bugs resolved by me can be seen below.
 1. Re-selecting "Select a template" on post creation gives error  has been resolved by commit number [fb15197](https://github.com/altanborali16/SWE574-Group2/commit/fb15197ae844b402e39273ac76b8a5ac776a57cf)
 2. Community can created without tags  has been resolved by commit number [885dbad](https://github.com/altanborali16/SWE574-Group2/commit/885dbadd427fa12c35734e950a1156191cd34e93)
 3. Unable to create community with long descriptions has been resolved by commit number [4256f46](https://github.com/altanborali16/SWE574-Group2/commit/4256f465cbb3b749c416e270363aa790a25f22de)
+4. Username fix on posts has been resolved by commit number [d60d1c5](https://github.com/altanborali16/SWE574-Group2/commit/d60d1c552f8fbd607651c82eb6409c19ab2b6385)
+5. Small view updates such as logo and loading screen has been resolved by commit numbers [0a6abcd](https://github.com/altanborali16/SWE574-Group2/commit/0a6abcdda6b22bc8e664133a5f589eabf8ea6618) [21ebadd](https://github.com/altanborali16/SWE574-Group2/commit/21ebaddfb6e68c029ff90ed3af2707af65624ac9)
+
+Also the I have responsibilities on issues. A list of issues has been closed by me can be seen below.
+1. Badges on community and profile page has been resolved by commits [94170e2](https://github.com/altanborali16/SWE574-Group2/commit/94170e21a411444a31448b68c4b451d05f5f6de4) and [9969627](https://github.com/altanborali16/SWE574-Group2/commit/9969627d36a32eaa5a97bbb93095cec110d52d93)
+2. Code refactoring [ca246c0](https://github.com/altanborali16/SWE574-Group2/commit/ca246c01d2ad56adc987a0fbed21eaa4d0873385)
 
 
 
-- **Management-related Significant Issues**: Issues resolved or reviewed significantly contributing to project management.
-- **Pull Requests**: Created, merged, and reviewed. Include a brief summary of conflicts and resolutions.
-- **Additional Information**: Mention any tasks not covered above.
+- **Management-related Significant Issues**: Efe managed the most of the management issues such as opening the issues (which are perfect) assigning tasks to the members, reviewing pull requests. I helped him assigning frontend tasks to the members, testing both frontend and backend tasks and communicate Efe about backend tasks when there is need for update or upgrade. As also Efe mentioned frontend team had a short time for implementing features, so I prioritized frontend tasks for the MVP. 
+- **Pull Requests**: [Fix/altan lazy frontend authorname #150](https://github.com/altanborali16/SWE574-Group2/pull/150) which includes small fixes on frontend and backend(discussed with Efe and Feridun). 
+[Feature/aliser 124 implement advanced search fe #147](https://github.com/altanborali16/SWE574-Group2/pull/147) which includes almost all frontend tasks for MVP, in the MVP frontend team needed to work on same page(CommunityPage.jsx) so for not having or having as less as possible we worked on same branch. So that pull request includes Alişer's and Enes' work.
+- **Additional Information**: In frontend development we are working on the same page so for the sake of minimum merge conflicts we need to work on same branch which concluded 0 conflict. As I am working on my work pc, because of the .config file on my local some of the commits made by me is not named by my github name, but it is still named as Altan Boralı. Giving instructions to frontend team how to run backend, tips and tricks on MySQL, branch controlling.
 
 #### Member: İsmail Enes Akkal
 - **Responsibilities**: Frontend Development and UI Design.
