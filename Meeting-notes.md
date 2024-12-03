@@ -204,3 +204,26 @@ Agenda
 * The team updated on the status of their respective tasks and identified gaps in the progress.
 * To fill in the gaps, Efe will assume the development role for the week remaining until the MVP milestone.
 * Issues were opened for the team members to follow up on.
+
+### November 25, 2024
+
+**MVP presentation to the customer**
+
+**Present:** Aliser, Altan, Enes, Feridun, Yana, Suzan Uskudarli
+
+**Customer recommendations following the presentation**
+
+* Consider converting Home or Feed page into a “discovery page” for the posts coming from recommended communities
+* Add validation for positive numbers
+* Use a geolocation API for geolocation fields
+* Introduce a new data type - currency; especially important for search use cases
+* Uniformly handle date format in the posts; also especially important for search use cases
+* A community owner should be able to introduce custom values for post template fields, so that a user may select a value from a drop-down list; eg., list of dog breeds in a Dog Lovers community
+* Add tips for users about what to do to get the next badge
+* Add dates of when badges were earned
+* Make sure that user experience on mobile app is different from user experience on desktop browser
+
+**Bugs:**   
+* The community pictures on the home page & inside the community are not the same
+* URLs must be clickable
+* Images must be rendered correctly in the browser
