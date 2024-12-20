@@ -25,7 +25,7 @@ YANA KRASOVSKA
 
 ## Table of Contents
 Honor code  
-Overview
+Overview  
 Deliverables  
 References  
 Demo user information  
@@ -49,10 +49,13 @@ YANA KRASOVSKA
 
 ## Overview
 
-The Community Website web application was created with a purpose to help people with similar interests find each other and communicate in a uniquely structured way.  In this application, a community is defined as a user-created, thematic space centered around a specific topic or interest.
-The objective of this student project was to develop the web application in line with the requirements and following good development, team work, and management practices.   
-The Community Website is a progressive web application that can be installed on a mobile client as a standalone application and provides the user an experience optimized for mobile devices.  
-The technology stack of the developed application: ......
+> The Community Website web application was created with a purpose to help people with similar interests find each other and communicate in a uniquely structured way.  In this application, a community is defined as a user-created, thematic space centered around a specific topic or interest.
+> The objective of this student project was to develop the web application in line with the requirements and following good development, team work, and management practices.   
+> The Community Website is a progressive web application that can be installed on a mobile client as a standalone application and provides the user an experience optimized for mobile devices.  
+> The technology stack of the developed application:  
+> * Backend: Java, Spring Boot framework, Docker
+> * Database Engine: PostgreSQL
+> * Frontend: ReactJS, CSS, HTML
 
 ## Deliverables
 
@@ -69,13 +72,105 @@ The deliverables of this project include:
 
 ## Demo user information
 
+Please only upload images up to 5 Mb.  A little patience is required while the pages load, please do not abuse the Refresh button.  
+
 ## Project Details
 
-* Status of deployment: URL
-* Dockerization status: 
-* Project executive summary: what was to be built and what was actually delivered
-* Software Requirements Specification: 
-* Status of Requirements: completed (documented, tested, deployed), not completed, partially completed
+* **Status of deployment:** deployed at [AWS](http://3.82.136.134:3000 )
+* **Dockerization status:** [ready](https://github.com/altanborali16/SWE574-Group2/blob/main/devcomReborn/docker-compose.yaml)
+* **Project executive summary:**  
+
+> This project provides a web-based and mobile-friendly community platform for creating and managing topic-focused communities in a uniquely structured way through customizable community post templates. Each community supports posts, comments, votes, and user interactions. The system supports a progressive web application model, ensuring seamless access via standard desktop and mobile browsers without additional installations.  
+> User registration requires an email, name or nickname, and password. Users can create communities with special interest tags, set the appropriate level of privacy, and subscribe to communities. A recommendation system displays posts related to user interests and community tags. Owners and moderators can manage content, assign roles, and maintain standards. A reputation and badge system recognizes valuable contributions.  
+> All posts must follow set templates, ensuring consistency. Users can perform both basic and advanced searches across public and private content. The platform supports text and multimedia content and allows archiving communities without deleting them. These features combine to create a space where users can find, join, and participate in communities aligned with their interests.
+> The system encourages thoughtful use of its features by allowing users to create communities in desktop browser only.  
+> The developed application meets the goals of the project the main goals of which were enabling structured communication of users; access from both desktop and mobile devices; gamified user experience; and a community/post recommendation system to break the information silos.  
+
+* **Software Requirements Specification**: available [here](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification)
+* **Status of Requirements**: completed (documented, tested, deployed), not completed, partially completed
+
+| Requirement Number | Status |
+|--------------------|--------|
+| [I.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#i-user-interface-in-the-system) | completed |
+| [II.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#ii-front-and-home-page-of-the-system) | completed |
+| [II.2.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#ii-front-and-home-page-of-the-system) | completed |
+| [III.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#iii-registration-in-the-system) | completed |
+| [III.2.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#iii-registration-in-the-system) | not completed |
+| [III.3.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#iii-registration-in-the-system) | completed |
+| [IV.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#iv-authentication-logging-in) | completed |
+| [IV.2.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#iv-authentication-logging-in) | not completed |
+| [V.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#v-types-of-users-in-the-system) | completed |
+| [V.2.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#v-types-of-users-in-the-system) | completed |
+| [V.3.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#v-types-of-users-in-the-system) | completed |
+| [V.4.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#v-types-of-users-in-the-system) | completed |
+| [V.5.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#v-types-of-users-in-the-system) | completed |
+| [V.6.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#v-types-of-users-in-the-system) | completed |
+| [V.7.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#v-types-of-users-in-the-system) | completed |
+| [VI.A.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#via-user-communication-in-the-system) | completed |
+| [VI.A.2.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#via-user-communication-in-the-system) | not completed |
+| [VI.B.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#vib-system-content-recommendation-system-source) | completed |
+| [VI.B.2.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#vib-system-content-recommendation-system-source) | completed |
+| [VI.B.3.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#vib-system-content-recommendation-system-source) | completed |
+| [VI.B.4.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#vib-system-content-recommendation-system-source) | completed |
+| [VI.C.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#vic-reputation-mechanismgamification-source) | completed |
+| [VI.C.2.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#vic-reputation-mechanismgamification-source) | completed |
+| [VI.C.3.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#vic-reputation-mechanismgamification-source) | completed |
+| [VI.C.4.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#vic-reputation-mechanismgamification-source) | completed |
+| [VII.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#vii-community-administration) | completed |
+| [VII.2.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#vii-community-administration) | not completed |
+| [VII.A.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viia-creating-a-community) | completed  |
+| [VII.A.2.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viia-creating-a-community) | completed  |
+| [VII.A.3.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viia-creating-a-community) | completed  |
+| [VII.A.4.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viia-creating-a-community) | completed  |
+| [VII.A.5.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viia-creating-a-community) | completed  |
+| [VII.A.6.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viia-creating-a-community) | completed  |
+| [VII.A.7.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viia-creating-a-community) | completed  |
+| [VII.A.8.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viia-creating-a-community) | completed  |
+| [VII.B.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viib-editing-a-community) | not completed  |
+| [VII.C.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viic-community-visibility) | completed  |
+| [VII.C.2.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viic-community-visibility) | completed  |
+| [VII.C.3.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viic-community-visibility) | completed  |
+| [VII.C.4.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viic-community-visibility) | completed  |
+| [VII.C.5.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viic-community-visibility) | completed  |
+| [VII.C.6.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viic-community-visibility) | completed  |
+| [VII.D.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viid-deleting-a-community) | completed |
+| [VII.E.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viie-archiving-a-community) | not completed |
+| [VII.E.2.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viie-archiving-a-community) | not completed |
+| [VII.E.3.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viie-archiving-a-community) | not completed |
+| [VII.E.4.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viie-archiving-a-community) | not completed |
+| [VII.E.5.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viie-archiving-a-community) | not completed |
+| [VII.E.6.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viie-archiving-a-community) | not completed |
+| [VII.F.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viif-moderation-within-communities) | completed |
+| [VII.F.2.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viif-moderation-within-communities) | not completed |
+| [VII.F.3.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viif-moderation-within-communities) | completed |
+| [VII.F.4.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viif-moderation-within-communities) | completed |
+| [VIII.A.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viiia-subscribing-to-communities) | completed |
+| [VIII.A.2.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viiia-subscribing-to-communities) | completed |
+| [VIII.A.3.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viiia-subscribing-to-communities) | not completed |
+| [VIII.A.4.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viiia-subscribing-to-communities) | not completed |
+| [VIII.B.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viiib-contributing-to-communities) | completed |
+| [VIII.B.2.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viiib-contributing-to-communities) | completed |
+| [VIII.B.3.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viiib-contributing-to-communities) | not completed |
+| [VIII.C.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viiic-interaction-within-communities) | completed |
+| [VIII.C.2.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viiic-interaction-within-communities) | not completed |
+| [VIII.C.3.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viiic-interaction-within-communities) | not completed |
+| [VIII.C.4.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viiic-interaction-within-communities) | completed |
+| [VIII.C.5.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viiic-interaction-within-communities) | not completed |
+| [VIII.C.6.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viiic-interaction-within-communities) | not completed |
+| [IX.A.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#ixa-tagging-content) | not completed |
+| [IX.A.2.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#ixa-tagging-content) | not completed |
+| [IX.B.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#ixb-searching-and-filtering-content) | completed |
+| [IX.B.2.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#ixb-searching-and-filtering-content) | completed |
+| [IX.B.3.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#ixb-searching-and-filtering-content) | completed |
+| [IX.B.4.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#ixb-searching-and-filtering-content) | completed |
+| [IX.B.5.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#ixb-searching-and-filtering-content) | completed |
+| [IX.B.6.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#ixb-searching-and-filtering-content) | completed |
+| [X.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#x-types-of-data-in-the-system) | completed |
+| [X.2.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#x-types-of-data-in-the-system) | completed |
+| [X.3.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#x-types-of-data-in-the-system) | completed |
+| [X.4.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#x-types-of-data-in-the-system) | completed |
+
+
 * Design: UML diagrams, mockups
 * System manual: instructions to run the Docker
 * User manual: description how to use the system
