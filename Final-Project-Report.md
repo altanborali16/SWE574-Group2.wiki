@@ -24,13 +24,13 @@ YANA KRASOVSKA
 **Deployment URL**: http://3.82.136.134:3000 
 
 ## Table of Contents
-Honor code  
-Overview  
-Deliverables  
-References  
-Demo user information  
-Project Details  
-Individual Contributions  
+[Honor code](https://github.com/altanborali16/SWE574-Group2/wiki/Final-Project-Report#honor-code-declaration)  
+[Overview](https://github.com/altanborali16/SWE574-Group2/wiki/Final-Project-Report#overview)
+[Deliverables](https://github.com/altanborali16/SWE574-Group2/wiki/Final-Project-Report#deliverables)
+[References](https://github.com/altanborali16/SWE574-Group2/wiki/Final-Project-Report#references)
+[Demo user information  ](https://github.com/altanborali16/SWE574-Group2/wiki/Final-Project-Report#demo-user-information)
+[Project Details  ](https://github.com/altanborali16/SWE574-Group2/wiki/Final-Project-Report#project-details)
+[Individual Contributions ](https://github.com/altanborali16/SWE574-Group2/wiki/Final-Project-Report#individual-contributions)
 
 ## Honor code declaration:
 
