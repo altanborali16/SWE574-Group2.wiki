@@ -213,13 +213,16 @@ Create a community
 After logging in, the user can create a community. To do so, the user clicks Create new community on the home page. After entering community name, description, and choosing visibility, it is possible to create a custom post template which will be used by all members of this community. Currently it is not possible to modify or delete the post template once it is created. To set post field types, the user should use the available values - the system currently offers Text, Signed and Unsigned Numbers, Geolocation, Image, Time, Date. Automatically, the user who creates the community becomes its member and admin.  
 Once a community with its respective template is created, the user is redirected to the community page.  
 
+Manage the created Community  
+Once the user created a community, he/she becomes the owner and gets administration rights. This means, the user can remove community members and assign administration rights to other community members. Administration rights allow users who become administrators to remove users, too. The owner of the community can assign multiple administrators but he/she cannot leave the community he/she created.  
+
 View communities in the system  
 By visiting Communities link in the upper section of the screen, the user can view communities in the system.  
 
 Join a community
 To be able to write to a community, the user must first subscribe to it by clicking the Subscribe button. Immediately after that a post form will become available based on the template(s) set for this community. The user can also see their username appear in the list of this community members by clicking the Subscribers link next to the community picture.   
 
-Write a post to a community  
+Interact with content inside a community  
 After subscribing to the community, the user can use the post form to contribute to the community, upvote other users' posts, and leave comments.  
 
 Search inside a community   
@@ -249,7 +252,7 @@ Code review results: describe review interaction and resulting code
 1. Issues: URLs and titles of major issues you created or assigned to you, in tabular form
 
 
-### Individual Contribution: Group member name, surname 1
+### Individual Contribution: Group member name, surname 2
 
 1. Summary of work performed: (in terms of requirements, design, management, just list the above requirements)
 1. Requirement(s) worked on and brief description: 
