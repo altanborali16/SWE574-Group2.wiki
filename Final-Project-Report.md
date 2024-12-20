@@ -179,11 +179,12 @@ Please only upload images up to 5 Mb.  A little patience is required while the p
 [UI mockup designs](https://github.com/altanborali16/SWE574-Group2/wiki/Designs,-diagrams,-and-use-case-scenarios#ui-mockup-designs)  
 
 * **System manual**:  
-In-browser access: the system can be accessed at http://3.82.136.134:3000/ in most modern desktop and mobile browsers.  
-Mobile client access:  
-On both Android (using Chrome) and iOS (using Safari), users can add this PWA to their home screen. Once added, the PWA can be launched from an icon just like a native app, opening in a standalone window without the standard browser UI.  
 
-Running the system locally in Docker:  
+**In-browser access**: the system can be accessed at http://3.82.136.134:3000/ in most modern desktop and mobile browsers.  
+
+**Mobile client access**:  On both Android (using Chrome) and iOS (using Safari), users can add this PWA to their home screen. Once added, the PWA can be launched from an icon just like a native app, opening in a standalone window without the standard browser UI.  
+
+**Running the system locally in Docker**:  
 
 1. Install Docker Desktop  
 Firstly, if you are on Windows install/update WSL 2 by typing the following command in a terminal  
@@ -200,11 +201,33 @@ Wait for container images to be pulled from internet and the application to be b
 
 5. To stop the application use Ctrl+C to stop containers in the terminal.  
 
+* User manual: description how to use the system  
 
+Register in the system  
+To start using the application, a user must first register and then log in, as most functions are available to registered users only. After providing name, username, and password the system checks that they are unique.
 
-* User manual: description how to use the system
-* Test results: unit test coverage, manual user tests
-* Short video of web and mobile interface: 
+Logging in  
+To log in, the user must enter the email and password they used to register. If the combination is wrong, the system will prompt the user to try to log in again.  
+
+Create a community  
+After logging in, the user can create a community. To do so, the user clicks Create new community on the home page. After entering community name, description, and choosing visibility, it is possible to create a custom post template which will be used by all members of this community. Currently it is not possible to modify or delete the post template once it is created. To set post field types, the user should use the available values - the system currently offers Text, Signed and Unsigned Numbers, Geolocation, Image, Time, Date. Automatically, the user who creates the community becomes its member and admin.  
+Once a community with its respective template is created, the user is redirected to the community page.  
+
+View communities in the system  
+By visiting Communities link in the upper section of the screen, the user can view communities in the system.  
+
+Join a community
+To be able to write to a community, the user must first subscribe to it by clicking the Subscribe button. Immediately after that a post form will become available based on the template(s) set for this community. The user can also see their username appear in the list of this community members by clicking the Subscribers link next to the community picture.   
+
+Write a post to a community  
+After subscribing to the community, the user can use the post form to contribute to the community, upvote other users' posts, and leave comments.  
+
+Search inside a community   
+Logged users can utilize the Search box at the top to search inside communities by keywords, numerical values or range of numerical values.  
+
+* Test results: unit test coverage, manual user tests  
+
+* Short video of web and mobile interface:  
 
 ## Individual Contributions
 
