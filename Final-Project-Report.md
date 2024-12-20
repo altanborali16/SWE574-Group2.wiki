@@ -25,6 +25,7 @@ YANA KRASOVSKA
 
 ## Table of Contents
 Honor code  
+Overview
 Deliverables  
 References  
 Demo user information  
@@ -46,9 +47,25 @@ FERİDUN BERK AKYOL
 İSMAİL ENES AKKAL  
 YANA KRASOVSKA  
 
+## Overview
+
+The Community Website web application was created with a purpose to help people with similar interests find each other and communicate in a uniquely structured way.  In this application, a community is defined as a user-created, thematic space centered around a specific topic or interest.
+The objective of this student project was to develop the web application in line with the requirements and following good development, team work, and management practices.   
+The Community Website is a progressive web application that can be installed on a mobile client as a standalone application and provides the user an experience optimized for mobile devices.  
+The technology stack of the developed application: ......
+
 ## Deliverables
 
+The deliverables of this project include:  
+* Project Final Report  
+* Team Evaluation Reports (6 reports)  
+* GitHub repository and its contents  
+* Released software  
+* Deployed web application  
+
 ## References
+* Java naming conventions used in the project: https://github.com/naming-convention/naming-convention-guides/tree/master/java  
+* Git branches naming conventions: https://medium.com/@abhay.pixolo/naming-conventions-for-git-branches-a-cheatsheet-8549feca2534  
 
 ## Demo user information
 
