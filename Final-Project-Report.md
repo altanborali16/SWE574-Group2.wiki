@@ -51,7 +51,7 @@ YANA KRASOVSKA
 
 > The Community Website web application was created with a purpose to help people with similar interests find each other and communicate in a uniquely structured way.  In this application, a community is defined as a user-created, thematic space centered around a specific topic or interest.
 > The objective of this student project was to develop the web application in line with the requirements and following good development, team work, and management practices.   
-> The Community Website is a progressive web application that can be installed on a mobile client as a standalone application and provides the user an experience optimized for mobile devices.  
+> The Community Website is a progressive web application (PWA) that can be installed on a mobile client as a standalone application and provides the user an experience optimized for mobile devices.  
 > The technology stack of the developed application:  
 > * Backend: Java, Spring Boot framework, Docker
 > * Database Engine: PostgreSQL
@@ -170,7 +170,7 @@ Please only upload images up to 5 Mb.  A little patience is required while the p
 | [X.3.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#x-types-of-data-in-the-system) | completed |
 | [X.4.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#x-types-of-data-in-the-system) | completed |
 
-* Design:  
+* **Design**:  
 [use-case diagrams](https://github.com/altanborali16/SWE574-Group2/wiki/Designs,-diagrams,-and-use-case-scenarios#high-level-system-design)  
 [activity diagrams and use case scenarios](https://github.com/altanborali16/SWE574-Group2/wiki/Designs,-diagrams,-and-use-case-scenarios#use-case-scenarios-and-activity-diagrams)  
 [event flow diagrams](https://github.com/altanborali16/SWE574-Group2/wiki/Designs,-diagrams,-and-use-case-scenarios#event-flow-diagrams)  
@@ -178,7 +178,30 @@ Please only upload images up to 5 Mb.  A little patience is required while the p
 [badge system backend design](https://github.com/altanborali16/SWE574-Group2/wiki/Designs,-diagrams,-and-use-case-scenarios#badge-system-backend-design)  
 [UI mockup designs](https://github.com/altanborali16/SWE574-Group2/wiki/Designs,-diagrams,-and-use-case-scenarios#ui-mockup-designs)  
 
-* System manual: instructions to run the Docker
+* **System manual**:  
+In-browser access: the system can be accessed at http://3.82.136.134:3000/ in most modern desktop and mobile browsers.  
+Mobile client access:  
+On both Android (using Chrome) and iOS (using Safari), users can add this PWA to their home screen. Once added, the PWA can be launched from an icon just like a native app, opening in a standalone window without the standard browser UI.  
+
+Running the system locally in Docker:  
+
+1. Install Docker Desktop  
+Firstly, if you are on Windows install/update WSL 2 by typing the following command in a terminal  
+C:\Users\YOURMACHINE> wsl --update  
+
+2. Download the appropriate installation binary from https://docs.docker.com/desktop/ After the download is completed go on to install Docker Desktop. At the end of the installation, you will need to restart your system.  
+Make sure to check that Docker Engine is running by opening the Docker Desktop application.  
+
+3. Open a terminal in the source folder root, where docker-compose.yaml file resides. Run the following command in the terminal to start the database and the application:  
+C:\Users\YOURMACHINE> docker-compose up
+Wait for container images to be pulled from internet and the application to be built and started. This may take some time.  
+
+4. Open http://localhost:3000/ in your browser to view the application.  
+
+5. To stop the application use Ctrl+C to stop containers in the terminal.  
+
+
+
 * User manual: description how to use the system
 * Test results: unit test coverage, manual user tests
 * Short video of web and mobile interface: 
