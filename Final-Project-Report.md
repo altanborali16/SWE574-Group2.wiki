@@ -75,9 +75,61 @@ Code review results: describe review interaction and resulting code
 1. Pull requests: URLs to pull requests you created
 1. Issues: URLs and titles of major issues you created or assigned to you, in tabular form
 
-
-
 ### Individual Contribution: Group member name, surname 3
+
+1. Summary of work performed: (in terms of requirements, design, management, just list the above requirements)
+1. Requirement(s) worked on and brief description: 
+1. Related issue/pull request/documentation URL:
+1. Explanation of code written: (with relevant URLs)
+1. Documentation: describe the documentation you personally wrote
+1. Screenshots: (demonstrating the most complex functionality you personally implemented)
+1. Challenges: (in detail, explain the challenges you had when coding)
+1. Code review:  
+Group member name whose code you reviewed:  
+Code reviewed (pull request, GitHub conversation):  
+Code review nature: (problems, status, how problems were addressed)  
+Code review results: describe review interaction and resulting code  
+1. Pull requests: 
+1. Issues: URLs and titles of major issues you created or assigned to you, in tabular form
+
+
+### Individual Contribution: Group member name, surname 4
+
+1. Summary of work performed: (in terms of requirements, design, management, just list the above requirements)
+1. Requirement(s) worked on and brief description: 
+1. Related issue/pull request/documentation URL:
+1. Explanation of code written: (with relevant URLs)
+1. Documentation: describe the documentation you personally wrote
+1. Screenshots: (demonstrating the most complex functionality you personally implemented)
+1. Challenges: (in detail, explain the challenges you had when coding)
+1. Code review:  
+Group member name whose code you reviewed:  
+Code reviewed (pull request, GitHub conversation):  
+Code review nature: (problems, status, how problems were addressed)  
+Code review results: describe review interaction and resulting code  
+1. Pull requests: 
+1. Issues: URLs and titles of major issues you created or assigned to you, in tabular form
+
+
+### Individual Contribution: Group member name, surname 5
+
+1. Summary of work performed: (in terms of requirements, design, management, just list the above requirements)
+1. Requirement(s) worked on and brief description: 
+1. Related issue/pull request/documentation URL:
+1. Explanation of code written: (with relevant URLs)
+1. Documentation: describe the documentation you personally wrote
+1. Screenshots: (demonstrating the most complex functionality you personally implemented)
+1. Challenges: (in detail, explain the challenges you had when coding)
+1. Code review:  
+Group member name whose code you reviewed:  
+Code reviewed (pull request, GitHub conversation):  
+Code review nature: (problems, status, how problems were addressed)  
+Code review results: describe review interaction and resulting code  
+1. Pull requests: 
+1. Issues: URLs and titles of major issues you created or assigned to you, in tabular form
+
+
+### Individual Contribution: Group member name, surname 6
 
 1. Summary of work performed: (in terms of requirements, design, management, just list the above requirements)
 1. Requirement(s) worked on and brief description: 
