@@ -201,7 +201,7 @@ Wait for container images to be pulled from internet and the application to be b
 
 5. To stop the application use Ctrl+C to stop containers in the terminal.  
 
-* User manual: description how to use the system  
+* **User manual:** 
 
 Register in the system  
 To start using the application, a user must first register and then log in, as most functions are available to registered users only. After providing name, username, and password the system checks that they are unique.
