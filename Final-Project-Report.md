@@ -25,12 +25,12 @@ YANA KRASOVSKA
 
 ## Table of Contents
 [Honor code](https://github.com/altanborali16/SWE574-Group2/wiki/Final-Project-Report#honor-code-declaration)  
-[Overview](https://github.com/altanborali16/SWE574-Group2/wiki/Final-Project-Report#overview)
-[Deliverables](https://github.com/altanborali16/SWE574-Group2/wiki/Final-Project-Report#deliverables)
-[References](https://github.com/altanborali16/SWE574-Group2/wiki/Final-Project-Report#references)
-[Demo user information  ](https://github.com/altanborali16/SWE574-Group2/wiki/Final-Project-Report#demo-user-information)
-[Project Details  ](https://github.com/altanborali16/SWE574-Group2/wiki/Final-Project-Report#project-details)
-[Individual Contributions ](https://github.com/altanborali16/SWE574-Group2/wiki/Final-Project-Report#individual-contributions)
+[Overview](https://github.com/altanborali16/SWE574-Group2/wiki/Final-Project-Report#overview)  
+[Deliverables](https://github.com/altanborali16/SWE574-Group2/wiki/Final-Project-Report#deliverables)  
+[References](https://github.com/altanborali16/SWE574-Group2/wiki/Final-Project-Report#references)  
+[Demo user information  ](https://github.com/altanborali16/SWE574-Group2/wiki/Final-Project-Report#demo-user-information)  
+[Project Details  ](https://github.com/altanborali16/SWE574-Group2/wiki/Final-Project-Report#project-details)  
+[Individual Contributions ](https://github.com/altanborali16/SWE574-Group2/wiki/Final-Project-Report#individual-contributions)  
 
 ## Honor code declaration:
 
