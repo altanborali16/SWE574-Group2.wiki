@@ -1,13 +1,34 @@
 * NB : name for the .md file in the reports folder: <GROUP_NO>Final-Project-Report.md (
 
-# SWE 574.01 Fall 2024,  Final Project Report, Group 2
+# SWE 574.01 Autumn 2024,  Final Project Report, Group 2
 
-names, course, date, and project name, git repository, git tag version, deployment URL
+**Submission date**: December 22, 2024  
+
+**Course name**: Software Development as a Team, SWE 574.01  
+
+**Project name**:   
+
+**Group 2 members**:     
+
+ALİ ŞER GÖK    
+ALTAN BORALI  
+EFE GÖÇMEN  
+FERİDUN BERK AKYOL  
+İSMAİL ENES AKKAL  
+YANA KRASOVSKA  
+
+**Git repository**: https://github.com/altanborali16/SWE574-Group2  
+
+**Git tag version**:  TO BE ADDED LATER  
+
+**Deployment URL**: http://3.82.136.134:3000 
 
 ## Table of Contents
 Honor code  
 Deliverables  
-...  
+References  
+Demo user information  
+Project Details  
 Individual Contributions  
 
 ## Honor code declaration:
@@ -17,7 +38,13 @@ Related to the submission of all the project deliverables for the Swe574 2025 Au
 * All the material that each of the undersigned is submitting related to this project (including but not limited to the project repository, the final project report, and supplementary documents) have been exclusively prepared by the undersigned.
 * Each of the undersigned prepared this material individually, without the assistance of anyone else with the exception of permitted peer assistance which is to be explicitly disclosed in this report.
 
-Signed by:
+Signed by:  
+ALİ ŞER GÖK    
+ALTAN BORALI  
+EFE GÖÇMEN  
+FERİDUN BERK AKYOL  
+İSMAİL ENES AKKAL  
+YANA KRASOVSKA  
 
 ## Deliverables
 
