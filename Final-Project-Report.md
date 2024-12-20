@@ -87,7 +87,7 @@ Please only upload images up to 5 Mb.  A little patience is required while the p
 > The developed application meets the goals of the project the main goals of which were enabling structured communication of users; access from both desktop and mobile devices; gamified user experience; and a community/post recommendation system to break the information silos.  
 
 * **Software Requirements Specification**: available [here](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification)
-* **Status of Requirements**: completed (documented, tested, deployed), not completed, partially completed
+* **Status of Requirements**: completed (documented, tested, deployed), not completed
 
 | Requirement Number | Status |
 |--------------------|--------|
@@ -170,8 +170,14 @@ Please only upload images up to 5 Mb.  A little patience is required while the p
 | [X.3.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#x-types-of-data-in-the-system) | completed |
 | [X.4.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#x-types-of-data-in-the-system) | completed |
 
+* Design:  
+[use-case diagrams](https://github.com/altanborali16/SWE574-Group2/wiki/Designs,-diagrams,-and-use-case-scenarios#high-level-system-design)  
+[activity diagrams and use case scenarios](https://github.com/altanborali16/SWE574-Group2/wiki/Designs,-diagrams,-and-use-case-scenarios#use-case-scenarios-and-activity-diagrams)  
+[event flow diagrams](https://github.com/altanborali16/SWE574-Group2/wiki/Designs,-diagrams,-and-use-case-scenarios#event-flow-diagrams)  
+[recommendation service backend design](https://github.com/altanborali16/SWE574-Group2/wiki/Designs,-diagrams,-and-use-case-scenarios#recommendation-service-backend-design)  
+[badge system backend design](https://github.com/altanborali16/SWE574-Group2/wiki/Designs,-diagrams,-and-use-case-scenarios#badge-system-backend-design)  
+[UI mockup designs](https://github.com/altanborali16/SWE574-Group2/wiki/Designs,-diagrams,-and-use-case-scenarios#ui-mockup-designs)  
 
-* Design: UML diagrams, mockups
 * System manual: instructions to run the Docker
 * User manual: description how to use the system
 * Test results: unit test coverage, manual user tests
