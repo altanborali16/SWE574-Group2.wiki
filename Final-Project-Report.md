@@ -1,0 +1,62 @@
+* NB : name for the .md file in the reports folder: <GROUP_NO>Final-Project-Report.md (
+
+# SWE 574.01 Fall 2024,  Final Project Report, Group 2
+
+names, course, date, and project name, git repository, git tag version, deployment URL
+
+## Table of Contents
+Honor code  
+Deliverables  
+...  
+Individual Contributions  
+
+## Honor code declaration:
+
+Related to the submission of all the project deliverables for the Swe574 2025 Autumn semester project contained in this report, we the undersigned, declare that:
+* Each of the undersigned is a student in the Software Engineering MS program at Bogazici University and registered for Swe574 course during the Autumn 2024 semester.
+* All the material that each of the undersigned is submitting related to this project (including but not limited to the project repository, the final project report, and supplementary documents) have been exclusively prepared by the undersigned.
+* Each of the undersigned prepared this material individually, without the assistance of anyone else with the exception of permitted peer assistance which is to be explicitly disclosed in this report.
+
+Signed by:
+
+## Deliverables
+
+## References
+
+## Demo user information
+
+## Project Details
+
+Status of deployment: URL
+Dockerization status: 
+Project executive summary: what was to be built and what was actually delivered
+Software Requirements Specification: 
+Status of Requirements: completed (documented, tested, deployed), not completed, partially completed
+Design: UML diagrams, mockups
+System manual: instructions to run the Docker
+User manual: description how to use the system
+Test results: unit test coverage, manual user tests
+Short video of web and mobile interface: 
+
+## Individual Contributions
+
+
+### Individual Contribution: Group member name, surname 1
+
+1. Summary of work performed: (in terms of requirements, design, management, just list the above requirements)
+1. Requirement(s) worked on and brief description: 
+1. Related issue/pull request/documentation URL:
+1. Explanation of code written: (with relevant URLs)
+1. Documentation: describe the documentation you personally wrote
+1. Screenshots: (demonstrating the most complex functionality you personally implemented)
+1. Challenges: (in detail, explain the challenges you had when coding)
+1. Code review:  
+* Group member name whose code you reviewed:
+* Code reviewed (pull request, GitHub conversation):
+* Code review nature: (problems, status, how problems were addressed)
+* Code review results: describe review interaction and resulting code
+1. Pull requests: 
+1. Issues: URLs and titles of major issues you created or assigned to you, in tabular form
+
+
+
