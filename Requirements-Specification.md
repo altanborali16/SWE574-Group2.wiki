@@ -144,12 +144,12 @@ See also VII.F. - Moderation within Communities
 
 ### IX.B. Searching and Filtering Content
 
-#### Basic Search
+#### A. Basic Search
 1. The system shall allow text search across posts, comments, and public communities, including archived ones. 
 1. The system shall blur content found in private communities.
 1. Users shall have the ability to sort search results by relevance, date (newest or oldest first), and popularity (e.g., number of reactions or comments).
 
-#### Advanced Search in Communities
+#### B. Advanced Search in Communities
 1. Sorting as described in Basic Search 2. shall apply to advanced search.
 1. The system shall allow users to perform advanced searches in community posts using a combination of text, tags, user names, and time frames(e.g., created or updated within a time frame), and community templates. 
 1. In the Advanced Search interface users shall be able to use search operators (e.g., AND, OR, NOT).
