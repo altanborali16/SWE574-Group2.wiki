@@ -255,19 +255,85 @@ Date created: 15-Dec-24
 ### Individual Contribution: Altan Boralı
 
 1. Summary of work performed: (in terms of requirements, design, management, just list the above requirements)
-1. Requirement(s) worked on and brief description: 
-1. Related issue/pull request/documentation URL:
-1. Explanation of code written: (with relevant URLs)
-1. Documentation: describe the documentation you personally wrote
-1. Screenshots: (demonstrating the most complex functionality you personally implemented)
-1. Challenges: (in detail, explain the challenges you had when coding)
-1. Code review:  
-Group member name whose code you reviewed:  
-Code reviewed (pull request, GitHub conversation):  
-Code review nature: (problems, status, how problems were addressed)  
-Code review results: describe review interaction and resulting code  
-1. Pull requests: 
-1. Issues: URLs and titles of major issues you created or assigned to you, in tabular form
+2. Requirement(s) worked on and brief description: 
+3. Related issue/pull request/documentation URL:
+4. Explanation of code written: (with relevant URLs)
+5. Documentation: describe the documentation you personally wrote
+6. Screenshots: (demonstrating the most complex functionality you personally implemented)
+7. Challenges: I was working as head of the frontend team, I always need to think about my code that if it is easy for other members to add or change things on what I did. Also Sometimes I did the base functionalities and other group members should add new implementations to the codes, so it should be clean, understandable and easy to improve, so besides myself I need to think others. 
+8. Code review:  
+Group member name whose code you reviewed:  Mostly Enes, Alişer and Yana.
+Code reviewed (pull request, GitHub conversation):  I created the table "Pull Requests Reviewed by me"
+Code review nature: (problems, status, how problems were addressed)  : Mostly we did meetings and check the code and functionality together after that everything looks okay I accept the pull requests.
+Code review results: Most of the code review went fine and without any problems. For the frontend specific, to not have any merge conflicts we also try to separate issue distribution in that purpose.  Some of the pull requests and code review failed because of me, it's either lack of time or lack of knowledge.
+
+My Pull requests :
+
+| PR NUMBER | PR TITLE  | STATUS  | WORKING STATUS |
+|-----------|---------- |---------| -------------- |
+| [#200](https://github.com/altanborali16/SWE574-Group2/pull/200)  | selenium ide testing files  | MERGED | Working | 
+| [#198](https://github.com/altanborali16/SWE574-Group2/pull/198)  | Feature/aliser 197 implement advanced search fe  | MERGED  | Working | 
+| [#196](https://github.com/altanborali16/SWE574-Group2/pull/196)  | recommendations (posts and communities) & file size fix  | MERGED  | Working | 
+| [#192](https://github.com/altanborali16/SWE574-Group2/pull/192)  | number fields added on advanced search  | MERGED  | Working | 
+| [#188](https://github.com/altanborali16/SWE574-Group2/pull/188)  | signed and unsigned values  | MERGED  | Working | 
+| [#185](https://github.com/altanborali16/SWE574-Group2/pull/185)  | private community fix on fe    | MERGED  | Working | 
+| [#182](https://github.com/altanborali16/SWE574-Group2/pull/182)  | Feature/altan 178 frontend unfollow  | MERGED  | Working | 
+| [#169](https://github.com/altanborali16/SWE574-Group2/pull/169)  | issue 163 and 152  | MERGED | Working | 
+| [#150](https://github.com/altanborali16/SWE574-Group2/pull/150)  | Fix/altan lazy frontend authorname   | MERGED  | Working | 
+| [#122](https://github.com/altanborali16/SWE574-Group2/pull/122)  | Feature/altan 88 implement landing page base features | MERGED | Working | 
+
+Pull Requests Reviewed by me : 
+
+| PR NUMBER | PR TITLE   | MERGE STATUS  |  WORKING STATUS |
+|-----------|------------|---------------| --------------- |
+| [#197](https://github.com/altanborali16/SWE574-Group2/pull/197)  | Feature/aliser 197 implement advanced search fe   | MERGED | Working | 
+| [#195](https://github.com/altanborali16/SWE574-Group2/pull/195)  | Css improvement on post,community and search pages | MERGED | Working | 
+| [#193](https://github.com/altanborali16/SWE574-Group2/pull/193)  | Removing Members from Community and Assign users as admin Functionalities Have Been Implemented | MERGED | Working | 
+| [#181](https://github.com/altanborali16/SWE574-Group2/pull/181) | upload/show image improvement, createCommunity, communityPage,  | MERGED | Working | 
+| [179#](https://github.com/altanborali16/SWE574-Group2/pull/179)  |  fix: add communityId as a getter of Post entity to return as part of | MERGED | Not Working | 
+| [#177](https://github.com/altanborali16/SWE574-Group2/pull/177)  | Protecting private communities functionality has been implemented  | MERGED | Working |
+| [#174](https://github.com/altanborali16/SWE574-Group2/pull/174) | Feature/yana 165 add remove members to community  | MERGED | Working |
+| [#172](https://github.com/altanborali16/SWE574-Group2/pull/172)  | fix the issue with recommended posts regarding missing communityId  | MERGED | Not Working |
+| [#159](https://github.com/altanborali16/SWE574-Group2/pull/159)  | add signed vs unsigned number checks and add text validations to the | MERGED | Working |
+| [#157](https://github.com/altanborali16/SWE574-Group2/pull/157)  | Feature/yana 155 recommendations update  | MERGED | Not Working |
+
+ Issues: 
+
+| ISSUE NUMBER | ISSUE TITLE  | STATUS  |
+|--------------|--------------|---------|
+| [#199](https://github.com/altanborali16/SWE574-Group2/issues/199) | Create FE Testing on Selenium | CREATED & ASSIGNED  |
+| [#190](https://github.com/altanborali16/SWE574-Group2/issues/190) | Add & Remove members from communiy| CREATED |
+| [#189](https://github.com/altanborali16/SWE574-Group2/issues/189) | Implement number field to advanced search| CREATED & ASSIGNED  |
+| [#187](https://github.com/altanborali16/SWE574-Group2/issues/187) | Implement NUMBER validation on frontend| CREATED & ASSIGNED |
+| [#183](https://github.com/altanborali16/SWE574-Group2/issues/183) | Update frontend private community| CREATED & ASSIGNED|
+| [#180](https://github.com/altanborali16/SWE574-Group2/issues/180) | Change Upvote Logic on Frontend| CREATED & ASSIGNED|
+| [#178](https://github.com/altanborali16/SWE574-Group2/issues/178) | Update frontend for unfollow| CREATED & ASSIGNED|
+| [#166](https://github.com/altanborali16/SWE574-Group2/issues/166) | Protect private communities for non subscribers| CREATED |
+| [#165](https://github.com/altanborali16/SWE574-Group2/issues/165) | Add & Remove members to community| CREATED|
+| [#164](https://github.com/altanborali16/SWE574-Group2/issues/164) | Implement Recommendations to frontend| CREATED & ASSIGNED|
+| [#163](https://github.com/altanborali16/SWE574-Group2/issues/163) | Find solution for geolocation on frontend| CREATED & ASSIGNED|
+| [#162](https://github.com/altanborali16/SWE574-Group2/issues/162) | Check frontend for app sizes and note them| CREATED|
+| [#161](https://github.com/altanborali16/SWE574-Group2/issues/161) | View Communities with uploaded iamge| CREATED|
+| [#160](https://github.com/altanborali16/SWE574-Group2/issues/160) | Create Community with Image| CREATED|
+| [#156](https://github.com/altanborali16/SWE574-Group2/issues/156) | Populate badges and give info to user how to earn a new one| CREATED|
+| [#154](https://github.com/altanborali16/SWE574-Group2/issues/154) |[BUG] Unfollow Community| CREATED|
+| [#153](https://github.com/altanborali16/SWE574-Group2/issues/153) | [BUG] Community Create api isPrivate field is not working| CREATED|
+| [#152](https://github.com/altanborali16/SWE574-Group2/issues/152) | [BUG] Create Post without selecting a Template| CREATED & ASSIGNED|
+| [#151](https://github.com/altanborali16/SWE574-Group2/issues/151) | [BUG] Reply and comment difference on response| CREATED|
+| [#146](https://github.com/altanborali16/SWE574-Group2/issues/146) | [BUG] Reselecting "Select a template"| CREATED & ASSIGNED|
+| [#145](https://github.com/altanborali16/SWE574-Group2/issues/145) | Loading Screen implementation| CREATED & ASSIGNED|
+| [#144](https://github.com/altanborali16/SWE574-Group2/issues/144) | [BUG] Community can created without tags| CREATED & ASSIGNED|
+| [#127](https://github.com/altanborali16/SWE574-Group2/issues/124) | [BUG]: Unable to create community with long descriptions| ASSIGNED|
+| [#100](https://github.com/altanborali16/SWE574-Group2/issues/100) | Implement create new post (subtask #56)| ASSIGNED|
+| [#99](https://github.com/altanborali16/SWE574-Group2/issues/99) | Implement create template form (subtask #56)| CREATED & ASSIGNED|
+| [#96](https://github.com/altanborali16/SWE574-Group2/issues/96) | Implement community page (subtask #56)| CREATED & ASSIGNED|
+| [#95](https://github.com/altanborali16/SWE574-Group2/issues/95) | Implement cookies and local storage utilisation| CREATED & ASSIGNED|
+| [#94](https://github.com/altanborali16/SWE574-Group2/issues/94) | Implement create new community action (subtask #56)| ASSIGNED|
+| [#93](https://github.com/altanborali16/SWE574-Group2/issues/93) | Implement (list) communities page (subtask #56)| CREATED & ASSIGNED|
+| [#92](https://github.com/altanborali16/SWE574-Group2/issues/92) | Implement "my communities" page (Subtask #56)| ASSIGNED|
+| [#91](https://github.com/altanborali16/SWE574-Group2/issues/91) | Implement user profile page (subtask #56)| ASSIGNED|
+| [#88](https://github.com/altanborali16/SWE574-Group2/issues/88) | Implement landing page base frontend features| ASSIGNED|
+| [#56](https://github.com/altanborali16/SWE574-Group2/issues/56) | Finish previous term's must features (Frontend)| ASSIGNED|
 
 
 ### Individual Contribution: İsmail Enes Akkal
