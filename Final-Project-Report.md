@@ -277,7 +277,14 @@ Code review results: describe review interaction and resulting code
 1. Related issue/pull request/documentation URL:
 1. Explanation of code written: (with relevant URLs)
 1. Documentation: describe the documentation you personally wrote
-I took a role in creating the "team composition" area in the wiki. Moreover, I also created the UI mockup designs sub-section in the "Designs, diagrams, and use case scenarios" area. 
+I took a role in creating the "team composition" area in the wiki. Moreover, I also created the UI mockup designs sub-section under "Designs, diagrams, and use case scenarios" area. 
+
+**Team Composition and Responsibilities**
+This section provides an overview of the team composition and the distribution of responsibilities within Group 2. It outlines the roles assigned to each team member, highlighting their primary areas of contribution and involvement in the project.
+A responsibilities matrix was included to visually represent the allocation of tasks. It categorizes key responsibilities, including architecture design, development, testing, deployment, and documentation, and assigns them to individual team members. The table also identifies optional contributors who can provide additional support if needed.
+
+**UI Mockup Designs**
+The UI Mockup Designs section presents visual representations of key user interfaces, providing a clear view of the design and functionality of the application. These mockups are intended to guide the development process by illustrating the layout, navigation of the platform.
  
 1. Screenshots: (demonstrating the most complex functionality you personally implemented)
 1. Challenges: (in detail, explain the challenges you had when coding)
