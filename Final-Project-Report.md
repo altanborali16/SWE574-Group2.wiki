@@ -564,7 +564,8 @@ I did not perform any code reviews in this project.
 8. Explanation of code written: (with relevant URLs)
 
 
-9. Challenges: (in detail, explain the challenges you had when coding)
+9. Challenges: (in detail, explain the challenges you had when coding)  
+
 **10. Screenshots:**  
 
 Recommended posts (backend)
