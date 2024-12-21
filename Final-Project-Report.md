@@ -688,9 +688,11 @@ I did not perform any code reviews in this project.
 | [#159](https://github.com/altanborali16/SWE574-Group2/pull/159)                        | Updates **FieldDatatype** class to add validation methods on data types and corresponding exceptions using the **Consumer** interface and lambdas on enums.<br>Also updates **PostService** class to add **CheckFieldDataType** method, which retrieves the data types in the template field and runs the appropriate validation methods.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 | [#174](https://github.com/altanborali16/SWE574-Group2/pull/174)                        | Introduces **MemberRoleAssignmentDTO** to assist with assigning admin roles to community members.<br><br>Updates **CommunityService** and **CommunityController** where:<br><br>**assignMemberRole**<br>&nbsp;&nbsp;&nbsp;• Assigns a new role to an existing community member if the requester has CREATOR or ADMIN privileges.<br><br>**removeMember**<br>&nbsp;&nbsp;&nbsp;• Removes a member from the community if the requester has CREATOR or ADMIN privileges and the target user is not the community creator.<br><br>The **CommunityController** exposes two endpoints to call these methods.                                                                                                                                                                                                                                     |
 
+**9. Challenges:**  
 
-
-9. Challenges: (in detail, explain the challenges you had when coding)  
+The biggest challenge of this project for me was working with the code base that was not developed by me and making sense of it. 
+I also did not have any previous experience with writing JPQL queries which i needed for the recommendation system; nesting the queries in the right order was also hard to figure out. 
+Also, I could not implement the advanced search functionality properly using the Specification interface provided by Spring as using this pattern combined with the Predicate interface required more studying and time than I had. This functionality had to be implemented on the frontend by JavaScript means. 
 
 **10. Screenshots:**  
 
