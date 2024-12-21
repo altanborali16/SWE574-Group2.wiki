@@ -342,8 +342,7 @@ Pull Requests Reviewed by me :
 1. Requirement(s) worked on and brief description: 
 1. Related issue/pull request/documentation URL:
 1. Explanation of code written: (with relevant URLs)
-1. Documentation: describe the documentation you personally wrote
-I took a role in creating the "team composition" area in the wiki. Moreover, I also created the UI mockup designs sub-section under "Designs, diagrams, and use case scenarios" area. 
+1. Documentation: I took a role in creating the "team composition" area in the wiki. Moreover, I also created the UI mockup designs sub-section under "Designs, diagrams, and use case scenarios" area. 
 
 **Team Composition and Responsibilities**
 This section provides an overview of the team composition and the distribution of responsibilities within Group 2. It outlines the roles assigned to each team member, highlighting their primary areas of contribution and involvement in the project.
@@ -363,11 +362,7 @@ The UI Mockup Designs section presents visual representations of key user interf
 
 
 1. Challenges: (in detail, explain the challenges you had when coding)
-1. Code review:  
-Group member name whose code you reviewed:  
-Code reviewed (pull request, GitHub conversation):  
-Code review nature: (problems, status, how problems were addressed)  
-Code review results: describe review interaction and resulting code  
+1. Code review: I have not reviewed any code in this project.
 1. Pull requests: URLs to pull requests you created
 
 | PR NUMBER | PR TITLE | STATUS |
