@@ -353,6 +353,11 @@ A responsibilities matrix was included to visually represent the allocation of t
 The UI Mockup Designs section presents visual representations of key user interfaces, providing a clear view of the design and functionality of the application. These mockups are intended to guide the development process by illustrating the layout, navigation of the platform.
  
 1. Screenshots: (demonstrating the most complex functionality you personally implemented)
+
+* **Comments and reply (comments to comments)**
+
+<img width="740" alt="image" src="https://github.com/user-attachments/assets/0e07a8cb-a1a4-4e73-ac85-61f64f6645cd" />
+
 1. Challenges: (in detail, explain the challenges you had when coding)
 1. Code review:  
 Group member name whose code you reviewed:  
