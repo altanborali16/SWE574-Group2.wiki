@@ -252,7 +252,7 @@ Date created: 15-Dec-24
 
 ## Individual Contributions
 
-### Individual Contribution: Group member name, surname 1
+### Individual Contribution: Altan Boralı
 
 1. Summary of work performed: (in terms of requirements, design, management, just list the above requirements)
 1. Requirement(s) worked on and brief description: 
