@@ -358,6 +358,10 @@ The UI Mockup Designs section presents visual representations of key user interf
 
 <img width="740" alt="image" src="https://github.com/user-attachments/assets/0e07a8cb-a1a4-4e73-ac85-61f64f6645cd" />
 
+* **Community and User Specific Badges**
+<img width="938" alt="image" src="https://github.com/user-attachments/assets/824fd300-16ad-43c3-81e6-62c7e63ad130" />
+
+
 1. Challenges: (in detail, explain the challenges you had when coding)
 1. Code review:  
 Group member name whose code you reviewed:  
@@ -390,6 +394,7 @@ Code review results: describe review interaction and resulting code
 | [#128](https://github.com/altanborali16/SWE574-Group2/issues/128) | Implement discussion under posts (aka comments to comments) | ASSIGNED  |
 | [#129](https://github.com/altanborali16/SWE574-Group2/issues/129) | Create a modal to show members list  | ASSIGNED  |
 | [#138](https://github.com/altanborali16/SWE574-Group2/issues/138) | Upvotes Frontend | ASSIGNED  |
+| [#151](https://github.com/altanborali16/SWE574-Group2/issues/151) | [BUG] Reply and comment difference on response| ASSIGNED|
 | [#156](https://github.com/altanborali16/SWE574-Group2/issues/156) | Populate badges and give info to user how to earn a new one  | ASSIGNED  |
 | [#166](https://github.com/altanborali16/SWE574-Group2/issues/166) | Protect private communities for non-subscribers | ASSIGNED  |
 | [#190](https://github.com/altanborali16/SWE574-Group2/issues/190) | Add & Remove members from community | ASSIGNED  |
