@@ -563,22 +563,172 @@ Code review results: The solutions to the problems went smoothly. When a bug was
 | [#197](https://github.com/altanborali16/SWE574-Group2/issues/197)   | [BUG] There is a problem with the display of user search  | CREATED & ASSIGNED  |
 
 
-### Individual Contribution: Group member name, surname 4
 
-1. Summary of work performed: (in terms of requirements, design, management, just list the above requirements)
-1. Requirement(s) worked on and brief description: 
-1. Related issue/pull request/documentation URL:
-1. Explanation of code written: (with relevant URLs)
-1. Documentation: describe the documentation you personally wrote
-1. Screenshots: (demonstrating the most complex functionality you personally implemented)
-1. Challenges: (in detail, explain the challenges you had when coding)
-1. Code review:  
-Group member name whose code you reviewed:  
-Code reviewed (pull request, GitHub conversation):  
-Code review nature: (problems, status, how problems were addressed)  
-Code review results: describe review interaction and resulting code  
-1. Pull requests: 
-1. Issues: URLs and titles of major issues you created or assigned to you, in tabular form
+### Individual Contribution: Feridun Berk Akyol.
+
+### DevOps and Deployment of the Software Product
+
+I was responsible for the deployments and related tasks such as dockerization (creating Dockerfiles for the backend and frontend, creating a Docker Compose file for dockerizing the application), preparing the deployment environment, preparing the virtual machine (VM), and initializing the necessary containers on the virtual machine to ensure our application was deployed as smoothly as possible. My platform of choice for deployment was **Amazon Web Services (AWS)**. I used EC2 instances and created security groups for secure connections.
+
+### Related Issues
+
+- [Issue #37](https://github.com/altanborali16/SWE574-Group2/issues/37)
+- [Issue #38](https://github.com/altanborali16/SWE574-Group2/issues/38)
+- [Issue #39](https://github.com/altanborali16/SWE574-Group2/issues/39)
+- [Issue #43](https://github.com/altanborali16/SWE574-Group2/issues/43)
+- [Issue #44](https://github.com/altanborali16/SWE574-Group2/issues/44)
+- [Issue #54](https://github.com/altanborali16/SWE574-Group2/issues/54)
+
+### Related Commits
+
+- [Commit ae20d1f](https://github.com/altanborali16/SWE574-Group2/commit/ae20d1f386c1c07e9c8726115c42219c23af59dd)
+- [Commit 2ba5cca](https://github.com/altanborali16/SWE574-Group2/commit/2ba5cca504b8c7292e7f93724d94bf7f0b4d3b32)
+
+---
+![image](https://github.com/user-attachments/assets/dd987075-8f81-4dd4-a78c-491f9746565c)
+
+### Backend Features Implementation
+
+### Comments Feature
+
+I worked on secondary post features (e.g., comments and voting mechanisms). I created the **Comment** class and implemented the logic for creating comments under posts. Additionally, I implemented the ability to reply to comments in a nested structure.
+
+This implementation presented technical challenges, such as resolving self-referencing problems in Spring Boot. I managed to solve these issues and successfully implemented the commenting feature. The commenting system in our application works as intended.
+![image](https://github.com/user-attachments/assets/cf7a2986-bae1-4e2b-a16c-f0bd03dc5955)
+
+### Voting Mechanism
+
+I also created a voting mechanism for posts and implemented the necessary endpoints in the backend for handling user badges. In addition, I contributed to bug-fixing processes in the backend, which can be seen in the GitHub issues.
+
+_I find it unnecessary to cite dozens of minor issues and bug fixes here since many were simple fixes or optimizations._
+
+### Related Issues
+
+- [Issue #117](https://github.com/altanborali16/SWE574-Group2/issues/117)
+
+### Related Commits
+
+- [Commit e179d7c2](https://github.com/altanborali16/SWE574-Group2/commit/e179d7c21bdd0e7eb173668d9cd504c62a05afc8)
+- [Commit 33b418a2](https://github.com/altanborali16/SWE574-Group2/commit/33b418a2ce6f1ef50ca6de4875bf0dbe2b00fb7a)
+- [Commit a6af048b](https://github.com/altanborali16/SWE574-Group2/commit/a6af048b595eee8f90471337f73f4db8bb061799)
+
+---
+
+### Challenges Met During Implementation
+
+### Circular Reference Problem in the `Comment` Class
+
+While implementing the comment functionality, one requirement was that users should be able to comment on posts and also reply to existing comments. For this, I designed the `Comment` class so that every comment object could optionally have a **parent comment** attribute.
+
+However, this led to circular reference issues due to how Spring Boot handles self-referencing attributes. The solution was to override the `equals` method in the `Comment` class. Instead of comparing the entire object graph, the method now only uses the `id` field to determine equality. Since each comment has a unique ID, this solved the problem without altering the structure or attributes of the class.
+
+---
+
+### Code Implementations
+
+### Comment Class
+
+I created the `Comment` class to represent comments in the system. This class uses JPA annotations for database mapping (PostgreSQL in our case) and JSON annotations for serialization/deserialization.
+
+- Examples of annotations:
+  - `@Entity` marks the class as a JPA entity.
+  - Lombok annotations like `@NoArgsConstructor` and `@AllArgsConstructor` automate the creation of constructors, getters, and setters.
+
+**Related Code**: [Comment.java](https://github.com/altanborali16/SWE574-Group2/blob/main/devcomReborn/src/main/java/swe574/backend/devcomReborn/Comment/Comment.java)
+
+### Comment Service Class
+
+This class contains the logic for operations such as creating, replying to, and deleting comments. Since these operations involve other entities like `Post` and `User`, dependency injection is used to interact with the respective repositories.
+
+**Related Code**: [CommentService.java](https://github.com/altanborali16/SWE574-Group2/blob/main/devcomReborn/src/main/java/swe574/backend/devcomReborn/Comment/CommentService.java)
+
+### Comment Controller
+
+The controller defines endpoints for comment-related actions, enabling the frontend team to interact with the backend. These endpoints also assist in testing JSON responses to ensure proper payload structure.
+
+**Related Code**: [CommentController.java](https://github.com/altanborali16/SWE574-Group2/blob/main/devcomReborn/src/main/java/swe574/backend/devcomReborn/Comment/CommentController.java)
+
+### Comment Repository
+
+This repository provides JPA-based methods for querying the database. It extends the `JpaRepository` interface, allowing predefined queries as well as custom queries.
+
+**Related Code**: [CommentRepository.java](https://github.com/altanborali16/SWE574-Group2/blob/main/devcomReborn/src/main/java/swe574/backend/devcomReborn/Comment/CommentRepository.java)
+
+### Voting in the Post Class
+
+The post class was initially implemented by another team member. I added attributes such as a **vote counter** and **voters list** to track who voted on a post. I also implemented logic for upvoting and downvoting posts in the `PostService` class.
+
+The **toggle vote** function allows users to remove their votes. For example, if a user upvotes a post and votes again, their vote is toggled back to neutral. Although this feature was not implemented in the frontend, it remains available in the backend.
+
+**Related Code**:
+- [PostService.java](https://github.com/altanborali16/SWE574-Group2/blob/main/devcomReborn/src/main/java/swe574/backend/devcomReborn/post/PostService.java)
+- [Post.java](https://github.com/altanborali16/SWE574-Group2/blob/main/devcomReborn/src/main/java/swe574/backend/devcomReborn/post/Post.java)
+
+---
+
+### Counters for Badge System
+
+I added counters to various classes, such as:
+- **User post count**
+- **Community post count**
+- **Post count under a community**
+
+These counters are used by the badge system to check if users or communities have met thresholds to earn badges.
+
+---
+
+### Dockerization
+
+I wrote **Dockerfiles** for both the backend and frontend. These files define the necessary dependencies and configurations for building Docker images of our application.
+
+A **Docker Compose** file was also created to ensure the backend, frontend, and PostgreSQL database are correctly configured and can work together seamlessly. The Compose file also defines the network configurations, such as port mappings.
+
+**Related Code**: [docker-compose.yaml](https://github.com/altanborali16/SWE574-Group2/blob/main/devcomReborn/docker-compose.yaml)
+
+---
+
+### Issues and Assignments
+
+The creation and assignment of tasks were handled by the team leaders. They created most of the issues and distributed them among team members. The issues I created were related to bugs I encountered during development. Below is a summary of issues I created and was assigned to.
+
+| ISSUE                                                | URL                                                                                  |
+|------------------------------------------------------|--------------------------------------------------------------------------------------|
+| [BUG] Unfollow Community                             | [Link](https://github.com/altanborali16/SWE574-Group2/issues/154)                    |
+| [BUG] Community Create api isPrivate field not working | [Link](https://github.com/altanborali16/SWE574-Group2/issues/153)                    |
+| [BUG] Reply and comment difference on response       | [Link](https://github.com/altanborali16/SWE574-Group2/issues/151)                    |
+| [BUG] Delete post service uses wrong input as parameter | [Link](https://github.com/altanborali16/SWE574-Group2/issues/136)                    |
+| Implement badge mechanism                            | [Link](https://github.com/altanborali16/SWE574-Group2/issues/131)                    |
+| Implement secondary content features (like count, commenting) | [Link](https://github.com/altanborali16/SWE574-Group2/issues/117)                    |
+| Study the backend and report to the team lead        | [Link](https://github.com/altanborali16/SWE574-Group2/issues/115)                    |
+| [BUG] User profile is static and needs to be implemented | [Link](https://github.com/altanborali16/SWE574-Group2/issues/112)                    |
+| [BUG] Posts are listed in the feed/home but not listed under community | [Link](https://github.com/altanborali16/SWE574-Group2/issues/111)                    |
+| Implement advanced search                            | [Link](https://github.com/altanborali16/SWE574-Group2/issues/109), [Link](https://github.com/altanborali16/SWE574-Group2/issues/108) |
+| Discussion: Give authority to @efestrikesback during reform period | [Link](https://github.com/altanborali16/SWE574-Group2/issues/105)                    |
+| Discussion: Reduce resources for two backend development | [Link](https://github.com/altanborali16/SWE574-Group2/issues/104)                    |
+| Implement create new post (subtask #56)              | [Link](https://github.com/altanborali16/SWE574-Group2/issues/100)                    |
+| Implement community page (subtask #56)               | [Link](https://github.com/altanborali16/SWE574-Group2/issues/96)                     |
+| Implement create new community action (subtask #56)  | [Link](https://github.com/altanborali16/SWE574-Group2/issues/94)                     |
+| Write milestone 1 report and present to customer     | [Link](https://github.com/altanborali16/SWE574-Group2/issues/76)                     |
+| Control & enforce pull request policy               | [Link](https://github.com/altanborali16/SWE574-Group2/issues/55)                     |
+| Ensure the application is deployed and functioning properly | [Link](https://github.com/altanborali16/SWE574-Group2/issues/54)                     |
+| Configure Docker for React project                  | [Link](https://github.com/altanborali16/SWE574-Group2/issues/44)                     |
+| Configure Docker image for backend deployment       | [Link](https://github.com/altanborali16/SWE574-Group2/issues/43)                     |
+| Combine and test backend and frontend projects      | [Link](https://github.com/altanborali16/SWE574-Group2/issues/42)                     |
+| Finalize release on GitHub                          | [Link](https://github.com/altanborali16/SWE574-Group2/issues/41)                     |
+| Configure security group for EC2                    | [Link](https://github.com/altanborali16/SWE574-Group2/issues/40)                     |
+| Test deployment on Amazon EC2                       | [Link](https://github.com/altanborali16/SWE574-Group2/issues/39)                     |
+| Configure Amazon EC2 for project deployment         | [Link](https://github.com/altanborali16/SWE574-Group2/issues/38)                     |
+| Create EC2 on Amazon                                | [Link](https://github.com/altanborali16/SWE574-Group2/issues/37)                     |
+| Build security configurations for backend project   | [Link](https://github.com/altanborali16/SWE574-Group2/issues/33)                     |
+| Implement authentication system                     | [Link](https://github.com/altanborali16/SWE574-Group2/issues/26)                     |
+| Create backend for login page with Spring Security  | [Link](https://github.com/altanborali16/SWE574-Group2/issues/17)                     |
+| Set up DEV & PROD branches for backend              | [Link](https://github.com/altanborali16/SWE574-Group2/issues/13)                     |
+| Badge system: backend design                        | [Link](https://github.com/altanborali16/SWE574-Group2/issues/12)                     |
+[BUG]: User profile is static needs to be implemented | [Link](https://github.com/altanborali16/SWE574-Group2/issues/112)                    |
+| [BUG]: Posts are listed in the feed/home but not listed under community | [Link](https://github.com/altanborali16/SWE574-Group2/issues/111)                    |
+| Implement advanced search                           | [Link](https://github.com/altanborali16/SWE574-Group2/issues/109)                    |
+
+
 
 
 ### Individual Contribution: Group member name, surname 4
