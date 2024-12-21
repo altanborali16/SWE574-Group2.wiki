@@ -277,6 +277,8 @@ Code review results: describe review interaction and resulting code
 1. Related issue/pull request/documentation URL:
 1. Explanation of code written: (with relevant URLs)
 1. Documentation: describe the documentation you personally wrote
+I took a role in creating the "team composition" area in the wiki. Moreover, I also created the UI mockup designs sub-section in the "Designs, diagrams, and use case scenarios" area. 
+ 
 1. Screenshots: (demonstrating the most complex functionality you personally implemented)
 1. Challenges: (in detail, explain the challenges you had when coding)
 1. Code review:  
