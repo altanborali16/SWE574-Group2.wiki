@@ -291,9 +291,9 @@ Date created: 15-Dec-24
 | [VII.C.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viic-community-visibility) | completed  | worked on front-end |
 | [VII.C.2.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viic-community-visibility) | completed  | worked on front-end |
 | [VII.C.3.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viic-community-visibility) | completed  | worked on front-end |
-| [VII.C.4.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viic-community-visibility) | completed  | worked on front-end |
-| [VII.C.5.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viic-community-visibility) | completed  | worked on front-end |
-| [VII.C.6.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viic-community-visibility) | completed  | worked on front-end |
+| [VII.C.4.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viic-community-visibility) | completed  | worked on front-end with Enes |
+| [VII.C.5.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viic-community-visibility) | completed  | worked on front-end with Enes |
+| [VII.C.6.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viic-community-visibility) | completed  | worked on front-end with Enes |
 | [VIII.A.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viiia-subscribing-to-communities) | completed | worked on front-end |
 | [VIII.A.2.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viiia-subscribing-to-communities) | completed | worked on front-end |
 | [VIII.B.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viiib-contributing-to-communities) | completed | worked on front-end |
@@ -387,6 +387,31 @@ Pull Requests Reviewed by me :
 
 1. Summary of work performed: (in terms of requirements, design, management, just list the above requirements)
 1. Requirement(s) worked on and brief description: 
+
+| Requirement Number | Status | Brief Description |
+|--------------------|--------| ----------------- |
+| [II.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#ii-front-and-home-page-of-the-system) | completed | worked on front-end |
+| [II.2.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#ii-front-and-home-page-of-the-system) | completed | pair coding with Altan |
+| [III.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#iii-registration-in-the-system) | completed | pair coding with Altan (most of the parts done by me) |
+| [IV.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#iv-authentication-logging-in) | completed |  pair coding with Altan |
+| [IV.2.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#iv-authentication-logging-in) | not completed | feature was implemented on frontend but it was not a priority requirement |
+| [V.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#v-types-of-users-in-the-system) | completed | pair coding with Altan |
+| [V.5.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#v-types-of-users-in-the-system) | completed | worked on front-end |
+| [VI.C.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#vic-reputation-mechanismgamification-source) | completed | Altan worked on basics and then the feature implementation was handed over to me |
+| [VI.C.2.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#vic-reputation-mechanismgamification-source) | completed | Altan worked on basics and then the feature implementation was handed over to me |
+| [VI.C.3.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#vic-reputation-mechanismgamification-source) | completed | Altan worked on basics and then the feature implementation was handed over to me |
+| [VI.C.4.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#vic-reputation-mechanismgamification-source) | completed | Altan worked on basics and then the feature implementation was handed over to me |
+| [VII.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#vii-community-administration) | completed  | worked on front-end |
+| [VII.C.4.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viic-community-visibility) | completed  | worked on front-end with Altan |
+| [VII.C.5.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viic-community-visibility) | completed  | worked on front-end with Altan |
+| [VII.C.6.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viic-community-visibility) | completed  | worked on front-end with Altan |
+| [VII.F.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viif-moderation-within-communities) | completed | worked on front-end |
+| [VII.F.3.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viif-moderation-within-communities) | completed | worked on front-end |
+| [VII.F.4.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viif-moderation-within-communities) | completed | worked on front-end |
+| [VIII.C.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viiic-interaction-within-communities) | completed | worked on front-end |
+| [VIII.C.3.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viiic-interaction-within-communities) | completed | worked on front-end |
+| [VIII.C.4.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viiic-interaction-within-communities) | completed | worked on front-end |
+
 1. Related issue/pull request/documentation URL:
 1. Explanation of code written: (with relevant URLs)
 1. Documentation: I took a role in creating the "team composition" area in the wiki. Moreover, I also created the UI mockup designs sub-section under "Designs, diagrams, and use case scenarios" area. 
