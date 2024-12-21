@@ -259,6 +259,50 @@ Date created: 15-Dec-24
 
 1. Summary of work performed: (in terms of requirements, design, management, just list the above requirements)
 2. Requirement(s) worked on and brief description: 
+
+| Requirement Number | Status | Brief Description |
+|--------------------|--------| ----------------- |
+| [I.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#i-user-interface-in-the-system) | completed | worked on front-end |
+| [II.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#ii-front-and-home-page-of-the-system) | completed | worked on front-end |
+| [II.2.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#ii-front-and-home-page-of-the-system) | completed | pair coding with Enes |
+| [III.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#iii-registration-in-the-system) | completed | pair coding with Enes (mostly done by Enes) |
+| [III.2.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#iii-registration-in-the-system) | not completed | changed the structure by following or created community tags |
+| [III.3.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#iii-registration-in-the-system) | completed | worked on front-end |
+| [IV.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#iv-authentication-logging-in) | completed |  pair coding with Enes |
+| [V.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#v-types-of-users-in-the-system) | completed | pair coding with Enes |
+| [V.2.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#v-types-of-users-in-the-system) | completed | worked on front-end |
+| [V.3.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#v-types-of-users-in-the-system) | completed | worked on front-end |
+| [VI.B.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#vib-system-content-recommendation-system-source) | completed | implemented on front-end without backend |
+| [VI.B.2.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#vib-system-content-recommendation-system-source) | completed | implemented on front-end without backend |
+| [VI.B.3.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#vib-system-content-recommendation-system-source) | completed | implemented on front-end without backend |
+| [VI.B.4.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#vib-system-content-recommendation-system-source) | completed | implemented on front-end without backend |
+| [VI.C.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#vic-reputation-mechanismgamification-source) | completed | worked on basics and after Enes handover the topic |
+| [VI.C.2.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#vic-reputation-mechanismgamification-source) | completed | worked on basics and after Enes handover the topic |
+| [VI.C.3.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#vic-reputation-mechanismgamification-source) | completed | worked on basics and after Enes handover the topic |
+| [VI.C.4.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#vic-reputation-mechanismgamification-source) | completed | worked on basics and after Enes handover the topic |
+| [VII.A.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viia-creating-a-community) | completed  | worked on front-end |
+| [VII.A.2.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viia-creating-a-community) | completed  | worked on front-end |
+| [VII.A.3.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viia-creating-a-community) | completed  | worked on front-end |
+| [VII.A.4.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viia-creating-a-community) | completed  | worked on front-end |
+| [VII.A.5.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viia-creating-a-community) | completed  | worked on front-end |
+| [VII.A.6.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viia-creating-a-community) | completed  | worked on front-end |
+| [VII.A.7.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viia-creating-a-community) | completed  | worked on front-end |
+| [VII.A.8.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viia-creating-a-community) | completed  | worked on front-end |
+| [VII.C.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viic-community-visibility) | completed  | worked on front-end |
+| [VII.C.2.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viic-community-visibility) | completed  | worked on front-end |
+| [VII.C.3.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viic-community-visibility) | completed  | worked on front-end |
+| [VII.C.4.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viic-community-visibility) | completed  | worked on front-end |
+| [VII.C.5.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viic-community-visibility) | completed  | worked on front-end |
+| [VII.C.6.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viic-community-visibility) | completed  | worked on front-end |
+| [VIII.A.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viiia-subscribing-to-communities) | completed | worked on front-end |
+| [VIII.A.2.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viiia-subscribing-to-communities) | completed | worked on front-end |
+| [VIII.B.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viiib-contributing-to-communities) | completed | worked on front-end |
+| [VIII.B.2.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viiib-contributing-to-communities) | completed | worked on front-end |
+| [X.1.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#x-types-of-data-in-the-system) | completed | worked on front-end |
+| [X.2.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#x-types-of-data-in-the-system) | completed | worked on front-end |
+| [X.3.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#x-types-of-data-in-the-system) | completed | worked on front-end |
+| [X.4.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#x-types-of-data-in-the-system) | completed | worked on front-end |
+
 3. Related issue/pull request/documentation URL:
 4. Explanation of code written: (with relevant URLs)
 5. Documentation: describe the documentation you personally wrote
