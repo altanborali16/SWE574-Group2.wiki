@@ -520,10 +520,12 @@ Search Page:
 
 <img src="https://github.com/user-attachments/assets/7d9fcd24-37a2-4d81-ab1d-dfec28d694b4" width="800" height="300">
 
- Challenges: I focused on making the code as dynamic and modular as possible. I turned it into separate modules as much as I could, and while integrating them, many issues arose. For example, the useEffect inside the searchEngine was used as a hook on the community page (useSearchEngine), and this hook should have contained other methods as well. As a result, I encountered errors multiple times and had to change my approach many times while combining the search fields in Advanced Search. Another challenge could be my lack of knowledge in CSS. When creating a component, I had to experiment several times.
+1. Challenges: I focused on making the code as dynamic and modular as possible. I turned it into separate modules as much as I could, and while integrating them, many issues arose. For example, the useEffect inside the searchEngine was used as a hook on the community page (useSearchEngine), and this hook should have contained other methods as well. As a result, I encountered errors multiple times and had to change my approach many times while combining the search fields in Advanced Search. Another challenge could be my lack of knowledge in CSS. When creating a component, I had to experiment several times.
 
-Code review:  Group member name whose code you reviewed: Mostly altan and Enes
+1. Code review:  Group member name whose code you reviewed: Mostly altan and Enes
 Code review nature: I usually reviewed the code written by my teammates while adding another feature myself, and if I had any suggestions for changes, I would first share them with my teammates. Most of the time, I tested the application through different cases, and if I encountered an error, I would share it with my teammates, and we would discuss the appropriate solution 
+Code review results: The solutions to the problems went smoothly. When a bug was found, it was either resolved at that moment, or an issue was created to address the bug and assigned to someone.
+
 1. Pull requests: 
 
 | PR NUMBER | PR TITLE | STATUS |
