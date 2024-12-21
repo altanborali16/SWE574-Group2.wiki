@@ -270,7 +270,7 @@ Code review results: describe review interaction and resulting code
 1. Issues: URLs and titles of major issues you created or assigned to you, in tabular form
 
 
-### Individual Contribution: Group member name, surname 2
+### Individual Contribution: İsmail Enes Akkal
 
 1. Summary of work performed: (in terms of requirements, design, management, just list the above requirements)
 1. Requirement(s) worked on and brief description: 
@@ -286,6 +286,25 @@ Code review nature: (problems, status, how problems were addressed)
 Code review results: describe review interaction and resulting code  
 1. Pull requests: URLs to pull requests you created
 1. Issues: URLs and titles of major issues you created or assigned to you, in tabular form
+
+| ISSUE NUMBER | ISSUE TITLE                                                                                     | STATUS    |
+|--------------|--------------------------------------------------------------------------------------|-----------|
+| [\[#9](https://github.com/altanborali16/SWE574-Group2/issues/9)](https://github.com/altanborali16/SWE574-Group2/issues/9)            | Create Mockups                                                                                   | ASSIGNED  |
+| [\[#15](https://github.com/altanborali16/SWE574-Group2/issues/15)](https://github.com/altanborali16/SWE574-Group2/issues/15)          | Badge Design                                                                                     | ASSIGNED  |
+| [\[#16](https://github.com/altanborali16/SWE574-Group2/issues/16)](https://github.com/altanborali16/SWE574-Group2/issues/16)          | Recommendation system: frontend design                                                           | ASSIGNED  |
+| [\[#20](https://github.com/altanborali16/SWE574-Group2/issues/20)](https://github.com/altanborali16/SWE574-Group2/issues/20)          | Create login page on front end                                                                   | ASSIGNED  |
+| [\[#24](https://github.com/altanborali16/SWE574-Group2/issues/24)](https://github.com/altanborali16/SWE574-Group2/issues/24)          | Create signup page on front end                                                                  | ASSIGNED  |
+| [\[#60](https://github.com/altanborali16/SWE574-Group2/issues/60)](https://github.com/altanborali16/SWE574-Group2/issues/60)          | Badge mechanism UI/UX design                                                                     | ASSIGNED  |
+| [\[#62](https://github.com/altanborali16/SWE574-Group2/issues/62)](https://github.com/altanborali16/SWE574-Group2/issues/62)          | Scenarios and mockups, creation and organisation of existing ones                                | ASSIGNED  |
+| [\[#91](https://github.com/altanborali16/SWE574-Group2/issues/91)](https://github.com/altanborali16/SWE574-Group2/issues/91)          | Implement user profile page                                                                      | ASSIGNED  |
+| [\[#119](https://github.com/altanborali16/SWE574-Group2/issues/119)](https://github.com/altanborali16/SWE574-Group2/issues/119)        | Add mockups for: like, commenting, numerically filtered advanced search, comments, comments on comments | ASSIGNED  |
+| [\[#125](https://github.com/altanborali16/SWE574-Group2/issues/125)](https://github.com/altanborali16/SWE574-Group2/issues/125)        | Modify Advanced Search Mockup                                                                    | ASSIGNED  |
+| [\[#129](https://github.com/altanborali16/SWE574-Group2/issues/129)](https://github.com/altanborali16/SWE574-Group2/issues/129)        | Create a modal to show members list                                                              | ASSIGNED  |
+| [\[#138](https://github.com/altanborali16/SWE574-Group2/issues/138)](https://github.com/altanborali16/SWE574-Group2/issues/138)        | Upvotes Frontend                                                                                 | ASSIGNED  |
+| [\[#156](https://github.com/altanborali16/SWE574-Group2/issues/156)](https://github.com/altanborali16/SWE574-Group2/issues/156)        | Populate badges and give info to user how to earn a new one                                      | ASSIGNED  |
+| [\[#166](https://github.com/altanborali16/SWE574-Group2/issues/166)](https://github.com/altanborali16/SWE574-Group2/issues/166)        | Protect private communities for non-subscribers                                                  | ASSIGNED  |
+| [\[#190](https://github.com/altanborali16/SWE574-Group2/issues/190)](https://github.com/altanborali16/SWE574-Group2/issues/190)        | Add & Remove members from community                                                              | ASSIGNED  |
+| [\[#194](https://github.com/altanborali16/SWE574-Group2/issues/194)](https://github.com/altanborali16/SWE574-Group2/issues/194)        | CSS Improvement on Community and Posts Pages                                                     | CREATED   |
 
 ### Individual Contribution: Group member name, surname 3
 
