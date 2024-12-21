@@ -228,7 +228,7 @@ After subscribing to the community, the user can use the post form to contribute
 Search inside a community   
 Logged users can utilize the Search box at the top to search inside communities by keywords, numerical values or range of numerical values.  
 
-* **Test results: **unit test coverage, manual user tests  
+* **Test results:**   
 
 **Manual test results**
 
@@ -473,7 +473,7 @@ The role of community Creator was given the opportunity to assign Admin role to 
 
 **4. Documentation:**  
 
-In terms of documentation, I organized the [Requirements Specification](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification), [meeting minutes, ](https://github.com/altanborali16/SWE574-Group2/wiki/Meeting-notes), and the general part of milestone reports ([1](https://github.com/altanborali16/SWE574-Group2/wiki/Milestone-1-Report), 1.1 and 2), including this one. 
+In terms of documentation, I organized the [Requirements Specification](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification), [meeting minutes, ](https://github.com/altanborali16/SWE574-Group2/wiki/Meeting-notes), and the general part of milestone reports ([1](https://github.com/altanborali16/SWE574-Group2/wiki/Milestone-1-Report), [1.1](https://github.com/altanborali16/SWE574-Group2/wiki/Milestone-1.1-Report) and [2](https://github.com/altanborali16/SWE574-Group2/wiki/Milestone-2-report)), including [this final report.](https://github.com/altanborali16/SWE574-Group2/wiki/Final-Project-Report). 
 
 **5. Code review:**  
 
