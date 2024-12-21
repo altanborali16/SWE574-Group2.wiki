@@ -193,13 +193,18 @@ C:\Users\YOURMACHINE> wsl --update
 2. Download the appropriate installation binary from https://docs.docker.com/desktop/ After the download is completed go on to install Docker Desktop. At the end of the installation, you will need to restart your system.  
 Make sure to check that Docker Engine is running by opening the Docker Desktop application.  
 
-3. Open a terminal in the source folder root, where docker-compose.yaml file resides. Run the following command in the terminal to start the database and the application:  
-C:\Users\YOURMACHINE> docker-compose up
+ 3.Go to frontend/src/Helpers/HttpeClient.js
+
+ set the based url to your local host.
+ baseURL: "http://localhost:3000", // Replace with your base URL if you have one .
+
+4. Open a terminal in the source folder root, where docker-compose.yaml file resides. Run the following command in the terminal to start the database and the application:  
+C:\Users\YOURMACHINE> docker-compose up --build
 Wait for container images to be pulled from internet and the application to be built and started. This may take some time.  
 
-4. Open http://localhost:3000/ in your browser to view the application.  
+5. Open http://localhost:3000/ in your browser to view the application.  
 
-5. To stop the application use Ctrl+C to stop containers in the terminal.  
+6. To stop the application use Ctrl+C to stop containers in the terminal.  
 
 * **User manual:** 
 
