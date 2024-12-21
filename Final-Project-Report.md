@@ -6,7 +6,7 @@
 
 **Course name**: Software Development as a Team, SWE 574.01  
 
-**Project name**:   
+**Project name**: Community Web Application
 
 **Group 2 members**:     
 
@@ -49,7 +49,7 @@ YANA KRASOVSKA
 
 ## Overview
 
-> The Community Website web application was created with a purpose to help people with similar interests find each other and communicate in a uniquely structured way.  In this application, a community is defined as a user-created, thematic space centered around a specific topic or interest.
+> The Community web application was created with a purpose to help people with similar interests find each other and communicate in a uniquely structured way.  In this application, a community is defined as a user-created, thematic space centered around a specific topic or interest.
 > The objective of this student project was to develop the web application in line with the requirements and following good development, team work, and management practices.   
 > The Community Website is a progressive web application (PWA) that can be installed on a mobile client as a standalone application and provides the user an experience optimized for mobile devices.  
 > The technology stack of the developed application:  
