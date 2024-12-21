@@ -419,6 +419,14 @@ Pull Requests Reviewed by me :
 
 1. Related issue/pull request/documentation URL:
 1. Explanation of code written: (with relevant URLs)
+
+| ISSUE | URL (COMMIT NUMBER) | CODE EXPLANATION |
+|--------------------|--------| ----------------- |
+| [#138](https://github.com/altanborali16/SWE574-Group2/issues/138) | completed | worked on front-end |
+| [#156](https://github.com/altanborali16/SWE574-Group2/issues/156) | [1cd80bd](https://github.com/altanborali16/SWE574-Group2/commit/1cd80bd8da9f786658c1acbab3b9f2607b3da38a#diff-a7c89311ed1166b157ad592f10f319b3c203a31befd9dc6d12f80c1eaa30d77b) [e6d7099](https://github.com/altanborali16/SWE574-Group2/commit/e6d7099e9f201e7b9b7326fbb2b191bdddeaf2b8)  | This issue was about earning a badge and give information to users on how to earn them. We have our badges defined as objects within array with properties such as; title,image,counter and so on. Both CommunityPage.jsx and ProfilePage.jsx pages have the endpoint for fetching comment and post counts. As our badges were counter based (e.g. To achieve X badge, you need to post 5 comments) there are variables to keep the count of comments and posts which are initialized to 0 at the beginning. |
+| [#166](https://github.com/altanborali16/SWE574-Group2/issues/166) | Protect private communities for non-subscribers | ASSIGNED  |
+| [#190](https://github.com/altanborali16/SWE574-Group2/issues/190) | completed | pair coding with Altan |
+
 1. Documentation: I took a role in creating the "team composition" area in the wiki. Moreover, I also created the UI mockup designs sub-section under "Designs, diagrams, and use case scenarios" area. 
 
 **Team Composition and Responsibilities**
