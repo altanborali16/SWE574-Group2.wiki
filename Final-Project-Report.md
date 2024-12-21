@@ -248,7 +248,7 @@ Date created: 15-Dec-24
 | TC_badge_001      | Reveal badges   | Reveal community badges by performing sought actions | User logged in with <email>: tester@test.me <br><password>: tester <br>User is member of “Politics” and “PlayCat” community [http://3.82.136.134:3000/community/16](http://3.82.136.134:3000/community/16) and [http://3.82.136.134:3000/community/14](http://3.82.136.134:3000/community/14) | <Comment text>: What is your party program?                                   | 1. Goto [http://3.82.136.134:3000/community/14](http://3.82.136.134:3000/community/14)<br>2. Leave a comment to post “New Party Ideas”                                                                                | Badge “First comment” revealed                                                                                                                                                                                           | Comment to the “New Party Ideas” visible                | as expected                                     | pass                | First comment badge is system-wide              |
 
 
-* Short video of web and mobile interface:  
+* Short video of web and mobile interface:  TO BE ADDED LATER
 
 ## Individual Contributions
 
@@ -378,11 +378,33 @@ Code review results: describe review interaction and resulting code
 1. Issues: URLs and titles of major issues you created or assigned to you, in tabular form
 
 
-### Individual Contribution: Group member name, surname 6
+### Individual Contribution: Yana Krasovska
 
-1. Summary of work performed: (in terms of requirements, design, management, just list the above requirements)
-1. Requirement(s) worked on and brief description: 
-1. Related issue/pull request/documentation URL:
+**1. Summary of work performed:  ** 
+
+In terms of documentation, I organized the Requirements Specification, meeting meetings, and the general part of milestone reports, including this one.  
+In terms of design, I prepared [activity diagrams and use-cases](https://github.com/altanborali16/SWE574-Group2/wiki/Designs,-diagrams,-and-use-case-scenarios#use-case-scenarios-and-activity-diagrams), together with Aliser; suggested a concept for a [recommendation service backend design](https://github.com/altanborali16/SWE574-Group2/wiki/Designs,-diagrams,-and-use-case-scenarios#recommendation-service-backend-design); and [badge system backend design.](https://github.com/altanborali16/SWE574-Group2/wiki/Designs,-diagrams,-and-use-case-scenarios#badge-system-backend-design)
+In terms of requirements coverage, I worked on recommendations; assigning community administration roles to community members; and several fixes.
+
+**2. Requirement(s) worked on and brief description:  **
+[VI.B. Content recommendation](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#vib-system-content-recommendation-system-source)  
+Recommendations based on user post upvotes, community tags overlap, and recommendations based on recent activity in communities were introduced in the backend. In the system, the recommendations based on community tags overlap endpoint is used to recommend communities whose tags are similar to those communities that the user created and/or followed.  
+
+[VII. Community Administration](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#vii-community-administration)  
+The role of community Creator was given the opportunity to assign Admin role to community members. The Creator role received the same permission set as Admins who can remove subscribers from communities.  
+
+**3. Related issue/pull request/documentation URL:**
+
+| Requirement                                                                                                                      | Issue                                                                                                  |
+|----------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------|
+| [VI.B. Content recommendation](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#vib-system-content-recommendation-system-source) | [Issue 133](https://github.com/altanborali16/SWE574-Group2/issues/133)                                  |
+| [VI.B. Content recommendation](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#vib-system-content-recommendation-system-source) | [Issue 155](https://github.com/altanborali16/SWE574-Group2/issues/155)                                  |
+| [VI.B. Content recommendation](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#vib-system-content-recommendation-system-source) | [Issue 170](https://github.com/altanborali16/SWE574-Group2/issues/170)                                  |
+| [VII. Community Administration](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#vii-community-administration)                      | [Issue 165](https://github.com/altanborali16/SWE574-Group2/issues/165)                                  |
+| [VIII.B.1 Contributing to Communities](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viiib-contributing-to-communities)        | [Issue 158](https://github.com/altanborali16/SWE574-Group2/issues/158)                                  |
+| [VIII.B.1 Contributing to Communities](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viiib-contributing-to-communities)        | [Issue 184](https://github.com/altanborali16/SWE574-Group2/issues/184)                                  |
+
+
 1. Explanation of code written: (with relevant URLs)
 1. Documentation: describe the documentation you personally wrote
 1. Screenshots: (demonstrating the most complex functionality you personally implemented)
@@ -393,4 +415,16 @@ Code reviewed (pull request, GitHub conversation):
 Code review nature: (problems, status, how problems were addressed)  
 Code review results: describe review interaction and resulting code  
 1. Pull requests: 
+
+| PR Number | PR Title                           | PR Status  |
+|-----------|-------------------------------------|------------|
+| [#18](https://github.com/altanborali16/SWE574-Group2/pull/18)      | Feature/yana 17 login signup | Closed     |
+| [#142](https://github.com/altanborali16/SWE574-Group2/pull/142)      | Feature/yana 133 recommendation | Merged     |
+| [#157](https://github.com/altanborali16/SWE574-Group2/pull/157)      | Feature/yana 155 recommendations update          | Merged     |
+| [#159](https://github.com/altanborali16/SWE574-Group2/pull/159)       | add signed vs unsigned number checks and add text validations to template                               | Merged |
+| [#172](https://github.com/altanborali16/SWE574-Group2/pull/172)   | fix the issue with recommended posts regarding missing communityId | Merged|
+| [#174](https://github.com/altanborali16/SWE574-Group2/pull/174) | Feature/yana 165 add remove members to community                                 | Merged |
+| [#179](https://github.com/altanborali16/SWE574-Group2/pull/179)      | fix: add communityId as a getter of Post entity to return as part of Json                                 | Merged |
+| [#186](https://github.com/altanborali16/SWE574-Group2/pull/186)      | introduce new enum type and new column for keeping JSON data  | Closed |
+
 1. Issues: URLs and titles of major issues you created or assigned to you, in tabular form
