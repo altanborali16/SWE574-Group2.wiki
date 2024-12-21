@@ -467,7 +467,63 @@ The UI Mockup Designs section presents visual representations of key user interf
 | [#190](https://github.com/altanborali16/SWE574-Group2/issues/190) | Add & Remove members from community | ASSIGNED  |
 | [#194](https://github.com/altanborali16/SWE574-Group2/issues/194) | CSS Improvement on Community and Posts Pages | CREATED & ASSIGNED |
 
-### Individual Contribution: Group member name, surname 3
+### Individual Contribution: Ali Ser, Gok 3
+
+1. Summary of work performed: (in terms of requirements, design, management, just list the above requirements)
+1. Requirement(s) worked on and brief description: 
+| Requirement Number | Status | Brief Description |
+|--------------------|--------| ----------------- |
+| [IX.B.A.1](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#ixb-searching-and-filtering-content) | completed | worked on front-end |
+| [IX.B.A.3](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#a-basic-search) | completed | worked on front-end |
+| [IX.B.B.1](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#b-advanced-search-in-communities) | completed | worked on front-end |
+| [IX.B.B.2](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#b-advanced-search-in-communities) | completed | worked on front-end |
+| [IX.B.B.3](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#b-advanced-search-in-communities) | completed | worked on front-end |
+| [IX.B.B.4](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#b-advanced-search-in-communities) | completed | worked on front-end |
+
+
+
+1. Related issue/pull request/documentation URL:
+1. Explanation of code written: (with relevant URLs)
+1. Documentation: describe the documentation you personally wrote
+1. Screenshots: (demonstrating the most complex functionality you personally implemented)
+1. Challenges: (in detail, explain the challenges you had when coding)
+1. Code review:  
+Group member name whose code you reviewed:  
+Code reviewed (pull request, GitHub conversation):  
+Code review nature: (problems, status, how problems were addressed)  
+Code review results: describe review interaction and resulting code  
+1. Pull requests: 
+| PR NUMBER | PR TITLE | STATUS |
+|-----------| ---------|--------|
+| [#181](https://github.com/altanborali16/SWE574-Group2/pull/181)  | upload/show image improvement, createCommunity, communityPage, communityListOld | MERGED |
+1. Issues: URLs and titles of major issues you created or assigned to you, in tabular form
+| ISSUE NUMBER | ISSUE TITLE | STATUS |
+|--------------|-------------|--------|
+| [#9](https://github.com/altanborali16/SWE574-Group2/issues/9)     | Create Mockups  | ASSIGNED  |
+| [#10](https://github.com/altanborali16/SWE574-Group2/issues/10)   | Recommendation mechanism: backend design | ASSIGNED  |
+| [#12](https://github.com/altanborali16/SWE574-Group2/issues/12)   | Badge system: backend design | ASSIGNED |
+| [#15](https://github.com/altanborali16/SWE574-Group2/issues/15)   | Badge system: frontend design  | ASSIGNED |
+| [#16](https://github.com/altanborali16/SWE574-Group2/issues/16)   | Recommendation system: frontend design  | ASSIGNED  |
+| [#25](https://github.com/altanborali16/SWE574-Group2/issues/25)   | Create use case scenarios and diagrams   | ASSIGNED  |
+| [#47](https://github.com/altanborali16/SWE574-Group2/issues/47)   | Describe individual contribution | ASSIGNED  |
+| [#59](https://github.com/altanborali16/SWE574-Group2/issues/59)   | Assist in frontend development  | ASSIGNED  |
+| [#62](https://github.com/altanborali16/SWE574-Group2/issues/62)   | Scenarios and mockups, creation and organisation of existing ones | ASSIGNED  |
+| [#63](https://github.com/altanborali16/SWE574-Group2/issues/63)   | Event flows and user actions diagrams for badge and recommendation mechanisms | ASSIGNED  |
+| [#64](https://github.com/altanborali16/SWE574-Group2/issues/64)   | Update existing diagrams | ASSIGNED  |
+| [#65](https://github.com/altanborali16/SWE574-Group2/issues/65)   | Repository maintance | ASSIGNED |
+| [#76](https://github.com/altanborali16/SWE574-Group2/issues/76)   | Write a new milestone 1 report and present to customer  | ASSIGNED |
+| [#104](https://github.com/altanborali16/SWE574-Group2/issues/104)   | Discussion  | ASSIGNED  |
+| [#105](https://github.com/altanborali16/SWE574-Group2/issues/105)   | Discussion | ASSIGNED  |
+| [#111](https://github.com/altanborali16/SWE574-Group2/issues/111)   | [BUG]: posts are listed in the feed/home but not listed under community | ASSIGNED  |
+| [#113](https://github.com/altanborali16/SWE574-Group2/issues/113)   | [BUG]: create template button goes out of screen and disappears as we add more fields  | ASSIGNED  |
+| [#118](https://github.com/altanborali16/SWE574-Group2/issues/118)   | Add action flows for: like, commenting, numerically filtered advanced search, comments, comments on comments | ASSIGNED  |
+| [#124](https://github.com/altanborali16/SWE574-Group2/issues/124)   | Implement advanced search | ASSIGNED  |
+| [#135](https://github.com/altanborali16/SWE574-Group2/issues/135)   | Functional tests of the advanced search | ASSIGNED  |
+| [#160](https://github.com/altanborali16/SWE574-Group2/issues/160)   | Create Community with Image | ASSIGNED  |
+| [#161](https://github.com/altanborali16/SWE574-Group2/issues/161)   | View Communities with uploaded iamge | ASSIGNED  |
+| [#189](https://github.com/altanborali16/SWE574-Group2/issues/189)   | Implement number field to advanced search | ASSIGNED  |
+
+### Individual Contribution: Group member name, surname 4
 
 1. Summary of work performed: (in terms of requirements, design, management, just list the above requirements)
 1. Requirement(s) worked on and brief description: 
