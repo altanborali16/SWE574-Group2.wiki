@@ -545,7 +545,7 @@ I did not perform any code reviews in this project.
 | [#186](https://github.com/altanborali16/SWE574-Group2/pull/186)      | introduce new enum type and new column for keeping JSON data  | Closed |
 
 
-**7. Issues: **  
+**7. Issues:**  
 
 | Issue  | Issue Title                                                                                                             | Status                       |
 |--------|-------------------------------------------------------------------------------------------------------------------------|------------------------------|
@@ -562,6 +562,13 @@ I did not perform any code reviews in this project.
 | [#5](https://github.com/altanborali16/SWE574-Group2/issues/5)     | Establish workflows and team roles discussion Priority : High Status : done                                            | done (closed)                
 
 8. Explanation of code written: (with relevant URLs)
-9. Challenges: (in detail, explain the challenges you had when coding)
-10. Screenshots: (demonstrating the most complex functionality you personally implemented)
 
+
+9. Challenges: (in detail, explain the challenges you had when coding)
+**10. Screenshots:**  
+
+Recommended posts (backend)
+![image](https://github.com/user-attachments/assets/9e1b2950-ec78-4fe5-8e15-3287db26e8d9)
+
+Community administration rights: remove members and assign as community administrator (backend)
+![image](https://github.com/user-attachments/assets/12b81426-5f95-4ff8-b66d-6ccefe6fb467)
