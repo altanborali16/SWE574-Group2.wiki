@@ -285,6 +285,14 @@ Code reviewed (pull request, GitHub conversation):
 Code review nature: (problems, status, how problems were addressed)  
 Code review results: describe review interaction and resulting code  
 1. Pull requests: URLs to pull requests you created
+
+| PR NUMBER | PR TITLE                                                                                                     | STATUS          |
+|-----------|-------------------------------------------------------------------------------------------------------------|-----------------|
+| [[#195](https://github.com/altanborali16/SWE574-Group2/pull/195)](https://github.com/altanborali16/SWE574-Group2/pull/195)  | CSS improvement on post, community, and search pages                                                | MERGED          |
+| [[#193](https://github.com/altanborali16/SWE574-Group2/pull/193)](https://github.com/altanborali16/SWE574-Group2/pull/193)  | Removing Members from Community and Assign users as admin Functionalities Implemented              | MERGED          |
+| [[#177](https://github.com/altanborali16/SWE574-Group2/pull/177)](https://github.com/altanborali16/SWE574-Group2/pull/177)  | Protecting private communities functionality implemented                                           | MERGED          |
+| [[#173](https://github.com/altanborali16/SWE574-Group2/pull/173)](https://github.com/altanborali16/SWE574-Group2/pull/173)  | Badge Information has been added                                                                   | MERGED          |
+| [[#167](https://github.com/altanborali16/SWE574-Group2/pull/167)](https://github.com/altanborali16/SWE574-Group2/pull/167)  | Bug on comment and reply has been fixed                                                             | MERGED          |
 1. Issues: URLs and titles of major issues you created or assigned to you, in tabular form
 
 | ISSUE NUMBER | ISSUE TITLE                                                                                     | STATUS    |
