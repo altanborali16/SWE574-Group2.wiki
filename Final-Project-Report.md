@@ -385,7 +385,7 @@ Pull Requests Reviewed by me :
 
 ### Individual Contribution: İsmail Enes Akkal
 
-1. Summary of work performed: (in terms of requirements, design, management, just list the above requirements)
+1. Summary of work performed: (in terms of requirements, design, management, just list the above requirements): I was responsible for creating the mockups and revising them if necessary. I took a role in the documentation of the Wiki as far as the UI designs and Team Composition pages are concerned. Moreover, I was responsible for frontend development of the project along with Altan and Alişer
 1. Requirement(s) worked on and brief description: 
 
 | Requirement Number | Status | Brief Description |
