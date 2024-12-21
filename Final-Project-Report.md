@@ -446,13 +446,13 @@ Code review results: describe review interaction and resulting code
 
 ### Individual Contribution: Yana Krasovska
 
-**1. Summary of work performed:  ** 
+**1. Summary of work performed:** 
 
 In terms of documentation, I organized the Requirements Specification, meeting meetings, and the general part of milestone reports, including this one.  
 In terms of design, I prepared [activity diagrams and use-cases](https://github.com/altanborali16/SWE574-Group2/wiki/Designs,-diagrams,-and-use-case-scenarios#use-case-scenarios-and-activity-diagrams), together with Aliser; suggested a concept for a [recommendation service backend design](https://github.com/altanborali16/SWE574-Group2/wiki/Designs,-diagrams,-and-use-case-scenarios#recommendation-service-backend-design); and [badge system backend design.](https://github.com/altanborali16/SWE574-Group2/wiki/Designs,-diagrams,-and-use-case-scenarios#badge-system-backend-design)
 In terms of requirements coverage, I worked on recommendations; assigning community administration roles to community members; and several fixes.
 
-**2. Requirement(s) worked on and brief description:  **
+**2. Requirement(s) worked on and brief description:**  
 [VI.B. Content recommendation](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#vib-system-content-recommendation-system-source)  
 Recommendations based on user post upvotes, community tags overlap, and recommendations based on recent activity in communities were introduced in the backend. In the system, the recommendations based on community tags overlap endpoint is used to recommend communities whose tags are similar to those communities that the user created and/or followed.  
 
@@ -471,10 +471,11 @@ The role of community Creator was given the opportunity to assign Admin role to 
 | [VIII.B.1 Contributing to Communities](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viiib-contributing-to-communities)        | [Issue 184](https://github.com/altanborali16/SWE574-Group2/issues/184)                                  |
 
 
-1. Explanation of code written: (with relevant URLs)
-1. Documentation: describe the documentation you personally wrote
-1. Screenshots: (demonstrating the most complex functionality you personally implemented)
-1. Challenges: (in detail, explain the challenges you had when coding)
+**4. Documentation: **  
+
+
+In terms of documentation, I organized the [Requirements Specification](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification), [meeting minutes, ](https://github.com/altanborali16/SWE574-Group2/wiki/Meeting-notes), and the general part of milestone reports ([1](https://github.com/altanborali16/SWE574-Group2/wiki/Milestone-1-Report), 1.1 and 2), including this one. 
+
 1. Code review:  
 Group member name whose code you reviewed:  
 Code reviewed (pull request, GitHub conversation):  
@@ -493,4 +494,8 @@ Code review results: describe review interaction and resulting code
 | [#179](https://github.com/altanborali16/SWE574-Group2/pull/179)      | fix: add communityId as a getter of Post entity to return as part of Json                                 | Merged |
 | [#186](https://github.com/altanborali16/SWE574-Group2/pull/186)      | introduce new enum type and new column for keeping JSON data  | Closed |
 
-1. Issues: URLs and titles of major issues you created or assigned to you, in tabular form
+
+4. Explanation of code written: (with relevant URLs)
+6. Challenges: (in detail, explain the challenges you had when coding)
+7. Screenshots: (demonstrating the most complex functionality you personally implemented)
+8. Issues: URLs and titles of major issues you created or assigned to you, in tabular form
