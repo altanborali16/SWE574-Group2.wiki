@@ -274,21 +274,6 @@ Code review results: describe review interaction and resulting code
 
 1. Summary of work performed: (in terms of requirements, design, management, just list the above requirements)
 1. Requirement(s) worked on and brief description: 
-
-Requirement Number | Requirement Name | Requirement Description | Commit Number
--- | -- | -- | --
-  |   |   |  
-  |   |   |  
-  |   |   |  
-  |   |   |  
-  |   |   |  
-  |   |   |  
-  |   |   |  
-  |   |   |  
-  |   |   |  
-  |   |   |  
-
-</body></html>
 1. Related issue/pull request/documentation URL:
 1. Explanation of code written: (with relevant URLs)
 1. Documentation: describe the documentation you personally wrote
