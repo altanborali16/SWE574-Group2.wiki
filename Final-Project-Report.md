@@ -471,17 +471,15 @@ The role of community Creator was given the opportunity to assign Admin role to 
 | [VIII.B.1 Contributing to Communities](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viiib-contributing-to-communities)        | [Issue 184](https://github.com/altanborali16/SWE574-Group2/issues/184)                                  |
 
 
-**4. Documentation: **  
-
+**4. Documentation:**  
 
 In terms of documentation, I organized the [Requirements Specification](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification), [meeting minutes, ](https://github.com/altanborali16/SWE574-Group2/wiki/Meeting-notes), and the general part of milestone reports ([1](https://github.com/altanborali16/SWE574-Group2/wiki/Milestone-1-Report), 1.1 and 2), including this one. 
 
-1. Code review:  
-Group member name whose code you reviewed:  
-Code reviewed (pull request, GitHub conversation):  
-Code review nature: (problems, status, how problems were addressed)  
-Code review results: describe review interaction and resulting code  
-1. Pull requests: 
+**5. Code review:**  
+
+I did not perform any code reviews in this project.  
+ 
+**6. Pull requests:**  
 
 | PR Number | PR Title                           | PR Status  |
 |-----------|-------------------------------------|------------|
@@ -495,7 +493,8 @@ Code review results: describe review interaction and resulting code
 | [#186](https://github.com/altanborali16/SWE574-Group2/pull/186)      | introduce new enum type and new column for keeping JSON data  | Closed |
 
 
-4. Explanation of code written: (with relevant URLs)
-6. Challenges: (in detail, explain the challenges you had when coding)
-7. Screenshots: (demonstrating the most complex functionality you personally implemented)
-8. Issues: URLs and titles of major issues you created or assigned to you, in tabular form
+7. Issues: URLs and titles of major issues you created or assigned to you, in tabular form
+8. Explanation of code written: (with relevant URLs)
+9. Challenges: (in detail, explain the challenges you had when coding)
+10. Screenshots: (demonstrating the most complex functionality you personally implemented)
+
