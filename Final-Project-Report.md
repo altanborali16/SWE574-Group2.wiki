@@ -549,17 +549,17 @@ I did not perform any code reviews in this project.
 
 | Issue  | Issue Title                                                                                                             | Status                       |
 |--------|-------------------------------------------------------------------------------------------------------------------------|------------------------------|
-| #170   | [BUG] recommended posts are without communityId and not a correct json structure bug Component : api Priority : Critical | done, needs review (open)    |
-| #155   | Recommendations update bug Component : api Component : backend enhancement help wanted                                  | open (help wanted)           
-| #184   | introduce-custom-enum-field-type Component : backend enhancement                                                        | in progress, needs review (closed) |
-| #165   | Add & Remove members to community Component : api enhancement                                                           | done (closed)                
-| #158   | Implement NUMBER validation Component : backend Improvement                                                             | done (closed)                
-| #133   | Implement recommendation system Component : backend Component : frontend enhancement Priority : Critical                | closed                       
-| #120   | Documentation & wiki maintenance (till MVP) documentation                                                               | closed                       | #116   | Add numeric filtering to advanced search Component : api Component : backend Component : original backend Improvement   | needs review (closed)        |                
-| #25    | Create use case scenarios and diagrams documentation Status : in progress                                               | in progress (closed)         
-| #12    | Badge system: backend design Component : backend discussion enhancement Priority : Critical                             | closed                                   
-| #7     | Supplement the requirements discussion documentation Priority : High Status : done                                      | done (closed)                
-| #5     | Establish workflows and team roles discussion Priority : High Status : done                                            | done (closed)                
+| [#170](https://github.com/altanborali16/SWE574-Group2/issues/170)   | [BUG] recommended posts are without communityId and not a correct json structure bug Component : api Priority : Critical | done, needs review (open)    |
+| [#155](https://github.com/altanborali16/SWE574-Group2/issues/155)   | Recommendations update bug Component : api Component : backend enhancement help wanted                                  | open (help wanted)           
+| [#184](https://github.com/altanborali16/SWE574-Group2/issues/184)   | introduce-custom-enum-field-type Component : backend enhancement                                                        | in progress, needs review (closed) |
+| [#165](https://github.com/altanborali16/SWE574-Group2/issues/165)   | Add & Remove members to community Component : api enhancement                                                           | done (closed)                
+| [#158](https://github.com/altanborali16/SWE574-Group2/issues/158)   | Implement NUMBER validation Component : backend Improvement                                                             | done (closed)                
+| [#133](https://github.com/altanborali16/SWE574-Group2/issues/133)   | Implement recommendation system Component : backend Component : frontend enhancement Priority : Critical                | closed                       
+| [#120](https://github.com/altanborali16/SWE574-Group2/issues/120)   | Documentation & wiki maintenance (till MVP) documentation                                                               | closed                       | [#116](https://github.com/altanborali16/SWE574-Group2/issues/116)   | Add numeric filtering to advanced search Component : api Component : backend Component : original backend Improvement   | needs review (closed)        |                
+| [#25](https://github.com/altanborali16/SWE574-Group2/issues/25)    | Create use case scenarios and diagrams documentation Status : in progress                                               | in progress (closed)         
+| [#12](https://github.com/altanborali16/SWE574-Group2/issues/12)    | Badge system: backend design Component : backend discussion enhancement Priority : Critical                             | closed                                   
+| [#7](https://github.com/altanborali16/SWE574-Group2/issues/7)     | Supplement the requirements discussion documentation Priority : High Status : done                                      | done (closed)                
+| [#5](https://github.com/altanborali16/SWE574-Group2/issues/5)     | Establish workflows and team roles discussion Priority : High Status : done                                            | done (closed)                
 
 8. Explanation of code written: (with relevant URLs)
 9. Challenges: (in detail, explain the challenges you had when coding)
