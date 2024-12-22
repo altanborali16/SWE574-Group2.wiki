@@ -390,7 +390,15 @@ Pull Requests Reviewed by me :
 
 ### Individual Contribution: İsmail Enes Akkal
 
-1. Summary of work performed: (in terms of requirements, design, management, just list the above requirements): I was responsible for creating the mockups and revising them if necessary. I took a role in the documentation of the Wiki as far as the UI designs and Team Composition pages are concerned. Moreover, I was responsible for frontend development of the project along with Altan and Alişer
+1. Summary of work performed: (in terms of requirements, design, management, just list the above requirements): 
+
+I was responsible for creating the mockups and revising them if necessary. I took a role in the documentation of the Wiki as far as the UI designs and Team Composition pages are concerned. Moreover, I was responsible for frontend development of the project along with Altan and Alişer.
+
+* UI Designs [You can see the UI designs here.](https://github.com/altanborali16/SWE574-Group2/wiki/Designs,-diagrams,-and-use-case-scenarios#ui-mockup-designs)
+
+* Team Composition Page [You can see the Team Composition Page here.](https://github.com/altanborali16/SWE574-Group2/wiki/Team-Composition)
+
+
 2. Requirement(s) worked on and brief description: 
 
 | Requirement Number | Status | Brief Description |
