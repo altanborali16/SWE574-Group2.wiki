@@ -262,7 +262,7 @@ Date created: 15-Dec-24
 
 ### Individual Contribution: Altan Boralı
 
-1. Summary of work performed: (in terms of requirements, design, management, just list the above requirements)
+1. Summary of work performed: I am responsible on front-end team and communicator with backend team. From mvp to final I was also the project manager.
 2. Requirement(s) worked on and brief description: 
 
 | Requirement Number | Status | Brief Description |
@@ -308,10 +308,13 @@ Date created: 15-Dec-24
 | [X.3.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#x-types-of-data-in-the-system) | completed | worked on front-end |
 | [X.4.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#x-types-of-data-in-the-system) | completed | worked on front-end |
 
-3. Related issue/pull request/documentation URL:
-4. Explanation of code written: (with relevant URLs)
-5. Documentation: describe the documentation you personally wrote
-6. Screenshots: (demonstrating the most complex functionality you personally implemented)
+3. Related issue/pull request/documentation URL: Explained in the tables below.
+4. Explanation of code written: As I have created lots of feature on frontend it will be hard for me the write down everything and I am not sure which one is the major, but one of the requirements from this semester is recommendation. Changes on the [commit](https://github.com/altanborali16/SWE574-Group2/pull/196/commits/f1e863305b2413d9f09daaf2b917bc074bd7a4e7) and related code is under PostList.jsx and PostListForFeed.jsx . For the feed page with the new name explore page, it is getting users subscribed or created communities tags and makes it an array, after that goes through the all communities which are public and finds the matched tag communities, gets the posts, order them by upvote count and date and show them to the user. If there are matching communities but no posts in those communities it runs through other communities and show posts with the same order as I explained. Also for the new user home page will be empty, so it navigates user to the explore page and from the all public communities and shows posts the same ordered logic. Also there is an idea on explore page, to push user to go to community page we are not allow user to comment and reply on explore page, it is not a should to subscribe a public community to create post, comment and reply but to do that user should go to community page and maybe it will let user to subscribe to the community. Also besides posts tag relation also created on communities page. If there are matching communities it will be under recommended communities section. Also it is also stated at [#164](https://github.com/altanborali16/SWE574-Group2/issues/164) why they are implemented on frontend. 
+5. Documentation: For the documentations I was responsible to check them so I did not any documentation personally.
+6. Screenshots: 
+![image](https://github.com/user-attachments/assets/711298b8-69e2-4046-9ad9-3c945d84d080)
+![image](https://github.com/user-attachments/assets/595535c7-49ab-4de4-b3c7-2a2abcb226b1)
+![image](https://github.com/user-attachments/assets/b1f30a8c-6652-4252-abbe-2f68a10efc49)
 7. Challenges: I was working as head of the frontend team, I always need to think about my code that if it is easy for other members to add or change things on what I did. Also Sometimes I did the base functionalities and other group members should add new implementations to the codes, so it should be clean, understandable and easy to improve, so besides myself I need to think others. 
 8. Code review:  
 Group member name whose code you reviewed:  Mostly Enes, Alişer and Yana.
