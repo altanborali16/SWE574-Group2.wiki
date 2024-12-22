@@ -464,7 +464,7 @@ I have not reviewed any code in this project.
 | [#177](https://github.com/altanborali16/SWE574-Group2/pull/177)  | Protecting private communities functionality implemented | MERGED |
 | [#173](https://github.com/altanborali16/SWE574-Group2/pull/173)  | Badge Information has been added | MERGED |
 | [#167](https://github.com/altanborali16/SWE574-Group2/pull/167)  | Bug on comment and reply has been fixed | MERGED |
-10. Issues: URLs and titles of major issues you created or assigned to you, in tabular form
+10. Issues (URLs and titles of major issues you created or assigned to you, in tabular form): The team leaders (Efe and Altan) were responsible for creating and assigning tasks. They created the majority of the issues and allocated them to team members. Presented below is a summary of the issues that I created and those assigned to me.
 
 | ISSUE NUMBER | ISSUE TITLE | STATUS |
 |--------------|-------------|--------|
