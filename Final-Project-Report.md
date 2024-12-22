@@ -391,7 +391,7 @@ Pull Requests Reviewed by me :
 ### Individual Contribution: İsmail Enes Akkal
 
 1. Summary of work performed: (in terms of requirements, design, management, just list the above requirements): I was responsible for creating the mockups and revising them if necessary. I took a role in the documentation of the Wiki as far as the UI designs and Team Composition pages are concerned. Moreover, I was responsible for frontend development of the project along with Altan and Alişer
-1. Requirement(s) worked on and brief description: 
+2. Requirement(s) worked on and brief description: 
 
 | Requirement Number | Status | Brief Description |
 |--------------------|--------| ----------------- |
@@ -417,8 +417,8 @@ Pull Requests Reviewed by me :
 | [VIII.C.3.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viiic-interaction-within-communities) | completed | worked on front-end |
 | [VIII.C.4.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viiic-interaction-within-communities) | completed | worked on front-end |
 
-1. Related issue/pull request/documentation URL:
-1. Explanation of code written: (with relevant URLs)
+3. Related issue/pull request/documentation URL:
+4. Explanation of code written: (with relevant URLs)
 
 | ISSUE | URL (COMMIT NUMBER) | CODE EXPLANATION |
 |--------------------|--------| ----------------- |
@@ -429,7 +429,7 @@ Pull Requests Reviewed by me :
 | [#166](https://github.com/altanborali16/SWE574-Group2/issues/166) | [6d16c51](https://github.com/altanborali16/SWE574-Group2/commit/6d16c510496c4470803d6b87e2e1488ab0ab0bd0) | This feature focuses on restricting access to posts in private communities by applying a blur effect for non-members. The implementation dynamically checks user membership and applies conditional rendering based on the user's access status. The PostsView component receives a prop called isPrivate, which specifies whether the community is private. It also maintains a state variable called isMember to track whether the user is a member of the community. Membership status is verified using an API call to fetch the list of subscribers, and the user's ID is checked against this list. If the community is private and the user is not a member, the posts are rendered with a blurred view using CSS. A specific CSS class, post--blurred, applies a blur filter and disables interactions, ensuring that non-members cannot view or interact with the content.  |
 | [#190](https://github.com/altanborali16/SWE574-Group2/issues/190) | [bcb3555](https://github.com/altanborali16/SWE574-Group2/commit/bcb35551f5790e9a7d709473273ba3c1275d1636#diff-a7c89311ed1166b157ad592f10f319b3c203a31befd9dc6d12f80c1eaa30d77bL1-R591) | This feature focuses on allowing community owners to remove members from their community through a Kick Member option. The functionality is designed with role-based access control, ensuring that only users with the CREATOR role can access and execute this action. The owner status is determined during the fetchCommunity function, where the system checks the user's role and sets the isUserOwner state accordingly. The list of community members is displayed in a modal, showing each member's username along with their role. For members who are not creators, a Kick Member button is provided next to their name. This button is conditionally rendered based on the user's ownership status, ensuring only authorized users see it. When the Kick Member button is clicked, it triggers the handleKickMember function. This function sends an HTTP DELETE request to the server, specifying the community ID and the user ID of the member to be removed. |
 
-1. Documentation: I took a role in creating the "team composition" area in the wiki. Moreover, I also created the UI mockup designs sub-section under "Designs, diagrams, and use case scenarios" area. 
+5. Documentation: I took a role in creating the "team composition" area in the wiki. Moreover, I also created the UI mockup designs sub-section under "Designs, diagrams, and use case scenarios" area. 
 
 **Team Composition and Responsibilities**
 This section provides an overview of the team composition and the distribution of responsibilities within Group 2. It outlines the roles assigned to each team member, highlighting their primary areas of contribution and involvement in the project.
@@ -438,7 +438,7 @@ A responsibilities matrix was included to visually represent the allocation of t
 **UI Mockup Designs**
 The UI Mockup Designs section presents visual representations of key user interfaces, providing a clear view of the design and functionality of the application. These mockups are intended to guide the development process by illustrating the layout, navigation of the platform.
  
-1. Screenshots: (demonstrating the most complex functionality you personally implemented)
+6. Screenshots: (demonstrating the most complex functionality you personally implemented)
 
 * **Comments and reply (comments to comments)**
 
@@ -448,9 +448,9 @@ The UI Mockup Designs section presents visual representations of key user interf
 <img width="938" alt="image" src="https://github.com/user-attachments/assets/824fd300-16ad-43c3-81e6-62c7e63ad130" />
 
 
-1. Challenges: (in detail, explain the challenges you had when coding)
-1. Code review: I have not reviewed any code in this project.
-1. Pull requests: URLs to pull requests you created
+7. Challenges: (in detail, explain the challenges you had when coding)
+8. Code review: I have not reviewed any code in this project.
+9. Pull requests: URLs to pull requests you created
 
 | PR NUMBER | PR TITLE | STATUS |
 |-----------| ---------|--------|
@@ -459,7 +459,7 @@ The UI Mockup Designs section presents visual representations of key user interf
 | [#177](https://github.com/altanborali16/SWE574-Group2/pull/177)  | Protecting private communities functionality implemented | MERGED |
 | [#173](https://github.com/altanborali16/SWE574-Group2/pull/173)  | Badge Information has been added | MERGED |
 | [#167](https://github.com/altanborali16/SWE574-Group2/pull/167)  | Bug on comment and reply has been fixed | MERGED |
-1. Issues: URLs and titles of major issues you created or assigned to you, in tabular form
+10. Issues: URLs and titles of major issues you created or assigned to you, in tabular form
 
 | ISSUE NUMBER | ISSUE TITLE | STATUS |
 |--------------|-------------|--------|
