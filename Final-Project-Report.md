@@ -428,7 +428,7 @@ I was responsible for creating the mockups and revising them if necessary. I too
 | [VIII.C.3.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viiic-interaction-within-communities) | completed | worked on front-end |
 | [VIII.C.4.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viiic-interaction-within-communities) | completed | worked on front-end |
 
-3. Related issue/pull request/documentation URL:
+3. Related issue/pull request/documentation URL: Explained in the tables below and above.
 
 4. Explanation of code written: (with relevant URLs)
 
