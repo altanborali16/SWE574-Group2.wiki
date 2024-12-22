@@ -510,7 +510,7 @@ I have not reviewed any code in this project.
 
 ### Individual Contribution: Ali Ser, Gok 3
 
-1. Summary of work performed: (in terms of requirements, design, management, just list the above requirements)
+1. Summary of work performed: I was responsible for creating use-case scenarios, activity diagrams, and event flow diagrams. I was in charge of the frontend side of the project.
 1. Requirement(s) worked on and brief description: 
 
 | Requirement Number | Status   | Brief Description                |
