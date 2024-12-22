@@ -451,6 +451,12 @@ The UI Mockup Designs section presents visual representations of key user interf
 
 7. Challenges: (in detail, explain the challenges you had when coding)
 
+As far as the frontend development is concerned, I have faced some problems during the development phase. I will be talking about it briefly.
+
+* The first issue was related to CSS class naming conventions. At the beginning of the project, we did not establish any rules regarding CSS class names. It didn’t seem like an important point at the time. However, as we progressed through the development phase, we encountered multiple CSS classes with the same names but different attributes. For example, if we had two modals on two different pages with the same class name, their attributes would conflict with each other. This ultimately required me to rename the classes to ensure proper CSS attributes for each page.
+
+* The second issue was related to React's state management, I had very limited idea on how 
+
 8. Code review: 
 
 I have not reviewed any code in this project.
