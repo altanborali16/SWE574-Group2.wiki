@@ -736,6 +736,11 @@ The creation and assignment of tasks were handled by the team leaders. They crea
 
 
 1. Summary of work performed: (in terms of requirements, design, management, just list the above requirements)
+
+Backend architecture, backend design for the new features, backend development, branch and pull request management, support cloud ops led by Feridun, support FE integration led by Altan.
+
+Bug fixes, CICD management, task management, team management. Tag system, file upload feature, badge system w/ Feridun. Code reviews and bnackend support.
+
 2. Requirement(s) worked on and brief description: 
 
 | Requirement Number | Status | Brief Description |
@@ -797,7 +802,7 @@ The relevant links and their respective requirements are given in the table abov
 
 **6. Screenshots:** (demonstrating the most complex functionality you personally implemented)
 
-I worked specifically on back end stuff, code rewievs and pipeline management so can not provide screenshots.
+I worked specifically on back-end stuff, code rewievs and pipeline management so can not provide screenshots.
 
 **7. Challenges:** 
 
