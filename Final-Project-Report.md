@@ -527,7 +527,7 @@ I have not reviewed any code in this project.
 
 
 
-1. Related issue/pull request/documentation URL:
+1. Related issue/pull request/documentation URL: Explained in the tables below and above.
 1. Explanation of code written: 
 
 | ISSUE | URL (COMMIT NUMBER) | CODE EXPLANATION |
