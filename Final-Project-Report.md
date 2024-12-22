@@ -455,7 +455,7 @@ The UI Mockup Designs section presents visual representations of key user interf
 
 I have not reviewed any code in this project.
 
-9. Pull requests: URLs to pull requests you created
+9. Pull requests (URLs to pull requests you created): The reason why I have a limited number of PR is that as we were the only team that start the project from the scratch, we decided to not use branches to speed up the development process of the project and the functionalities that we were working on different areas so there was very low possibility of conflict. After the second milestone, we decided to use the branches as we catched up with the other teams. 
 
 | PR NUMBER | PR TITLE | STATUS |
 |-----------| ---------|--------|
