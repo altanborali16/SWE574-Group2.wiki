@@ -486,6 +486,7 @@ I have not reviewed any code in this project.
 | [#91](https://github.com/altanborali16/SWE574-Group2/issues/91)   | Implement user profile page  | ASSIGNED  |
 | [#119](https://github.com/altanborali16/SWE574-Group2/issues/119) | Add mockups for: like, commenting, numerically filtered advanced search, comments, comments on comments | ASSIGNED  |
 | [#125](https://github.com/altanborali16/SWE574-Group2/issues/125) | Modify Advanced Search Mockup | ASSIGNED  |
+| [#127](https://github.com/altanborali16/SWE574-Group2/issues/127) | Unable to create community with long descriptions | CREATED  |
 | [#128](https://github.com/altanborali16/SWE574-Group2/issues/128) | Implement discussion under posts (aka comments to comments) | ASSIGNED  |
 | [#129](https://github.com/altanborali16/SWE574-Group2/issues/129) | Create a modal to show members list  | ASSIGNED  |
 | [#138](https://github.com/altanborali16/SWE574-Group2/issues/138) | Upvotes Frontend | ASSIGNED  |
