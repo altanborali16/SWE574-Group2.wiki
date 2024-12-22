@@ -34,7 +34,7 @@ YANA KRASOVSKA
 
 ## Honor code declaration:
 
-Related to the submission of all the project deliverables for the Swe574 2025 Autumn semester project contained in this report, we the undersigned, declare that:
+Related to the submission of all the project deliverables for the Swe574 2024 Autumn semester project contained in this report, we the undersigned, declare that:
 * Each of the undersigned is a student in the Software Engineering MS program at Bogazici University and registered for Swe574 course during the Autumn 2024 semester.
 * All the material that each of the undersigned is submitting related to this project (including but not limited to the project repository, the final project report, and supplementary documents) have been exclusively prepared by the undersigned.
 * Each of the undersigned prepared this material individually, without the assistance of anyone else with the exception of permitted peer assistance which is to be explicitly disclosed in this report.
