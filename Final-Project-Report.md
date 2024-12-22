@@ -20,7 +20,7 @@ YANA KRASOVSKA
 **Git repository**: https://github.com/altanborali16/SWE574-Group2  
 
 **Git tag version**:  
-On 16th of December we have created a [release](https://github.com/altanborali16/SWE574-Group2/releases/tag/customer-final-group2) but as it should be on main we have created a new deployment from main, no code has been changed only merge has been applied.
+On 16th of December we have created a [release](https://github.com/altanborali16/SWE574-Group2/releases/tag/customer-final-group2) but as it should be on main we have created a new tag from main, no code has been changed only merge has been applied.
 
 **Deployment URL**: http://3.82.136.134:3000 
 
