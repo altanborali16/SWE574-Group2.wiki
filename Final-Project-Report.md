@@ -256,7 +256,7 @@ Date created: 15-Dec-24
 
 ![Tests Imange](https://github.com/user-attachments/assets/ebfc623b-fbc0-4b77-90ab-65d9e5ad6303)
 
-* Short video of web and mobile interface:  TO BE ADDED LATER
+* Short video of web and mobile interface: [Drive Link](https://drive.google.com/drive/folders/1d8c1TQrnBH4R_pldUoYUTND0GaoK4irD)
 
 ## Individual Contributions
 
