@@ -514,9 +514,15 @@ I have not reviewed any code in this project.
 
 1. Related issue/pull request/documentation URL:
 1. Explanation of code written: (with relevant URLs)
-1. Documentation: 
-**Use-case scenarios and activity diagrams**
+1. Documentation:
+
+**Use-case scenarios and activity diagrams** [View the diagrams](https://github.com/altanborali16/SWE574-Group2/wiki/Designs,-diagrams,-and-use-case-scenarios#use-case-scenarios-and-activity-diagrams)
+
 We worked with Yana on creating use-case scenarios and activity diagrams. The use-case scenarios document the user's role interacting with the system, the interaction they aim to perform, the preconditions for this interaction, the user's actions, the system's responses to these actions, and the acceptance criteria indicating that the user has achieved their goal. Additionally, the activity diagrams visually and sequentially present this interaction between the user and the system, transforming it into a very simple and easy-to-understand format.
+
+**Event Flow Diagrams** [View the diagrams](https://github.com/altanborali16/SWE574-Group2/wiki/Designs,-diagrams,-and-use-case-scenarios#event-flow-diagrams)
+
+Event flow diagrams are diagrams that show the relationships between events and the responses resulting from these relationships. These diagrams help developers understand the system by visually representing the sequence of events, the relationships between events, the transition and direction between events, and the conditions required for these events to occur.
 1. Screenshots: 
 
 Basic Search:
