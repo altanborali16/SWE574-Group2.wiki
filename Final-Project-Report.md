@@ -418,6 +418,7 @@ Pull Requests Reviewed by me :
 | [VIII.C.4.](https://github.com/altanborali16/SWE574-Group2/wiki/Requirements-Specification#viiic-interaction-within-communities) | completed | worked on front-end |
 
 3. Related issue/pull request/documentation URL:
+
 4. Explanation of code written: (with relevant URLs)
 
 | ISSUE | URL (COMMIT NUMBER) | CODE EXPLANATION |
@@ -449,7 +450,11 @@ The UI Mockup Designs section presents visual representations of key user interf
 
 
 7. Challenges: (in detail, explain the challenges you had when coding)
-8. Code review: I have not reviewed any code in this project.
+
+8. Code review: 
+
+I have not reviewed any code in this project.
+
 9. Pull requests: URLs to pull requests you created
 
 | PR NUMBER | PR TITLE | STATUS |
